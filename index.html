@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아이폰 주간 뉴스</title>
+<meta name="claude:search" content="2026년 12월 애플 관련 기사를 달력 주(W50, W51) 단위로 모은 주간 뉴스. iPhone, iPad, Mac, AI 분야와 주차를 고르면 기사 10건 이상 나온 주제의 순위와 지난주 대비 상승·하락, 주제별 요약과 기사 목록이 바뀐다. 2027년 아이폰 출시 전망 차트에서는 기종에 마우스를 올리면 시기와 가격의 근거 기사가 나온다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#fff;--panel:#f4f5f7;--ink:#16181d;--mute:#6e737c;--line:#e4e6ea;--accent:#2f5bea;--pos:#1a8f5c;--neg:#d6453d;--neu:#9aa0a8;--f:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--f);letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+button,svg text{font-family:var(--f)}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between;padding:26px 0 16px;border-bottom:2px solid var(--ink)}
+.wk{display:flex;border:1px solid var(--ink)}
+.wk button{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.15;padding:8px 16px;border:0;background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}
+.wk button+button{border-left:1px solid var(--ink)}
+.wk button small{display:block;font-size:11px;font-weight:500;letter-spacing:0;color:var(--mute);font-variant-numeric:tabular-nums}
+.wk button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.wk button[aria-pressed=true] small{color:#c9ccd2}
+.wkl{color:var(--accent)}
+.ar[hidden]{display:none}
+.ar{display:flex;flex-wrap:wrap;gap:0;padding:14px 0 0}
+.ar button{font-size:14.5px;font-weight:700;padding:8px 16px;border:1px solid var(--ink);margin-right:-1px;background:var(--bg);color:var(--ink);cursor:pointer}
+.ar button small{font-size:12px;font-weight:500;color:var(--mute);margin-left:6px;font-variant-numeric:tabular-nums}
+.ar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.ar button[aria-pressed=true] small{color:#c9ccd2}
+.md sup{font-size:10px;font-weight:700;color:var(--accent);margin-left:2px}
+.fnl{margin:0;padding:0 0 0 18px;display:grid;gap:8px;font-size:12.5px;line-height:1.55;color:var(--mute)}.fnl b{color:var(--ink)}.fnl a{color:var(--accent);text-decoration:none;white-space:nowrap}.fnl a:hover{text-decoration:underline}.fnl li::marker{color:var(--accent);font-weight:700}
+.filt .rm{margin-left:auto;border-color:var(--ink)}.filt .rm[aria-pressed=true]{background:var(--panel);color:var(--ink);border-color:var(--ink)}.filt .rm .kind{margin-right:6px}
+.vh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:14px}.vh .sec{margin:0}
+.vw{display:flex;border:1px solid var(--ink)}.vw button{font-size:13px;font-weight:700;padding:6px 14px;border:0;background:var(--bg);color:var(--ink);cursor:pointer}.vw button+button{border-left:1px solid var(--ink)}.vw button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.vo{display:flex;align-items:center;gap:18px;font-size:13px}.rmc{display:inline-flex;align-items:center;gap:6px;color:var(--mute);cursor:pointer}.rmc input{width:15px;height:15px;margin:0;accent-color:var(--ink)}
+.lnk{border:0;background:none;padding:0;font-size:13px;font-weight:600;color:var(--accent);cursor:pointer}.lnk:hover{text-decoration:underline}
+.tp{padding:18px 0 16px;border-top:1px solid var(--line)}.tp:first-child{border-top:0;padding-top:4px}
+.tp h3{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.25;display:grid;grid-template-columns:44px 1fr;align-items:baseline}.tp h3 i{font-style:normal;color:var(--accent);font-variant-numeric:tabular-nums}
+.tr{font-style:normal;font-size:14px;font-weight:800;margin-left:10px;white-space:nowrap;vertical-align:3px;letter-spacing:0}.tr small{font-size:12px;font-weight:500;color:var(--mute);margin-left:5px}.tr.tu{color:var(--neg)}.tr.td{color:var(--accent)}.tr.eq{color:var(--mute)}.tr.new{color:var(--bg);background:var(--accent);font-size:11px;padding:2px 6px}
+.pl{color:var(--accent);font-weight:700}
+.imp{font-weight:700;color:var(--ink)}.imp.i3{color:var(--neg)}.imp.i1{color:var(--mute);font-weight:500}
+.tp .tm{font-size:12.5px;color:var(--mute);margin:4px 0 8px 44px;font-variant-numeric:tabular-nums}
+.tp ul{list-style:none;margin:0 0 0 44px;padding:0;border-left:2px solid var(--line)}.tp li{padding:4px 0 4px 12px;font-size:14px;line-height:1.45}.tp li time{color:var(--mute);font-variant-numeric:tabular-nums;margin-right:8px;font-size:12.5px}.tp li a{text-decoration:none;font-weight:500}.tp li a:hover{text-decoration:underline}.tp li small{font-size:12.5px;color:var(--mute)}
+.tp .sum{margin:0 0 8px 44px;font-size:14.5px;line-height:1.65;max-width:62ch}
+.tp details{margin:4px 0 0 44px}.tp details ul{margin-left:0}.tp summary{font-size:12.5px;font-weight:600;color:var(--accent);cursor:pointer;padding:2px 0}
+.fh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}.fh .sec{margin-bottom:8px}
+.ft{display:flex;gap:16px}.ft button{border:0;background:none;padding:0 0 3px;font-size:15px;font-weight:600;color:var(--mute);cursor:pointer;border-bottom:2px solid transparent}.ft button:hover{color:var(--ink)}.ft button[aria-pressed=true]{color:var(--ink);font-weight:800;border-bottom-color:var(--ink)}
+.yl{margin:14px 0 6px;font-size:13px;font-weight:800;color:var(--ink)}.yl small{font-weight:500;color:var(--mute);margin-left:6px}
+.md.old{color:#7d838d}.md.old i{color:#7d838d}.md i u{display:inline;font-style:normal}
+.rc.two .md{font-size:12px}.rc.two .md i{font-size:11px}.rc.two .gx b{font-size:11px;font-weight:600}
+.yb{position:absolute;top:0;bottom:0;width:50%}.yb.y27{left:50%;background:#f7f8fa;border-left:1px solid var(--ink)}.yb b{position:absolute;top:100%;left:0;right:0;margin-top:24px;text-align:center;font-size:12px;font-weight:800}.yb.y26 b{color:#7d838d}
+.rc.two{margin-bottom:54px}
+#pn{margin:0 0 12px}
+.pc{margin-left:10px;font-size:12.5px}
+#pn[hidden]{display:none}
+.fn{font-size:12.5px;color:var(--mute);margin:-8px 0 14px}
+.md s{position:absolute;left:50%;top:100%;transform:translateX(-50%);text-decoration:none;font-size:11px;font-weight:600;color:var(--mute);background:var(--bg);padding:0 4px;white-space:nowrap}
+.top h1{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.top p{font-size:14px;font-weight:500;color:var(--mute);margin-top:8px;font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0 0;font-size:12.5px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.o{--c:#16181d;--cb:#16181d;--ct:#fff}.r{--c:#8a93a3;--cb:#eef0f3;--ct:#4a515c}.m{--c:#e0962a;--cb:#fdf1dc;--ct:#8a5a0b}.q{--c:#8a63d2;--cb:#f0eafb;--ct:#5b3ba3}
+.kind{display:inline-block;font-size:11px;font-weight:700;line-height:1;padding:5px 7px;color:var(--ct);background:var(--cb);white-space:nowrap}
+.sec{font-size:18px;font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--ink);margin-bottom:14px}
+.sec.big{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+.eye{font-size:12px;font-weight:600;color:var(--mute);margin-bottom:4px}
+</style>
+<div class="wrap">
+  <header class="top">
+    <div><h1>애플 주간 뉴스</h1>
+    <p id="sub"></p></div>
+    <div class="wk" id="wk" role="group" aria-label="주차 선택"></div>
+  </header>
+  <div class="ar" id="ar" role="group" aria-label="영역 선택"></div>
+  <div class="legend">
+    <span class="o"><i></i>공식: 애플이 발표·배포</span>
+    <span class="r"><i></i>보도: 매체 취재·정리</span>
+    <span class="m"><i></i>루머: 공급망·유출 정보, 미확정</span>
+    <span class="q"><i></i>발언</span>
+  </div>
+
+<style>
+.quad{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.quad svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
+.pt{cursor:pointer}
+.pt circle{stroke:var(--bg);stroke-width:2}
+.pt.pos circle{fill:var(--pos)}.pt.neg circle{fill:var(--neg)}.pt.neu circle{fill:var(--neu)}
+.pt.ring circle{fill:var(--bg);stroke-width:2.5}.pt.ring.pos circle{stroke:var(--pos)}.pt.ring.neg circle{stroke:var(--neg)}.pt.ring.neu circle{stroke:var(--neu)}
+.pt circle.halo{fill:none;stroke:var(--ink);stroke-width:1.5}
+.axt{font-size:12px;font-weight:700;fill:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--mute);margin-top:10px}.lg span{display:inline-flex;align-items:center;gap:6px}.lg i{width:12px;height:12px;border-radius:50%;background:var(--ink)}.lg i.rg{background:var(--bg);border:3px solid var(--ink)}
+mark{background:#fff1a6;color:inherit;font-weight:700;padding:0 2px}
+.sum{font-size:14px;line-height:1.6;margin:0 0 10px}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.neu{color:var(--neu)}
+.tone{font-size:11px;font-weight:700;margin-right:2px}
+.pt text{font-size:12px;font-weight:600;fill:var(--ink)}
+
+.pt.on text{font-weight:800}
+.ax{font-size:10.5px;fill:var(--mute);font-variant-numeric:tabular-nums}
+.qlab{font-size:11.5px;font-weight:600;fill:#a8adb5}
+.sel h2{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.sel .meta{font-size:13px;color:var(--mute);margin:2px 0 10px;font-variant-numeric:tabular-nums}
+.sel ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);max-height:262px;overflow-y:auto}
+.sel li{display:grid;grid-template-columns:44px 1fr;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
+.sel time{color:var(--mute);font-variant-numeric:tabular-nums}
+.sel a{text-decoration:none}.sel a:hover{text-decoration:underline}
+.sel small{color:var(--mute)}
+.hint{font-size:12.5px;line-height:1.6;color:var(--mute);margin-top:10px}
+@media (max-width:860px){.quad{grid-template-columns:1fr}}
+</style>
+<style>
+.tlg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;padding-top:22px}
+.filt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.filt button{font-size:13px;font-weight:600;padding:6px 11px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.day{display:grid;grid-template-columns:96px 1fr;gap:0 18px}
+.dnum{font-size:44px;font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums;padding-top:12px}
+.dnum small{display:block;font-size:12px;font-weight:500;color:var(--mute);letter-spacing:0;margin-top:6px}
+.items{border-left:2px solid #d5d8dd;padding:6px 0 16px}
+.it{position:relative;padding:7px 0 7px 20px;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:baseline}
+.it::before{content:"";position:absolute;left:-6px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--bg);border:1.5px solid var(--c);box-shadow:0 0 0 3px var(--bg)}
+.it a{font-size:15.5px;font-weight:600;letter-spacing:-.015em;line-height:1.45;text-decoration:none}
+.it a:hover{text-decoration:underline}
+.gt{font-size:15.5px;font-weight:700;letter-spacing:-.015em}
+.gl{list-style:none;margin:5px 0 0;padding:0;border-left:2px solid var(--line)}
+.gl li{padding:4px 0 4px 12px;line-height:1.45}
+.it .gl a{font-size:14px;font-weight:500}
+.it.grp small{grid-column:auto}
+.it.grp{grid-template-columns:1fr}.it.gc{--c:#5a606b}.it.ge{--c:#b9bec6}
+.kind.mini{font-size:10px;padding:3px 5px;margin-right:7px;vertical-align:1px}
+.it details{margin-top:4px}
+.it summary{font-size:12.5px;font-weight:600;color:var(--accent);cursor:pointer;padding:2px 0}
+.it small{grid-column:2;font-size:12.5px;color:var(--mute)}
+.side{display:grid;gap:26px;align-content:start;position:sticky;top:16px;align-self:start}
+.rc{position:relative;height:540px;margin:0 0 34px 46px;border-left:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.rc .gy{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.rc .gy i{position:absolute;right:100%;top:-8px;margin-right:6px;font-style:normal;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rc .gx{position:absolute;top:0;bottom:0;width:25%;border-left:1px dashed var(--line)}
+.rc .gx:first-of-type{border-left:0}
+.rc .gx b{position:absolute;top:100%;left:0;right:0;margin-top:7px;text-align:center;font-size:12px;font-weight:700}
+.md{position:absolute;transform:translate(-50%,-50%);display:block;text-align:center;font-size:13px;font-weight:700;line-height:1.15;padding:1px 6px;background:var(--bg);cursor:help;white-space:nowrap}
+.md i{display:block;font-style:normal;font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.md:hover,.md:focus,.md:focus-within{background:var(--panel);z-index:6}
+.md u{display:block;text-decoration:none;font-size:11px;font-weight:700;color:var(--neg);font-variant-numeric:tabular-nums}
+.pop{display:none;position:absolute;right:100%;top:50%;transform:translateY(-50%);width:580px;grid-template-columns:1fr 1fr;gap:0 18px;z-index:5;background:var(--bg);border:1px solid var(--ink);box-shadow:4px 4px 0 rgba(0,0,0,.12);padding:12px 14px;font-weight:400;cursor:auto;white-space:normal;text-align:left;line-height:1.5}
+.pop>span{display:block;min-width:0}
+.pop>span+span{border-left:1px solid var(--line);padding-left:18px}
+.md:hover .pop,.md:focus .pop,.md:focus-within .pop{display:grid}
+.pop p{font-size:12.5px;line-height:1.5;margin-bottom:8px}
+.pop .ph{display:block;font-size:12.5px;font-weight:800;margin:0 0 4px}
+.pop a{display:block;font-size:12.5px;padding:4px 0;border-top:1px solid var(--line);color:var(--accent);text-decoration:none}
+.pop a:hover{text-decoration:underline}
+.note{font-size:12.5px;line-height:1.6;color:var(--mute);margin-top:8px}
+.up{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.up li{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:14px}
+.up time{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--line);margin-top:26px;padding:16px 0 32px;font-size:12px;color:var(--mute)}
+@media (max-width:860px){.tlg{grid-template-columns:1fr}.side{position:static}.day{grid-template-columns:54px 1fr;gap:0 12px}.dnum{font-size:30px}.pop{right:auto;left:50%;top:100%;transform:translateX(-50%);width:270px;grid-template-columns:1fr}.pop>span+span{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:10px;padding-top:10px}}
+</style>
+  <div class="tlg">
+    <div>
+      <div class="vh"><h2 class="sec"><span class="wkl">W51</span> <span class="arl"></span> <span id="vl">주제별</span> 기사</h2><div class="vo"><label class="rmc"><input type="checkbox" id="rm"> 루머 제외</label><button class="lnk" id="vsw"></button></div></div>
+      <div id="tl"></div>
+    </div>
+    <aside class="side">
+      <div>
+        <div class="fh"><h2 class="sec big">2027년 출시 전망</h2><div class="ft" id="ft" role="group" aria-label="제품군 선택"></div></div>
+        <p class="fn"><span id="fcn"></span> <label class="rmc pc"><input type="checkbox" id="pc" checked> 2026년 출시 함께 보기</label></p>
+        <div class="rc" id="road"></div>
+        <p class="fn" id="pn"></p>
+        <div class="eye">주석 · 확정되지 않은 모델과 가격</div>
+        <ol class="fnl" id="fnl"></ol>
+      </div>
+      <div>
+        <h2 class="sec">다가오는 일정</h2>
+        <ul class="up" id="up"></ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer>핵심 주제는 한 주에 단독으로 기사 10건 이상 나온 주제만 다룹니다. 전체 탭은 각 분야 1위들, 2위들 순으로 뽑아 상위 5개만 보여 줍니다. 순위는 기사 수에 시장 영향 가중치(높음 2배, 중간 1.3배, 낮음 1배)를 곱해 매기며, 영향 등급은 편집자가 판단한 값입니다. 웹 검색으로 모은 12월 16일 시점 자료이며 자동으로 갱신되지 않습니다. 주차는 달력 주(월~일) 기준이며 W51은 12월 16일까지만 담았습니다. ‘HB 요약’ 표시가 붙은 기사는 원문 대신 Headlines Briefing의 요약 페이지로 연결됩니다. 게시 시각을 확인하지 못한 기사는 검색 결과의 경과일로 날짜를 잡아 하루 정도 어긋날 수 있습니다. 제목은 원문을 우리말로 줄여 옮긴 것입니다. 루머와 전망은 애플이 확인한 내용이 아닙니다.</footer>
+</div>
+
+<!--DATA-->
+<script>
+let IW={3:2,2:1.3,1:1};const IN={3:'높음',2:'중간',1:'낮음'},HOT=/생산|양산|출하|판매|공급|수요|가격|인상|출시|품귀|재고|점유율|주문|부품|메모리|관세|조립|물량|매출|단종|제외/;
+const K={o:'공식',r:'보도',m:'루머',q:'발언'},KO={o:0,r:1,q:2,m:3},DOW=['일','월','화','수','목','금','토'];
+const TN={1:['긍정','pos'],0:['중립','neu'],'-1':['부정','neg']};
+const $=id=>document.getElementById(id);
+const W=720,H=520,L=62,R=20,T=28,B=56,XD=1.28,RAD=6,MAXT=10;
+let V=[],showPast=true,curF='iphone',PREV={},view='topic',noRumor=false,META,WK={},S=[],TOPS={},SUM={},curW,curA='all',cur='전체',NOW=[],sel=null,ymin=0,ymax=1;
+const X=v=>L+(v+XD)/(2*XD)*(W-L-R),Y=c=>H-B-(c-ymin)/(ymax-ymin)*(H-T-B);
+const tw=t=>[...t].reduce((a,c)=>a+(c.charCodeAt(0)>255?11.4:c===' '?3.5:6.7),0)+6;
+const dow=d=>DOW[new Date(d+'T00:00').getDay()],md=d=>+d.slice(5,7)+'.'+ +d.slice(8);
+const aname=k=>META.areas.find(a=>a[0]===k)[1];
+
+const WKS=()=>Object.keys(META.weeks),AR=()=>META.areas.map(a=>a[0]).filter(k=>k!=='all'),hit=(t,s)=>t.toks.some(k=>k in s.g);
+const wdata=w=>w!=='R'?WK[w]:{articles:WKS().flatMap(k=>WK[k].articles),topics:[...new Map(WKS().reverse().flatMap(k=>WK[k].topics).map(t=>[t.key,t])).values()],sum:Object.assign({},...WKS().reverse().map(k=>WK[k].sum))};
+function scope(a,w){const R=w==='R',base=wdata(w).articles,one=x=>{const l=base.filter(s=>s.a.includes(x));return R?l.sort((p,q)=>q.d.localeCompare(p.d)).slice(0,META.recent):l};
+  return a!=='all'?one(a):R?[...new Set(AR().flatMap(one))]:base}
+function ranking(a,w){
+  const T=wdata(w).topics,mk=(x,A)=>T.filter(t=>t.areas.includes(x)).map(t=>{const items=A.filter(s=>hit(t,s));return {...t,items,sc:items.length*IW[t.imp]}}).filter(t=>t.items.length>=META.minTopic).sort((p,q)=>q.sc-p.sc||q.items.length-p.items.length);
+  if(a!=='all')return mk(a,scope(a,w));
+  const per=AR().map(x=>[x,mk(x,scope(x,w))]),A=scope('all',w),out=new Map();
+  for(let r=0;r<MAXT;r++)per.map(([x,l])=>l[r]).filter(Boolean).sort((p,q)=>q.sc-p.sc).forEach(t=>{if(!out.has(t.key)){const items=A.filter(s=>hit(t,s));
+    out.set(t.key,{...t,items,sc:items.length*IW[t.imp],places:per.map(([x,l])=>[x,l.findIndex(u=>u.key===t.key)+1]).filter(p=>p[1])})}});
+  return [...out.values()]}
+async function load(w){
+  const ks=WKS();ks.forEach((k,i)=>PREV[k]=ks[i+1]);
+  for(const k of w==='R'?ks:[w,PREV[w]])if(k&&!WK[k])WK[k]=window.__DATA__?window.__DATA__.weeks[k]:await fetch(META.weeks[k].file).then(r=>r.json());
+  curW=w;
+}
+function build(){
+  V=scope(curA,curW);SUM=wdata(curW).sum;
+  const pw=PREV[curW],P=pw&&WK[pw]?ranking(curA,pw):null,PA=P?scope(curA,pw):[];
+  NOW=ranking(curA,curW).slice(0,curA==='all'?5:MAXT).map(t=>{const items=t.items;
+    const tone=new Map(items.map(s=>[s,Math.sign(t.toks.reduce((a,k)=>a+(s.g[k]||0),0))]));
+    const pos=items.filter(s=>tone.get(s)>0).length,neg=items.filter(s=>tone.get(s)<0).length;
+    return {...t,prev:P?{rank:P.findIndex(n=>n.key===t.key)+1,count:PA.filter(s=>hit(t,s)).length}:null,tone,pos,neg,neu:items.length-pos-neg}});
+}
+function tr(n,r){const p=n.prev;if(!p)return '';
+  if(p.rank){const d=p.rank-r;return `<em class="tr ${d>0?'tu':d<0?'td':'eq'}">${d>0?'▲'+d:d<0?'▼'+(-d):'–'}<small>지난주 ${p.rank}위 · ${p.count}건</small></em>`}
+  return p.count?`<em class="tr tu">▲<small>지난주 ${p.count}건 · 순위 밖</small></em>`:`<em class="tr new">NEW</em>`}
+function timeline(){
+  const nm=n=>n.name.replace(/\n/g,' · '),all=V.filter(s=>!(noRumor&&s.k==='m')),core=new Map(all.map(s=>[s,(NOW.find(n=>n.items.includes(s))||{key:'etc'}).key]));
+  const groups=[...NOW.map(n=>[n.key,nm(n)]),['etc','그 밖의 기사']];
+  const mem=(k,s)=>k==='etc'?core.get(s)==='etc':NOW.find(n=>n.key===k).items.includes(s);
+  if(cur!=='전체'&&cur!=='etc'&&!NOW.some(n=>n.key===cur))cur='전체';
+  const a0=all.filter(s=>cur==='전체'||mem(cur,s));
+  const cnt=k=>k==='전체'?all.length:all.filter(s=>mem(k,s)).length;
+  $('rm').checked=noRumor;$('rm').onchange=e=>{noRumor=e.target.checked;timeline()};
+  if(!a0.length)return $('tl').innerHTML='<p class="hint">표시할 기사가 없습니다.</p>';
+  $('vl').textContent=view==='day'?'날짜별':'주제별';
+  $('vsw').textContent=view==='day'?'주제별로 보기 →':'날짜별로 보기 →';$('vsw').onclick=()=>{view=view==='day'?'topic':'day';timeline()};
+  if(view==='topic'){const tl=s=>`<li><time>${md(s.d)}</time><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src} ↗</small></li>`;
+    return $('tl').innerHTML=groups.filter(([k])=>!(curA==='all'&&k==='etc')).map(([k,name])=>{const n=NOW.find(n=>n.key===k);return {k,name,n,a:all.filter(s=>mem(k,s)).sort((x,y)=>HOT.test(y.t)-HOT.test(x.t)||y.d.localeCompare(x.d)||KO[x.k]-KO[y.k])}}).filter(g=>g.a.length).map((g,i)=>{
+      const ds=g.a.map(s=>s.d).sort(),tv=g.n?g.a.map(s=>g.n.tone.get(s)):[],p=tv.filter(v=>v>0).length,m=tv.filter(v=>v<0).length;
+      return `<section class="tp"><h3><i>${i+1}.</i><span>${g.name}${g.n?tr(g.n,i+1):''}</span></h3><p class="tm">${g.n&&g.n.places?`<b class="pl">${g.n.places.map(p=>aname(p[0])+' '+p[1]+'위').join(' · ')}</b> · `:''}${g.n?`<b class="imp i${g.n.imp}">시장 영향 ${IN[g.n.imp]}</b> · `:''}기사 ${g.a.length}건 · ${md(ds[0])}${ds.at(-1)>ds[0]?`–${md(ds.at(-1))}`:''}${g.n?` · <b class="pos">긍정 ${p}</b> · 중립 ${g.a.length-p-m} · <b class="neg">부정 ${m}</b>`:''}</p>${g.n&&SUM[g.k]?`<p class="sum">${SUM[g.k]}</p>`:''}<details><summary>기사 ${g.a.length}건 보기</summary><ul>${g.a.map(tl).join('')}</ul></details></section>`}).join('')}
+  const a=a0,days=[...new Set(a.map(s=>s.d))].sort((x,y)=>y.localeCompare(x));
+  const li=s=>`<li><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src} ↗</small></li>`;
+  $('tl').innerHTML=days.map(d=>{const it=a.filter(s=>s.d===d);
+    const gk=s=>cur==='전체'?core.get(s):cur;
+    const gs=groups.map(([k,name])=>({k,name,a:it.filter(s=>gk(s)===k).sort((x,y)=>KO[x.k]-KO[y.k])})).filter(g=>g.a.length);
+    return `<div class="day"><div class="dnum">${+d.slice(8)}<small>${+d.slice(5,7)}월 ${dow(d)}요일<br>${it.length}건</small></div><div class="items">${gs.map(g=>
+      `<article class="it grp ${g.k==='etc'?'ge':'gc'}"><div><b class="gt">${g.name}</b> <small>기사 ${g.a.length}건</small><ul class="gl">${g.a.slice(0,5).map(li).join('')}</ul>${g.a.length>5?`<details><summary>나머지 ${g.a.length-5}건 더 보기</summary><ul class="gl">${g.a.slice(5).map(li).join('')}</ul></details>`:''}</div></article>`).join('')}</div></div>`}).join('');
+}
+function head(){const R=curW==='R',w=R?{range:META.recentRange,state:`분야별 최근 ${META.recent}건`}:META.weeks[curW];
+  $('sub').textContent=`${(w.from||'').slice(0,4)}년 ${R?'':curW+' · '}${w.range} · ${w.state} · ${aname(curA)} 기사 ${V.length}건 · ${META.asof} 기준`;
+  $('wk').innerHTML=WKS().map(k=>[k,k,META.weeks[k].range]).map(([k,n,r])=>`<button data-w="${k}" aria-pressed="${k===curW}">${n}<small>${r}</small></button>`).join('');
+  $('wk').querySelectorAll('button').forEach(b=>b.onclick=async()=>{if(curW!==b.dataset.w){await load(b.dataset.w);render()}});
+  $('ar').hidden=META.areas.length<2;
+  $('ar').innerHTML=META.areas.map(([k,n])=>`<button data-a="${k}" aria-pressed="${k===curA}">${n}<small>${scope(k,curW).length}</small></button>`).join('');
+  $('ar').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(curA!==b.dataset.a){curA=b.dataset.a;const f=META.forecasts[curA]?curA:'iphone';if(f!==curF){curF=f;forecast()}render()}});
+  document.querySelectorAll('.wkl').forEach(e=>e.textContent=R?`최근 ${META.recent}건`:curW);
+  document.querySelectorAll('.arl').forEach(e=>e.textContent=curA==='all'?'':aname(curA));
+}
+function render(){cur='전체';build();timeline();head()}
+function forecast(){
+  const F=META.forecasts[curF],P0=F.p0,P1=F.p1,py=v=>(100-(v-P0)/(P1-P0)*100).toFixed(2),QN=['1분기','2분기','3분기','4분기'];
+  const lk=a=>a.map(s=>`<a href="${s.u}" target="_blank" rel="noopener">${md(s.d)} · ${s.src} — ${s.t}</a>`).join('');
+  $('ft').innerHTML=Object.entries(META.forecasts).map(([k,f])=>`<button data-f="${k}" aria-pressed="${k===curF}">${f.label}</button>`).join('');
+  $('ft').querySelectorAll('button').forEach(b=>b.onclick=()=>{curF=b.dataset.f;forecast()});
+  $('fcn').textContent=F.note;
+  const C=showPast?8:4,cw=100/C,its=showPast?[...F.past,...F.items]:F.items,col=w=>showPast&&!w.past?w.q+4:w.q;
+  $('road').className='rc'+(showPast?' two':'');
+  $('road').innerHTML=(showPast?`<div class="yb y26"><b>2026 실제 출시</b></div><div class="yb y27"><b>2027 전망</b></div>`:'')+F.ticks.map(v=>`<div class="gy" style="top:${py(v)}%"><i>$${v.toLocaleString()}</i></div>`).join('')+
+   Array.from({length:C},(_,i)=>`<div class="gx" style="left:${i*cw}%;width:${cw}%"><b>${showPast?(i%4+1)+'Q':QN[i]}</b></div>`).join('')+
+   its.map(w=>`<span class="md${w.past?' old':''}" tabindex="0" style="left:${(col(w)+.5)*cw}%;top:${py(w.price)}%">${w.name}${w.sup?`<sup>${w.sup.join(',')}</sup>`:''}<i>(${w.price.toLocaleString()}$)${w.past&&w.delta?` <u>+${w.delta}$</u>`:''}</i>${w.delta&&!w.past?`<u>전작 대비 +${w.delta}$</u>`:''}<span class="pop"><span><b class="ph">시기 · ${QN[w.q]}</b><p>${w.timeText}</p>${lk(w.timeLinks)}</span><span><b class="ph">가격 · ${w.price.toLocaleString()}$${w.delta?` (전작 대비 +${w.delta}$)`:w.past?' (출시가)':' (전작과 동일 가정)'}</b><p>${w.priceText}</p>${lk(w.priceLinks)}</span></span></span>`).join('');
+  $('pn').textContent=showPast?'회색은 2026년 실제 출시(미국 출시가), 빨간 숫자는 전작 출시가 대비 인상입니다. '+(F.pastNote||''):'';$('pn').hidden=!showPast;
+  $('pc').checked=showPast;$('pc').onchange=e=>{showPast=e.target.checked;forecast()};
+  $('fnl').innerHTML=F.notes.map(n=>`<li><b>${n.title}</b> ${n.text} ${n.links.map(s=>`<a href="${s.u}" target="_blank" rel="noopener">${s.src} ↗</a>`).join(' ')}</li>`).join('');
+  $('up').innerHTML=META.upcoming.map(u=>`<li><time>${u[0]}</time><span>${u[1]}</span></li>`).join('');
+}
+(async()=>{
+  META=window.__DATA__?window.__DATA__.meta:await fetch('data/meta.json').then(r=>r.json());
+  IW=META.impactWeights||IW;
+  await load(WKS()[0]);forecast();render();
+})();
+</script>
+</body>
+</html>

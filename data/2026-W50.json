@@ -1,0 +1,465 @@
+{
+ "week": "W50",
+ "articles": [
+  {"d":"2026-12-07","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"새 Managed Financing, 미납 시 아이폰 앱 잠글 수 있어","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay"},
+  {"d":"2026-12-07","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, AI 에이전트용 App Store 논의","src":"9to5Mac","u":"https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/"},
+  {"d":"2026-12-07","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, AI 에이전트 App Store 여전히 검토 중","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/07/apple-is-still-considering-an-app-store-for-ai-agents"},
+  {"d":"2026-12-07","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, Siri와 연결되는 AI 에이전트 App Store 검토","src":"Eastern Herald","u":"https://easternherald.com/2026/12/07/apple-app-store-ai-agents-siri-gurman/"},
+  {"d":"2026-12-07","k":"r","a":["ai","iphone"],"g":{"tagent":-1},"t":"페더리기, iOS 전면 재구축 구상에 반대","src":"Apple World Today","u":"https://appleworld.today/2026/12/apples-senior-vice-president-of-software-engineering-craig-federighi-has-reportedly-pushed-ack-on-the-idea-of-fundamentally-rebuilding-ios/"},
+  {"d":"2026-12-07","k":"m","a":["iphone"],"g":{"p20":1,"tp20":1},"t":"iP20 Pro, 내구성 대폭 개선 루머","src":"MacRumors","u":"https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/"},
+  {"d":"2026-12-07","k":"r","a":["iphone"],"g":{"n18":0,"tspr":0},"t":"애플의 2027년 보급형 출시: iP18과 저가 맥북 에어 먼저","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/apples-2027-budget-launches-iphone-18-macbook-air-first-5ef9d15b"},
+  {"d":"2026-12-07","k":"r","a":["iphone"],"g":{},"t":"2026년 iOS와 안드로이드의 보안 방식 비교","src":"Engadget · HB 요약","u":"https://headlinesbriefing.com/mobi/engadget/ios-vs-android-security-key-differences-in-2026-0254561b"},
+  {"d":"2026-12-07","k":"r","a":["iphone"],"g":{"n18":0,"n18e":0,"tspr":0},"t":"아이폰 18e·맥북 에어 국내 출시 시기: 2027년 1분기 유력","src":"테크노트 코리아","u":"https://technotekorea.com/%EC%95%84%EC%9D%B4%ED%8F%B0-18e%C2%B7%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4-%EC%B6%9C%EC%8B%9C-%EC%8B%9C%EA%B8%B0-%EC%A0%84%EB%A7%9D-2027%EB%85%84-1%EB%B6%84%EA%B8%B0/"},
+  {"d":"2026-12-07","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"PROLED 맥북 프로 화면 깜빡임, 애플이 조사에 나설 만큼 심각","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/07/proled-macbook-pro-display-issue-serious-enough-for-apple-to-investigate"},
+  {"d":"2026-12-07","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"애플, 터치스크린 맥북 프로 눈 불편 신고 조사 중","src":"9to5Mac","u":"https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/"},
+  {"d":"2026-12-07","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"PROLED 맥북 프로 깜빡임: 애플 확인 중, 지금 할 수 있는 일","src":"AppleScoop","u":"https://applescoop.org/story/proled-macbook-pro-display-flicker-pwm-what-owners-can-do"},
+  {"d":"2026-12-07","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"맥북 프로 PROLED XDR: 애플, 구매자에게 깜빡임 문의","src":"Apfelpatient","u":"https://www.apfelpatient.com/news/macbook-pro-proled-xdr-flickering-apple-asks-about-it"},
+  {"d":"2026-12-07","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"애플, 터치스크린 맥북 프로 눈 불편 문제 살펴보는 중","src":"TechBytes","u":"https://techbytes.app/posts/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/"},
+  {"d":"2026-12-07","k":"o","a":["mac"],"g":{"mrc":0},"t":"macOS Golden Gate 27.3 릴리스 후보(RC) 개발자 배포","src":"MacRumors","u":"https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/"},
+  {"d":"2026-12-07","k":"o","a":["mac"],"g":{"mrc":0},"t":"애플, macOS 27.3 RC 배포…달라지는 점","src":"9to5Mac","u":"https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-w"},
+  {"d":"2026-12-07","k":"o","a":["mac"],"g":{},"t":"macOS Sequoia 15.8.4·Tahoe 26.7.4 네 번째 RC 배포","src":"9to5Mac","u":"https://9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"Managed Financing: 대출 기관이 미납 아이폰 제한 가능","src":"Cult of Mac","u":"https://www.cultofmac.com/news/apple-managed-restricted-mode"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"tmf":0},"t":"일부 지역에서 Managed Financing으로 아이폰 할부 구매 가능","src":"Apple World Today","u":"https://appleworld.today/2026/12/you-now-can-finance-the-purchase-of-a-new-iphone-with-managed-financing-in-some-places/"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":-1},"t":"거먼 “AI 에이전트 App Store는 낡은 접근”","src":"The Next Web","u":"https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, AI 에이전트용 App Store 검토 중","src":"Yahoo Tech","u":"https://tech.yahoo.com/ai/apple-intelligence/articles/apple-reportedly-considering-app-store-220512037.html"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, AI 에이전트 App Store 저울질","src":"tbreak","u":"https://tbreak.com/apple-app-store-ai-agents/"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"거먼: 애플, AI 에이전트 App Store 논의","src":"ShiftDelete.Net","u":"https://shiftdelete.net/en/apple-app-store-ai-agents-gurman"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":0},"t":"애플, AI 에이전트 App Store 검토","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/apple-considers-ai-agent-app-store-57341588"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tagent":-1},"t":"페더리기, AI 에이전트 위한 iOS 재구축에 제동","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/craig-federighi-pushes-back-on-rebuilding-ios-c582e713"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3 RC 배포: 새 기능과 정식 출시 시점","src":"Apple Scoop","u":"https://applescoop.org/story/ios-27-3-release-candidate-whats-new-release-date"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3: 홈 앱과 HomeView에 Soundscapes 등장","src":"Apfelpatient","u":"https://www.apfelpatient.com/news/ios-27-3-soundscapes-home-app-homeview"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3 RC, 숨은 Soundscapes 앱 아이콘 추가","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/ios-273-rc-adds-hidden-soundscapes-app-icon-ad7f0f52"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3에서 HomeView에 ChatGPT·Claude 지원 예상","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/ai-apps-coming-to-apple-homeview-in-ios-273-15ab6687"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"RC 유출: HomeView에 타사 AI 챗봇 지원","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/ios-273-rc-enables-third-party-ai-chatbots-on-homeview-dabd12a7"},
+  {"d":"2026-12-08","k":"r","a":["iphone","ai"],"g":{"trc":1},"t":"iOS 27.3 임박: Safari 적응형 다크 모드","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/ios-273-adaptive-dark-mode-transforms-safari-browsing-8d022394"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Siri 합의금 청구하는 4단계","src":"Rolling Out","u":"https://rollingout.com/2026/12/08/apple-siri-settlement-iphone-claim-here/"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Siri 합의금 청구 마감 12월 21일: 최대 95달러 받는 법","src":"The Mac Observer","u":"https://www.macobserver.com/tips/how-to/claim-apple-siri-ai-settlement-95-per-iphone/"},
+  {"d":"2026-12-08","k":"m","a":["iphone"],"g":{"p20":1,"tp20":1},"t":"기념 iPhone Pro, 내구성 위해 티타늄 채택설","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/iphone-20-pro-to-feature-titanium-for-durability-gains-237bae10"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"p18":1},"t":"아이폰 출하는 줄었지만 매출 17% 급증","src":"MacRumors","u":"https://www.macrumors.com/2026/12/08/apple-ships-fewer-iphones-but-revenue-jumps/"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{},"t":"카운터포인트: 애플 제품 글로벌 점유율 데이터","src":"Apple World Today","u":"https://appleworld.today/2026/12/counterpoint-research-offers-data-on-the-global-market-shares-of-apple-products/"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"Duo 화면 균열: 내 기기도 해당되나, 대처법","src":"iTechify","u":"https://itechify.com/2026/12/08/iphone-duo-screen-crack-warranty-repair/"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"duo":0},"t":"Duo 6주: 엇갈린 평가, 강한 수요, 시장 변화","src":"TLDR Daily News","u":"https://tldrdailynews.com/news/top-news/technology/iphone-duo-hits-six-month-mark-mixed-reviews-strong-demand-and-market-shifts-8bn3tlos3v"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"폴더블 Duo, 시장 안착에 의문","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/iphone-duo-foldable-lacks-market-adoption-6e0f5297"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{"p18":1},"t":"iP18 Pro와 전용 카메라 사진 비교","src":"Engadget · HB 요약","u":"https://headlinesbriefing.com/mobi/engadget/iphone-18-pro-vs-dedicated-cameras-photography-951ee1e2"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"애플, 눈 피로 신고에 PROLED 맥북 프로 깜빡임 조사","src":"Particle","u":"https://particle.news/story/apple-investigates-proled-macbook-pro-flicker-after-users-report-eye-strain"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mpwm":-1},"t":"애플, 새 맥북 프로 OLED 화면 눈 피로 신고 조사","src":"BigGo Finance","u":"https://finance.biggo.com/news/2f5cc4a6-8f6c-4668-a87b-aa6c96fa1a46"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mrc":-1},"t":"macOS 27.3 RC, 개인정보 Live Activity 또 변경","src":"9to5Mac","u":"https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mrc":-1},"t":"macOS 27.3의 ‘시스템 및 앱 보호 무시’ Live Activity 표시는 지나치다","src":"Daring Fireball","u":"https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mrc":0},"t":"macOS 27.3 RC, 앱별로 끄는 Live Activity 추가","src":"iThinkDifferent","u":"https://www.ithinkdiff.com/macos-27-3-live-activity-protection-override/"},
+  {"d":"2026-12-08","k":"r","a":["mac"],"g":{"mrc":0},"t":"macOS 27.3 RC, 터미널 우회 막고 개인정보 표시 설정 추가","src":"Sureno","u":"https://sureno.ai/news/2026-12-08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity"},
+  {"d":"2026-12-08","k":"o","a":["mac","ipad"],"g":{"mrep":1},"t":"셀프 수리 프로그램에 새 iPad mini·맥북 프로·액세서리 추가","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/08/new-ipad-mini-macbook-pros-and-accessories-added-to-self-repair-program"},
+  {"d":"2026-12-08","k":"o","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, 셀프 수리를 Mac 주변기기·터치스크린 맥북 프로로 확대","src":"9to5Mac","u":"https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/"},
+  {"d":"2026-12-08","k":"r","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, Magic 액세서리와 새 Mac으로 셀프 수리 지원 확대","src":"Yahoo Tech","u":"https://tech.yahoo.com/ai/apple-intelligence/articles/apple-extends-self-repair-support-191045046.html"},
+  {"d":"2026-12-08","k":"r","a":["mac","ipad"],"g":{"mrep":0},"t":"셀프 수리 확대…디스플레이 교체는 최대 $967","src":"Gadget Review","u":"https://www.gadgetreview.com/apple-extends-self-repair-support-to-magic-accessories-and-new-macs"},
+  {"d":"2026-12-08","k":"r","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, DIY 수리 부품을 더 많은 Mac과 Magic 액세서리로 확대","src":"Kicks and Grips","u":"https://kicksandgrips.com/news/apple-expands-diy-repair-parts-to-more-macs-and-magic-accessories"},
+  {"d":"2026-12-08","k":"r","a":["ipad"],"g":{"ip27":1},"t":"새 iPad 3종 내년 초 출시: 무엇이 달라지나","src":"9to5Mac","u":"https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/"},
+  {"d":"2026-12-08","k":"r","a":["ai"],"g":{},"t":"iOS 27의 Apple Intelligence 새 기능 20여 가지 전체 목록","src":"9to5Mac","u":"https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/"},
+  {"d":"2026-12-08","k":"r","a":["ai","iphone"],"g":{"trc":1},"t":"iOS 27.3, Siri를 세 가지 면에서 개선","src":"9to5Mac","u":"https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new/"},
+  {"d":"2026-12-08","k":"o","a":["mac","iphone","ai"],"g":{"trc":0,"mrc":0},"t":"애플, iOS 27.3·macOS 27.3 릴리스 후보 배포","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/08/apple-seeds-ios-27-3-and-macos-27-3-release-candidates/"},
+  {"d":"2026-12-08","k":"r","a":["ai"],"g":{},"t":"애플, 2027년 더 큰 화면과 AI 동반자 기능의 로봇형 HomeView 출시 목표","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/08/apple-eyes-2027-launch-for-robotic-homeview-with-larger-screen-and-ai-companion-features/"},
+  {"d":"2026-12-08","k":"m","a":["iphone"],"g":{"tp20":1},"t":"iPhone 20 Pro, 3D 프린팅 티타늄으로 회귀…강성 30% 이상 향상","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/08/iphone-20-pro-said-to-return-to-titanium-via-3d-printing-for-30-rigidity-and-80-impact-resistance-gains/"},
+  {"d":"2026-12-08","k":"r","a":["iphone"],"g":{},"t":"아이폰 매출 17% 증가, 출하는 감소: Counterpoint","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/08/apples-iphone-revenue-climbs-17-even-as-shipments-dip-counterpoint-says/"},
+  {"d":"2026-12-09","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3에 이번 주 추가된 변화 3가지","src":"Sureno","u":"https://sureno.ai/news/2026-12-09/ios-27-3-has-three-new-changes-just-added-this-week"},
+  {"d":"2026-12-09","k":"o","a":["iphone"],"g":{"tgre":1},"t":"애플, 그르노블 기술 센터 공개","src":"Apple Newsroom","u":"https://www.apple.com/uk/newsroom/2026/12/apple-highlights-presence-in-france-with-the-grenoble-technology-center/"},
+  {"d":"2026-12-09","k":"r","a":["iphone"],"g":{"tgre":1},"t":"프랑스 R&D 시설, 아이폰 광학 기술의 핵심","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/09/french-apple-rd-facilities-are-at-the-heart-of-iphones-optical-magic"},
+  {"d":"2026-12-09","k":"r","a":["ai","iphone"],"g":{"tsett":0,"i16":0},"t":"아이폰 15·16 구매자, 12월 21일까지 최대 95달러 청구","src":"CBS News","u":"https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"mrc":1},"t":"macOS 27.3 RC, 개인정보 Live Activity 끄는 옵션 추가","src":"The Mac Observer","u":"https://www.macobserver.com/news/macos-27-3-rc-adds-new-option-to-disable-privacy-live-activity-on-mac/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"mrc":1},"t":"macOS 27.3 RC, 개인정보 Live Activity 끄기 토글 추가","src":"Yahoo Tech","u":"https://tech.yahoo.com/ai/apple-intelligence/articles/macos-27-3-rc-adds-091200890.html"},
+  {"d":"2026-12-09","k":"r","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, 셀프 수리를 최신 Mac·iPad mini·Magic 액세서리로 확대","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/09/apple-expands-self-service-repair-to-newer-macs-ipad-mini-and-magic-accessories/"},
+  {"d":"2026-12-09","k":"r","a":["mac","ipad"],"g":{"mrep":0},"t":"애플 셀프 수리: 새 Mac, iPad mini, 설명서 정리","src":"NeoTeo","u":"https://www.neoteo.com/en/apple-self-service-repair-expands-to-macbook-pro-ipad-mini-and-magic-accessories"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":1},"t":"Mac 판매, 3분기 전년 대비 8.9% 증가","src":"Apple World Today","u":"https://appleworld.today/2026/12/mac-sales-grew-8-9-year-over-year-in-the-third-quarter/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":1},"t":"Mac 판매 3분기 8.9% 증가, 미국 점유율 22.6%","src":"MacTech","u":"https://www.mactech.com/2026/12/09/mac-sales-grew-8-9-year-over-year-in-the-third-quarter/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":1},"t":"애플, HP 제치고 미국 PC 1위…$700 미만 PC 출하는 28.7% 감소","src":"The Inference","u":"https://theinference.org/article/apple-takes-the-us-pc-lead-from-hp-as-pc-shipments-under-700-fall-28-7"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":1},"t":"애플, 미국 PC 시장서 HP·델 추월…MacBook Neo가 성장 견인","src":"InfotechLead","u":"https://infotechlead.com/devices/apple-us-pc-market-share-macbook-neo-hp-dell-100146"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":1},"t":"애플, 2026년 3분기 미국 최대 PC 업체로","src":"Wisevoter","u":"https://wisevoter.com/world/us/2026/12/09/apple-largest-us-pc-vendor-q3-2026"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":0},"t":"Omdia: 미국 PC 출하, 2027년 6천만 대 밑돌 전망","src":"ChiefIT","u":"https://chiefit.me/omdia-forecasts-us-pc-shipments-to-fall-below-60-million-units-in-2027/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{"msale":-1},"t":"메모리 공급 부족, 애플 연말 분기 Mac·iPad 판매 제약 우려","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/09/tight-memory-supply-threatens-to-cap-apples-christmas-quarter-mac-and-ipad-sales/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{},"t":"MacBook Neo, 아마존 연말 할인으로 애플스토어보다 싸져","src":"Kotaku","u":"https://kotaku.com/macbook-neo-is-now-cheaper-on-amazon-than-at-the-apple-store-thanks-to-a-quiet-holiday-deal-2001001732"},
+  {"d":"2026-12-09","k":"r","a":["ipad"],"g":{"ip27":1},"t":"새 iPad 3종, 2027년 상반기 출시 전망","src":"MacRumors","u":"https://www.macrumors.com/2026/12/09/three-new-ipads-rumored-for-first-half-2027/"},
+  {"d":"2026-12-09","k":"r","a":["mac"],"g":{},"t":"2026년 Mac을 더 좋게 만든 앱 26개","src":"9to5Mac","u":"https://9to5mac.com/2026/12/09/26-apps-that-made-the-mac-better-in-2026/"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"‘아이폰 20’ 4종 유출이 던지는 라인업 질문","src":"9to5Mac","u":"https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/","id":"et"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"애플, 2027년 곡면·평면 Pro 동시 출시할 수도 (ETNews)","src":"ETV Bharat","u":"https://www.etvbharat.com/en/technology/apple-iphone-20th-anniversary-edition-curved-screen-iphone-iphone-20-pro-iphone-19-pro-max-iphone-20-pro-max-iphone-19-pro-enn26121007833"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"iP20 Pro, 전혀 다른 두 디자인으로 나올 가능성","src":"Cult of Mac","u":"https://www.cultofmac.com/news/iphone-20-pro-rumors-four-versions"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"p20":1,"tp20":1},"t":"iP20 Pro 유출: 0.5–1mm 베젤, 3D 프린팅 티타늄","src":"Shattered.io","u":"https://shattered.io/iphone-20-pro-leak-0-5mm-bezels-3d-printed-titanium-silicon-anode-battery-dec-10/"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"air2":0},"t":"iP Air 2 출시일·가격·사양 루머 정리: $999–$1,099 추정","src":"Macworld","u":"https://www.macworld.com/article/3197343/iphone-air-2-release-date-price-features-and-latest-rumors.html","id":"mwa"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":1,"air":-1,"tair3":-1,"tduoP":1,"tduoA":1},"t":"기술 헤드라인 12.10: Duo 매장 픽업 확대, 에어 3 제외설","src":"Headlines Briefing","u":"https://headlinesbriefing.substack.com/p/technology-thursday-december-10-2026"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"‘크랙게이트 2.0’ 우려: Duo 화면 균열 논란","src":"PhoneArena","u":"https://www.phonearena.com/news/apple-is-about-to-make-crackgate-2-happen-for-real_id185491"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":-1,"p18":1,"tduoN":-1},"t":"Duo 6주 사용기: 화면 주름은 더 깊어졌다","src":"Man of Many","u":"https://manofmany.com/tech/smartphones/apple-iphone-duo-review"},
+  {"d":"2026-12-10","k":"r","a":["ai","iphone"],"g":{"i16":-1,"tsett":0},"t":"Siri 합의금 청구 마감 임박, 12월 21일까지","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/10/time-is-running-out-to-claim-your-apple-siri-settlement-payout"},
+  {"d":"2026-12-10","k":"r","a":["ai","iphone"],"g":{"i16":-1,"tsett":0},"t":"2억 5천만 달러 Siri 합의: 대상과 청구 방법","src":"Beinsure","u":"https://beinsure.com/news/apples-250mn-siri-settlement/"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"에어 3는 나오지 않을 수도","src":"Andro News","u":"https://andro-news.com/en/iphone-air-3-may-never-happen/"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"에어 3 계획 없다는 보도","src":"ChannelNews","u":"https://www.channelnews.com.au/apple-reportedly-has-no-plans-for-iphone-air-3-as-slim-smartphone-sales-disappoint/"},
+  {"d":"2026-12-10","k":"o","a":["iphone"],"g":{"p18":0,"pm18":0,"duo":0,"tgre":1},"t":"그르노블 연구소 공개: 18 Pro Face ID·Duo 센서 개발 거점","src":"Appleosophy","u":"https://appleosophy.com/wire/ypuexgr/"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"ISS에 아이폰 가져간 우주인, 터너스 CEO와 만나","src":"Tech Between the Lines","u":"https://www.techbetweenthelines.com/sophie-adenot-iphone-space-john-ternus/"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"i17":-1},"t":"아이폰 17 가격: 언락 $929, 통신사 연결 시 $899","src":"A Digital Boom","u":"https://adigitalboom.com/guides/iphone-17-price/"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"i17":1,"p18":1},"t":"아이폰 출하 1% 줄었지만 매출은 17% 증가","src":"The Mac Observer","u":"https://www.macobserver.com/news/apple-iphone-shipments-fall-1-but-revenue-surges-17/"},
+  {"d":"2026-12-10","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3 RC: AI 챗봇 지원, AirTag 손상 경고, 사이트별 다크 모드","src":"BigGo Finance","u":"https://finance.biggo.com/news/67049919-64fa-4231-8d6d-bf9cb45b39e9"},
+  {"d":"2026-12-10","k":"r","a":["iphone","ai"],"g":{"trc":1},"t":"iOS 27.3 다음 주 출시: Safari·건강 새 기능","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/ios-273-launch-next-week-new-features-safari-health-fcfd097b"},
+  {"d":"2026-12-10","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3 RC: Soundscapes, 나의 찾기, AI 챗봇 변화","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/ios-273-rc-adds-soundscapes-find-my-updates-ai-chatbots-abe64dbd"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{},"t":"iOS 27 지갑 앱에 스마트 더치페이 기능","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/ios-27-wallet-adds-smart-bill-split-feature-b72728fc"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1,"duo":0},"t":"터너스 CEO 파리 방문: 프랑스 R&D와 Duo 조명","src":"Particle News","u":"https://particle.news/story/apple-ceo-john-ternus-visits-paris-to-spotlight-french-rd-and-the-iphone-duo"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"애플, 아이폰 기술용 프랑스 R&D 연구소 공개","src":"ByteBrief","u":"https://bytebrief.ai/article/40bfa9486eb33ae1ab6ffff8b13e51fd45f980fd729e09865cf3e8ddd3ed5adf"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"프랑스 혁신 거점 공개, 터너스는 ISS 우주인 만나","src":"Finexus","u":"https://api.finexus.net/api/news/events/8e3cce52-021c-4ba8-bbff-464359799a5c/html"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"애플, 그르노블 아이폰 카메라 연구소 공개","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/apple-showcases-grenoble-iphone-camera-lab-c8cd065e"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"터너스, 파리에서 프랑스 우주인 소피 아드노 만나","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/john-ternus-meets-french-astronaut-sophie-adenot-in-paris-06332989"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"tgre":1},"t":"그르노블 R&D 연구소 공개, 터너스는 ISS 우주인 만나","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/apple-showcases-grenoble-rd-lab-ternus-meets-iss-astronaut-137331e6"},
+  {"d":"2026-12-10","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Siri 합의금 청구: 일련번호, 마감일, 61달러 추정","src":"Talk With Tech","u":"https://talkwithtech.com/how-to-claim-apple-siri-settlement/"},
+  {"d":"2026-12-10","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Siri AI 합의: iPhone 15 Pro·16 구매자 청구 가능","src":"The Class Action Lawsuit","u":"https://www.theclassactionlawsuit.com/settlement/apple-iphone-siri-ai-class-action-settlement"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":1,"tduoA":1},"t":"스마트폰 출하 감소 속 Duo에 유리한 국면","src":"Apple World Today","u":"https://appleworld.today/2026/12/the-iphone-duo-could-have-an-advantage-as-global-smartphone-shipments-decline/"},
+  {"d":"2026-12-10","k":"o","a":["iphone"],"g":{"duo":1,"tduoA":1},"t":"Duo, 미국 거의 모든 애플스토어에서 픽업 가능","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/iphone-duo-in-store-pickup-now-available-921496fb"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":1},"t":"Duo 사용자라면 알아야 할 기능들","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/iphone-duo-features-every-owner-should-know-484acaab"},
+  {"d":"2026-12-10","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"마지못해 산 사용자의 Duo 일주일 리뷰","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/reluctant-iphone-duo-user-shares-week-long-review-0bef3c86"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"애플, 에어 3 폐기할 수도…초슬림 실험 흔들","src":"TechNewsReel","u":"https://technewsreel.com/gadgets/apple-may-scrap-iphone-air-3-as-ultra-slim-experiment-falters"},
+  {"d":"2026-12-10","k":"r","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, Magic 키보드·마우스·트랙패드 배터리 셀프 수리 지원","src":"Hypebeast","u":"https://hypebeast.com/2026/12/apple-expands-self-service-repair-program-to-accessories"},
+  {"d":"2026-12-10","k":"r","a":["mac","ipad"],"g":{"mrep":1},"t":"애플, iPad mini·Mac·Magic 액세서리 3종 셀프 수리에 추가","src":"PC Central","u":"https://pccentral.net/apple-self-service-repair-expands-ipad-mini-mac-magic-accessories/"},
+  {"d":"2026-12-10","k":"r","a":["mac"],"g":{"msale":1},"t":"애플, MacBook Neo로 3분기 미국 PC 시장 1위","src":"PC-Tablet","u":"https://pc-tablet.com/apple-leads-us-pc-market-in-q3-2026-via-macbook-neo/196359/"},
+  {"d":"2026-12-10","k":"r","a":["mac"],"g":{"msale":1},"t":"애플, MacBook Neo 가격 인상 뒤에도 미국 PC 출하 델·HP 추월","src":"BigGo Finance","u":"https://finance.biggo.com/news/2731efc0-daad-4c68-a08e-9440bc8f77ba"},
+  {"d":"2026-12-10","k":"r","a":["mac"],"g":{},"t":"Bitrig, Mac mini와 짝지을 이유를 하나 더 주다","src":"9to5Mac","u":"https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/"},
+  {"d":"2026-12-10","k":"r","a":["ai"],"g":{},"t":"Siri 공동 창업자 \"AI 에이전트가 쇼핑에서 최선의 거래를 찾게 하겠다\"","src":"9to5Mac","u":"https://9to5mac.com/2026/12/10/siri-cofounder-wants-to-ensure-ai-agents-get-the-best-deal-for-us-when-shopping/"},
+  {"d":"2026-12-10","k":"r","a":["ai"],"g":{},"t":"AI 코딩으로 2027년 모바일 앱 출시 670만 건 전망: Sensor Tower","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/10/ai-coding-to-fuel-an-unprecedented-6-7-million-mobile-app-releases-in-2027-sensor-tower-forecasts/"},
+  {"d":"2026-12-10","k":"r","a":["ai"],"g":{},"t":"ChatGPT·Gemini·Claude·Grok·Muse, 2026년 App Store 무료 아이폰 앱 상위권","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/10/chatgpt-gemini-claude-grok-and-muse-top-apple-app-stores-2026-free-iphone-app-charts/"},
+  {"d":"2026-12-10","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Apple Intelligence 2억 5천만 달러 합의금 청구 마감 12월 21일 임박","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/10/december-21-claim-deadline-nears-in-250-million-apple-intelligence-settlement/"},
+  {"d":"2026-12-10","k":"r","a":["mac","iphone"],"g":{},"t":"TSMC 애리조나, 애플 실리콘 생산 1억 개 돌파","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/10/tsmc-arizonas-apple-silicon-production-hits-100-million-milestone-as-fifth-fab-breaks-ground/"},
+  {"d":"2026-12-10","k":"m","a":["iphone"],"g":{"tp20":0},"t":"애플, 2027년 아이폰 Pro를 4면 곡면과 평면 모델로 나눌 전망","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/10/apple-rumored-to-split-2027-iphone-pro-lineup-into-quad-curved-and-flat-display-models/"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"20주년 ‘아이폰20 프로’ 4종설 부상","src":"디지털투데이","u":"https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131","id":"dt4"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":-1,"pm20":0,"tpri":-1,"tp20":-1},"t":"애플, iP20 Pro 두 버전 낼 듯…가격 인상 가능성","src":"Tom’s Guide","u":"https://www.tomsguide.com/phones/iphones/apple-will-reportedly-release-two-versions-of-the-iphone-20-pro-a-standard-one-and-one-with-bent-glass","id":"tg"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":-1,"pm20":0,"tpri":-1,"tp20":-1},"t":"iP20 Pro 두 가지 디자인설, 기념 모델은 더 비싸게","src":"Yahoo Tech","u":"https://tech.yahoo.com/phones/articles/iphone-20-pro-rumored-two-183944327.html","id":"yh"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"duo":1,"tduoP":1,"tduoA":1},"t":"기술 헤드라인 12.11: Duo 마케팅 확대, 연말 주문 출고","src":"Headlines Briefing","u":"https://headlinesbriefing.substack.com/p/technology-friday-december-11-2026"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"2027년 Pro, 곡면과 평면 모델 나란히 출시 가능성","src":"iGeeksBlog","u":"https://www.igeeksblog.com/iphone-pro-2027-curved-flat-four-models/"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"iP20 Pro, 곡면·평면 모델로 나뉠 수도","src":"Gizchina","u":"https://www.gizchina.com/apple/apple-may-split-iphone-20-pro-into-curved-and-flat-models"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":-1,"pm20":0,"tpri":-1,"tp20":-1},"t":"원가 오르자 평면·곡면 iP20 Pro 병행 검토","src":"DroidFeats","u":"https://droidfeats.com/apple-may-offer-flat-and-curved-versions-of-iphone-20-pro-models/"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"에어 3, 애플 2028년 로드맵에서 누락","src":"MacNews","u":"https://macnews.org/iphone-air-3-reportedly-missing-from-apples-2028-roadmap/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"p18":0,"pm18":0},"t":"영국 12월 아이폰 할인: 18 Pro Max £1,234","src":"Which?","u":"https://www.which.co.uk/reviews/mobile-phones/article/best-iphone-deals-aZMMY7a1raJz"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"duo":1,"tduoP":1},"t":"Duo 6주 테스트: 문서 읽기와 두 앱 동시 사용이 강점","src":"Geeky Gadgets","u":"https://www.geeky-gadgets.com/apple-iphone-duo-full-details/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"Managed Financing: 미납하면 무엇이 제한되나","src":"TechRepublic","u":"https://www.techrepublic.com/article/news-apple-iphone-managed-financing-restricted-mode/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"애플 Managed Financing, 미납 시 대출 기관이 폰 제한","src":"Engadget","u":"https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"애플, 기기 대금 미납 시 아이폰 앱 잠금 시험","src":"Yahoo Tech","u":"https://tech.yahoo.com/ai/apple-intelligence/articles/apple-tests-locking-iphone-apps-181650923.html"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"아이폰 제한 모드 경고: 미납하면 앱이 잠길 수 있다","src":"UNILAD Tech","u":"https://www.uniladtech.com/apple/iphone/iphone-users-warned-restricted-mode-lock-apps-miss-payment-416605-20261211"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":0},"t":"Managed Financing: 누가 영향받고 무엇이 계속 작동하나","src":"Tech Between the Lines","u":"https://www.techbetweenthelines.com/apple-managed-financing-restricted-mode/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tmf":-1},"t":"Managed Financing, 미납 시 대출 기관이 아이폰 앱 잠금","src":"MLQ.ai","u":"https://mlq.ai/news/apple-managed-financing-lets-lenders-lock-iphone-apps-over-missed-payments/"},
+  {"d":"2026-12-11","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"iOS 27.3 RC: Soundscapes 아이콘, 나의 찾기 경고, HomeView AI 챗봇","src":"Finexus","u":"https://api.finexus.net/api/news/events/50c78982-4b41-4926-95c6-f61e79350199/html"},
+  {"d":"2026-12-11","k":"r","a":["iphone","ai"],"g":{"trc":1},"t":"iOS 27.3 RC: Safari·건강·Apple Music 업데이트","src":"Geeky Gadgets","u":"https://www.geeky-gadgets.com/apple-ios-27-3-features-3/"},
+  {"d":"2026-12-11","k":"r","a":["iphone","ai"],"g":{"trc":0},"t":"HomeView 27.3: AI 챗 앱은 아이폰의 iOS 27.3이 필요","src":"AndroidPure","u":"https://www.androidpure.com/homeview-27-3-update/"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"20주년 아이폰 2종, 4면 곡면 디스플레이 가능성","src":"Apple World Today","u":"https://appleworld.today/2026/12/two-models-of-the-20th-anniversary-iphone-may-have-a-quad-curved-display/"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"공급망: 내년 iPhone Pro 4종 출시","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/supply-chain-4-iphone-pro-models-launching-next-year-1b1e7a01"},
+  {"d":"2026-12-11","k":"o","a":["iphone"],"g":{"duo":1,"tduoA":1},"t":"애플, 9월 Duo 영상을 연말 광고로 재공개","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/apple-re-releases-iphone-duo-holiday-ad-76e01f4d"},
+  {"d":"2026-12-11","k":"o","a":["iphone"],"g":{"duo":1,"tduoA":1},"t":"애플, 크리스마스 앞두고 새 Duo 광고","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/apple-launches-new-iphone-duo-ad-ahead-of-christmas-7cede6c8"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{},"t":"구글 Gemini 스마트 글래스, 아이폰에서 먼저 지원","src":"AppleInsider · HB 요약","u":"https://headlinesbriefing.com/mobi/appleinsider/google-smart-glasses-launch-for-iphone-before-apple-6d314ee1"},
+  {"d":"2026-12-11","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"에어 3 없을 수도: 로드맵에서 제외 보도","src":"Lapaas Voice","u":"https://lapaasvoice.com/iphone-air-3-might-not-exist-as-apple-reportedly-removes-model-from-future-roadmap"},
+  {"d":"2026-12-11","k":"r","a":["mac"],"g":{"mrc":0},"t":"macOS 27.3 RC 개인정보 알림: 어떤 앱이 Mac을 제어하나","src":"macos-tahoe.com","u":"https://macos-tahoe.com/blog/macos-27-3-privacy-live-activity-app-control/"},
+  {"d":"2026-12-11","k":"r","a":["mac"],"g":{"msale":0},"t":"미국 PC 출하, 2027년 6천만 대 아래로: Omdia","src":"Cloud News","u":"https://cloudnews.tech/us-pc-shipments-will-drop-below-60-million-units-in-2027-omdia-forecasts/"},
+  {"d":"2026-12-11","k":"r","a":["mac"],"g":{},"t":"다운로드 폴더를 훨씬 깔끔하게 만든 macOS 설정 하나","src":"9to5Mac","u":"https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/"},
+  {"d":"2026-12-11","k":"r","a":["iphone","ai"],"g":{"trc":1},"t":"iOS 27.3, Apple Fitness+를 써 볼 새 이유","src":"9to5Mac","u":"https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/"},
+  {"d":"2026-12-11","k":"r","a":["ipad"],"g":{"ip27":0},"t":"iPad 12: 애플의 다음 보급형 iPad는 언제 나오고 무엇이 달라지나","src":"Macworld","u":"https://www.macworld.com/article/3030272/2027-ipad-a19-rumors-design-display-specs-release-price.html"},
+  {"d":"2026-12-11","k":"r","a":["ipad"],"g":{},"t":"iPad는 이제 대체 무엇인가?","src":"Macworld","u":"https://www.macworld.com/article/3302208/what-even-is-an-ipad-anymore.html"},
+  {"d":"2026-12-11","k":"r","a":["ipad"],"g":{"ip27":0},"t":"iPad, 지금 살까 기다릴까: 가장 좋은 구매 시기","src":"Macworld","u":"https://www.macworld.com/article/668918/when-is-the-best-time-to-buy-an-ipad.html"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tduoN":1},"t":"iPhone Duo, CNET 내구 시험에서 100만 회 접힘 통과","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/11/apples-iphone-duo-passes-1-million-folds-in-cnet-stress-test-with-video/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{"tair3":-1},"t":"iPhone Air, 두 세대 만에 끝날 수도","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/11/apples-iphone-air-may-end-after-just-two-generations/"},
+  {"d":"2026-12-11","k":"r","a":["ai"],"g":{},"t":"HomeView 27.3, Grok·Claude·Gemini 등 서드파티 AI 앱에 문 열어","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/11/apples-homeview-27-3-adds-soundscapes-app-opens-door-to-grok-claude-gemini-other-third-party-ai-apps/"},
+  {"d":"2026-12-11","k":"r","a":["mac","iphone","ai"],"g":{"trc":0},"t":"iOS 27.3·macOS 27.3, 연말 출시 앞두고 주요 기능 준비","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/11/apples-ios-27-3-macos-27-3-and-companion-updates-prepare-key-features-for-year-end-release/"},
+  {"d":"2026-12-11","k":"r","a":["iphone"],"g":{},"t":"애플 C2 모뎀 진전…미국용 iPhone 18 Pro Max는 퀄컴 부품 유지","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/11/apples-c2-modem-advances-in-house-connectivity-while-qualcomm-remains-on-u-s-iphone-18-pro-max/"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"duo2":0},"t":"iP Duo 2 출시일·가격 전망: $2,000 유지 또는 소폭 인상","src":"PhoneArena","u":"https://www.phonearena.com/apple-iphone-duo-2-release-date-price-features-news","id":"pad"},
+  {"d":"2026-12-12","k":"r","a":["iphone","ai"],"g":{"duo":0,"t273":0,"tduoN":0},"t":"주간 톱 스토리: iOS 27.3, 2027년 초 출시 계획","src":"MacRumors","u":"https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/","id":"top"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"Duo 킥스탠드 문제, MagSafe 팝소켓으로 해결","src":"9to5Mac","u":"https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"duo":1,"tduoP":1,"tduoA":1},"t":"12월 7–11일 애플 주요 뉴스 모음","src":"MacTech","u":"https://www.mactech.com/2026/12/12/top-apple-related-stories-for-the-week-of-december-7-11/"},
+  {"d":"2026-12-12","k":"o","a":["iphone"],"g":{"duo":1,"tduoP":1,"tduoA":1},"t":"두 달 묵힌 광고 꺼낸 애플…Duo 재고 풀리자 마케팅 시동","src":"뉴스스페이스","u":"https://www.newsspace.kr/news/article.html?no=17320"},
+  {"d":"2026-12-12","k":"o","a":["iphone"],"g":{"tpay":0},"t":"Apple Pay에서 PayPal ‘Pay Later’ 사용 가능","src":"MacRumors","u":"https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"tpay":0},"t":"PayPal Pay Later, Apple Pay 결제 옵션으로 확대","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options"},
+  {"d":"2026-12-12","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"애플, 에어 2 이후 에어 라인업 종료설","src":"Journalarta","u":"https://journalarta.com/en/2026/12/12/apple-reportedly-killing-iphone-air-after-2027/"},
+  {"d":"2026-12-12","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"에어 3 계획 없다…슬림폰 판매 부진","src":"SmartHouse","u":"https://www.smarthouse.com.au/apple-reportedly-has-no-plans-for-iphone-air-3-as-slim-smartphone-sales-disappoint/"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"tgre":1},"t":"터너스, 프랑스 R&D 연구소 방문하고 ISS 우주인 만나","src":"The Mac Observer","u":"https://www.macobserver.com/news/john-ternus-visits-apples-french-rd-lab-and-meets-iss-astronaut/"},
+  {"d":"2026-12-12","k":"r","a":["iphone","ai"],"g":{"trc":1},"t":"iOS 27.3에서 기대되는 기능 7가지","src":"Sportskeeda","u":"https://tech.sportskeeda.com/mobiles/7-features-expect-ios-27-3"},
+  {"d":"2026-12-12","k":"m","a":["iphone"],"g":{"p20":0,"pm20":0,"tp20":0},"t":"애플, 곡면·평면 iP20 Pro 모두 낼 수도","src":"RS Web Solutions","u":"https://www.rswebsols.com/news/apple-might-release-both-curved-and-flat-variants-of-the-iphone-20-pro/"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"duo":1,"tduoA":1},"t":"Duo 새 광고, 공급이 연말에 맞춰 회복","src":"GSMArena · HB 요약","u":"https://headlinesbriefing.com/mobi/gsmarena/new-iphone-duo-ad-arrives-as-supply-catches-up-just-in-time-for-the-holidays-4ea8e54f"},
+  {"d":"2026-12-12","k":"r","a":["iphone"],"g":{"tpay":0},"t":"PayPal, 미국 Apple Pay에 후불 대출 추가","src":"Archyde","u":"https://www.archyde.com/paypal-adds-buy-now-pay-later-loans-to-apple-pay-in-us-including-in-store-virtual-card/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"n18":-1,"n18e":0,"tspr":-1},"t":"애플, 3월까지 iP18e·iP18 등 공개 계획 (거먼)","src":"MacRumors","u":"https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/","id":"mr13"},
+  {"d":"2026-12-13","k":"r","a":["iphone","ipad","mac"],"g":{"p20":1,"pm20":0,"tlin":1},"t":"내년 Pro·Pro Max ‘대대적 개편’ 전망 (거먼)","src":"MacRumors","u":"https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/","id":"ovh"},
+  {"d":"2026-12-13","k":"r","a":["iphone","ipad","mac"],"g":{"tlin":1},"t":"아이폰 20주년, 역대 최대 규모 신제품 출시 준비","src":"PYMNTS","u":"https://pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday"},
+  {"d":"2026-12-13","k":"m","a":["iphone"],"g":{"n18":0,"n18e":0,"air2":0,"tspr":0},"t":"iP18·18e·에어 2, 봄 이벤트 등장 전망 (대만발)","src":"Wisevoter","u":"https://wisevoter.com/world/2026/12/13/iphone-18-18e-air-2-spring-2027-launch","id":"wv"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"n18":0,"n18e":0,"air2":0,"tspr":0},"t":"iP18·18e·에어 2, 2–4월 봄 출시 계획 보도","src":"World Today News","u":"https://www.world-today-news.com/apple-reportedly-plans-spring-2027-launch-for-iphone-18-18e-and-air-2/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"e17":-1},"t":"아이폰 17e 가격·사양 정리: 256GB $699","src":"A Digital Boom","u":"https://adigitalboom.com/tech/iphone-17e/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"duo":-1,"tduoN":-1},"t":"기술 헤드라인 12.13: Duo 킥스탠드 대안, Apple Pay 할부","src":"Headlines Briefing","u":"https://headlinesbriefing.substack.com/p/technology-sunday-december-13-2026"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"tpay":0},"t":"PayPal, 후불결제를 Apple Pay에 직접 연동","src":"Digital Trends","u":"https://www.digitaltrends.com/phones/paypal-buy-now-pay-later-apple-pay/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"tpay":-1},"t":"Apple Pay 안의 PayPal 대출, 이자 최대 연 35.99%","src":"tech-ish","u":"https://tech-ish.com/2026/12/13/paypal-pay-later-apple-pay/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"tpay":0},"t":"Apple Pay, 미국서 PayPal 할부 옵션 추가","src":"The Apple Post","u":"https://www.theapplepost.com/2026/12/13/74829/apple-pay-gains-paypals-buy-now-pay-later-financing-options-in-the-u-s/"},
+  {"d":"2026-12-13","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"아이폰 에어 3, 2027–2028 로드맵에서 빠져","src":"Archynewsy","u":"https://www.archynewsy.com/apple-omits-iphone-air-3-from-2027-2028-roadmap-potential-shelving-reported/"},
+  {"d":"2026-12-13","k":"m","a":["iphone"],"g":{"p20":-1,"pm20":0,"tp20":-1},"t":"곡면 iP20 Pro는 구하기 힘든 세라믹 한정판일 수도","src":"Gizchina","u":"https://gizchina.com/apple/why-the-curved-iphone-20-pro-could-be-hard-to-get-in-2027"},
+  {"d":"2026-12-13","k":"m","a":["iphone"],"g":{"p20":-1,"pm20":0,"tp20":-1},"t":"iP20 Pro 4종 계획, 엣지투엣지 화면은 2종만","src":"Basic Tutorials","u":"https://basic-tutorials.com/news/iphone-20-pro-apple-is-reportedly-planning-four-models-only-two-of-which-will-have-an-edge-to-edge-display/"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{"tpay":0},"t":"PayPal Pay Later, Apple Pay 사용자에게 제공","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/paypal-pay-later-now-available-for-apple-pay-users-7bf9112d"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{},"t":"Anthropic, CarPlay용 Claude Duet 출시","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/anthropic-launches-claude-duet-for-carplay-c344c02b"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{},"t":"iOS 27 연동 AirPods 맞춤 EQ 추가","src":"9to5Mac · HB 요약","u":"https://headlinesbriefing.com/mobi/9to5mac/apple-custom-eq-airpods-ios-27-simplicity-59745b4f"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{},"t":"GTA VI 게임 속 폰에서 iOS 27 구동하는 모드","src":"MacRumors · HB 요약","u":"https://headlinesbriefing.com/mobi/macrumors/gta-vi-ios-27-mod-showcased-48adb108"},
+  {"d":"2026-12-13","k":"r","a":["iphone"],"g":{},"t":"교통 단속 때 운전자를 돕는 Siri 단축어","src":"Engadget · HB 요약","u":"https://headlinesbriefing.com/mobi/engadget/custom-siri-shortcut-protects-drivers-during-traffic-stops-6a956d1b"},
+  {"d":"2026-12-13","k":"r","a":["iphone","ipad","mac"],"g":{"tlin":0},"t":"iOS 28, 아이폰 멀티태스킹 개편 루머","src":"MacRumors","u":"https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"},
+  {"d":"2026-12-13","k":"r","a":["iphone","ipad","mac"],"g":{"tlin":1},"t":"애플 2027년 계획: iP20 Pro, 글래스, 로봇","src":"iPhone in Canada","u":"https://www.iphoneincanada.ca/2026/12/13/apple-2027-roadmap-iphone-20-glasses-m7-ios-28/"},
+  {"d":"2026-12-13","k":"r","a":["iphone","ipad","mac"],"g":{"tlin":1},"t":"20주년 공세: 역대 최다 아이폰과 첫 스마트 글래스","src":"Finexus","u":"https://api.finexus.net/api/news/earnings/136915/html"},
+  {"d":"2026-12-13","k":"m","a":["iphone"],"g":{"air":-1,"tair3":-1},"t":"애플, 2027–2028년 에어 3 계획 없다는 보도","src":"Blaze Trends","u":"https://blazetrends.com/apple-reportedly-has-no-iphone-air-3-planned-for-2027-or-2028/"},
+  {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":1},"t":"애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로","src":"MacRumors","u":"https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"},
+  {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":1},"t":"기본형 맥북 프로, M7과 함께 Dynamic Island 탑재 전망","src":"Appdook","u":"https://appdook.com/news/m7-macbook-pro-dynamic-island-2027"},
+  {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":0},"t":"애플, 내년 새 맥북 출시 전망","src":"Matrix News","u":"https://web.matrixnews.in/news/xe3i4obpegnuy/apple-is-expected-to-release-new-macbook-models-next-year"},
+  {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":0},"t":"애플의 2027년 Mac 계획: 새 맥북과 칩 개편","src":"Kicks and Grips","u":"https://kicksandgrips.com/news/apple-s-2027-mac-plans-new-macbooks-and-a-chip-shake-up"},
+  {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":0},"t":"애플, 2027년 거의 전 제품 교체…M7 Mac은 M6 Pro 건너뛰어","src":"Chip Dispatch","u":"https://chipdispatch.com/articles/apple-plans-near-total-product-refresh-iphone-20th-year"}
+ ],
+ "topics": [
+  {
+   "imp": 2,
+   "key": "tp20",
+   "name": "iP20 Pro 4종·디자인 루머",
+   "toks": [
+    "tp20"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tpri",
+   "name": "iP20 Pro 가격 인상 전망",
+   "toks": [
+    "tpri"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tlin",
+   "name": "2027년 최대 출시·iOS 28 전망",
+   "toks": [
+    "tlin"
+   ],
+   "areas": [
+    "iphone",
+    "ipad",
+    "mac"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tspr",
+   "name": "iP18·18e 3월 공개설",
+   "toks": [
+    "tspr"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "tduoP",
+   "name": "Duo 전용 앱 50만 개 돌파",
+   "toks": [
+    "tduoP"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tduoN",
+   "name": "Duo 화면 균열·시장성 의문",
+   "toks": [
+    "tduoN"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tduoA",
+   "name": "Duo 광고 공개·품귀 해소",
+   "toks": [
+    "tduoA"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "tair3",
+   "name": "에어 3 제외설",
+   "toks": [
+    "tair3"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "tgre",
+   "name": "그르노블 카메라 연구소 공개",
+   "toks": [
+    "tgre"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 2,
+   "key": "tmf",
+   "name": "할부 미납 시 아이폰 잠금",
+   "toks": [
+    "tmf"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "tpay",
+   "name": "Apple Pay에 PayPal 할부",
+   "toks": [
+    "tpay"
+   ],
+   "areas": [
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "t273",
+   "name": "iOS 27.3 배포",
+   "toks": [
+    "t273"
+   ],
+   "areas": [
+    "iphone",
+    "ai"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "trc",
+   "name": "iOS 27.3 출시 후보(RC) 배포",
+   "toks": [
+    "trc"
+   ],
+   "areas": [
+    "iphone",
+    "ai"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "tagent",
+   "name": "AI 에이전트 App Store 논의",
+   "toks": [
+    "tagent"
+   ],
+   "areas": [
+    "ai",
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "tsett",
+   "name": "Siri 합의금 청구 마감",
+   "toks": [
+    "tsett"
+   ],
+   "areas": [
+    "ai",
+    "iphone"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "mrc",
+   "name": "macOS 27.3 RC",
+   "toks": [
+    "mrc"
+   ],
+   "areas": [
+    "mac"
+   ]
+  },
+  {
+   "imp": 1,
+   "key": "mrep",
+   "name": "셀프 수리 확대",
+   "toks": [
+    "mrep"
+   ],
+   "areas": [
+    "mac",
+    "ipad"
+   ]
+  },
+  {
+   "imp": 2,
+   "key": "mpwm",
+   "name": "PROLED 맥북 프로",
+   "toks": [
+    "mpwm"
+   ],
+   "areas": [
+    "mac"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "msale",
+   "name": "미국 PC 출하 1위",
+   "toks": [
+    "msale"
+   ],
+   "areas": [
+    "mac"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "m27",
+   "name": "2027년 Mac 전망",
+   "toks": [
+    "m27"
+   ],
+   "areas": [
+    "mac"
+   ]
+  },
+  {
+   "imp": 3,
+   "key": "ip27",
+   "name": "2027년 iPad 3종 전망",
+   "toks": [
+    "ip27"
+   ],
+   "areas": [
+    "ipad"
+   ]
+  }
+ ],
+ "sum": {
+  "tp20": "ETNews가 12월 10일 애플이 2027년 하반기용 <mark>Pro 4종</mark>을 개발 중이라고 보도했습니다. <mark>4면 곡면 화면</mark> 2종과 기존 평면 2종입니다. 앞서 웨이보 유출자는 3D 프린팅 티타늄으로 강성이 <mark>30% 이상</mark> 높아진다고 주장했고, 곡면 모델이 더 비쌀 것이라는 전망이 뒤따랐습니다.",
+  "tpri": "새 디자인과 <mark>메모리 가격 급등</mark>이 겹쳐 iP20 Pro가 비싸질 것이라는 전망이 이어졌습니다. 곡면 기념 모델은 더 비싸게, 평면 모델은 <mark>낮은 가격대</mark>로 나눠 인상 부담을 줄인다는 해석이 나옵니다. <mark>유출된 가격은 아직 없습니다.</mark>",
+  "tlin": "블룸버그 거먼이 2027년을 <mark>애플 역사상 최대 신제품 공세</mark>의 해로 전망했습니다. 아이폰만 <mark>6종</mark>으로, 봄에 18·18e·에어 2, 가을에 20 Pro 2종과 2세대 Duo가 예상됩니다. 국내에서는 최대 8종 관측도 나왔습니다.",
+  "tspr": "거먼이 12월 13일 iP18 basic과 18e를 <mark>3월까지</mark> 공개한다고 재확인했습니다. 둘 다 A20 칩과 9GB 램이지만 <mark>큰 업그레이드는 아니라는</mark> 평가입니다. 대만발 보도는 세 모델이 <mark>봄 이벤트</mark>에 함께 나온다고 전했습니다.",
+  "tduoP": "애플이 12월 15일 Duo 최적화 앱이 <mark>50만 개</mark>를 넘었다고 밝혔습니다. 한 달 전 20만 개에서 두 배 넘게 늘었습니다. 배송 지연이 풀려 <mark>연내 수령</mark>이 가능해졌고, 애플은 미뤄 둔 광고를 내보내며 <mark>마케팅을 본격화</mark>했습니다.",
+  "tduoN": "출시 직후 불거진 <mark>내부 화면 균열</mark> 논란이 이어졌습니다. 6주 사용기에서는 <mark>주름이 더 깊어졌다</mark>는 평가가 나왔고, 폴더블이 시장에 안착할지 의문을 제기하는 기사와 <mark>킥스탠드 불만</mark>도 있었습니다.",
+  "tduoA": "애플이 12월 10일 <mark>Duo 광고</mark>를 내보냈습니다. 공급 부족 탓에 미뤄 온 영상입니다. 미국 거의 모든 애플스토어에서 <mark>매장 픽업</mark>이 가능해졌고 주문분이 <mark>크리스마스 전</mark>에 도착하게 되면서 마케팅이 본격화됐습니다.",
+  "tair3": "웨이보 유출자가 애플의 2027–2028년 계획에 <mark>에어 3가 없다</mark>고 주장했습니다. 여러 매체가 받아 쓰면서 봄에 나올 에어 2가 <mark>라인업의 마지막</mark>이 될 수 있다는 관측이 퍼졌습니다. 출처는 한 곳뿐인 루머입니다.",
+  "tgre": "터너스 CEO가 첫 프랑스 공식 방문에 맞춰 <mark>그르노블 기술 센터</mark>를 공개했습니다. 아이폰 카메라 센서와 레이저를 개발하는 곳으로, iP18 Pro의 <mark>화면 아래 Face ID</mark>와 Duo 근접 센서에 기여했습니다. 그는 ISS에 아이폰을 가져간 우주인 소피 아드노도 만났습니다.",
+  "tmf": "애플이 <mark>Managed Financing</mark>을 공개했습니다. 할부로 산 아이폰의 납부가 밀리면 대출 기관이 <mark>제한 모드</mark>로 전환해 대부분의 앱을 막을 수 있습니다. 전화·메시지 등 11개 앱만 남으며, 현재는 <mark>남아프리카공화국</mark>에서만 제공됩니다.",
+  "tpay": "PayPal의 후불결제가 미국에서 <mark>Apple Pay 결제 화면에 직접</mark> 들어왔습니다. 아이폰에서 앱을 바꾸지 않고 4회 분할이나 월 할부를 신청할 수 있고, 일부 매체는 <mark>최대 연 35.99%</mark> 이자를 지적했습니다.",
+  "t273": "12월 14일 배포된 iOS 27 최대 업데이트입니다. <mark>건강 앱 전면 개편</mark>과 Siri AI 기능 확대, Safari 세로 탭이 핵심이고, 동시에 Siri AI에 <mark>하루 사용 한도</mark>가 생겼습니다. iPhone 11 이후 기종이 대상입니다.",
+  "trc": "12월 7일 iOS 27.3 <mark>릴리스 후보(RC)</mark>가 개발자에게 배포됐습니다. RC에서 Soundscapes 아이콘, 손상된 AirTag 경고, HomeView의 <mark>타사 AI 챗봇 지원</mark>이 발견됐고, 매체들은 정식 배포를 <mark>12월 14일</mark>로 예상했습니다.",
+  "tagent": "거먼이 애플이 <mark>AI 에이전트용 App Store</mark>를 내부에서 논의했다고 전했습니다. 앱을 받으면 그 앱의 에이전트도 함께 설치되는 방식입니다. 연 200억 달러 규모의 App Store 사업을 지키려는 구상이며, 페더리기는 <mark>iOS 전면 재구축에 반대</mark>한 것으로 알려졌습니다.",
+  "tsett": "Siri 기능 지연을 둘러싼 <mark>2억 5천만 달러</mark> 집단소송 합의의 청구 마감이 <mark>12월 21일</mark>로 다가왔습니다. 미국에서 iPhone 15 Pro와 iPhone 16 계열을 산 사람이 대상이고 기기당 <mark>최대 95달러</mark>를 받을 수 있습니다.",
+  "mrc": "12월 7일 macOS 27.3 <mark>릴리스 후보(RC)</mark>가 나왔습니다. 다른 앱을 제어하는 앱이 있으면 뜨는 <mark>개인정보 Live Activity</mark>가 지나치다는 불만이 베타 내내 이어졌고, RC는 터미널 우회를 막는 대신 <mark>앱별로 끄는 설정</mark>을 추가했습니다.",
+  "mrep": "애플이 12월 8일 셀프 수리 스토어를 넓혔습니다. <mark>Magic Keyboard·Mouse·Trackpad 배터리</mark>가 처음 포함됐고, PROLED 맥북 프로와 M6 14인치 맥북 프로, A20 Pro iPad mini 부품도 추가됐습니다. 미국·캐나다·유럽 대상이며 <mark>디스플레이 교체는 최대 약 $967</mark>로 비싸다는 지적도 있습니다.",
+  "mpwm": "PROLED 맥북 프로에서 <mark>눈 피로·두통·어지럼</mark>을 겪었다는 신고가 이어지자, 애플 지원팀이 일부 구매자에게 직접 연락해 상황을 묻고 있다고 MacRumors가 전했습니다. Notebookcheck 측정으로는 화면이 <mark>약 240Hz PWM</mark>으로 밝기를 조절합니다. macOS에는 이를 끄는 설정이 없어 <mark>소프트웨어로 해결될지는 불확실</mark>합니다.",
+  "msale": "Omdia 집계에서 애플이 3분기 미국 PC 출하 <mark>1위(점유율 22.6%)</mark>에 올랐습니다. 시장 전체가 13.6% 줄었는데 애플은 <mark>8.9% 늘었고</mark>, 증가분은 전부 <mark>$700 미만 MacBook Neo</mark> 가격대에서 나왔습니다. 반면 메모리 공급 부족이 연말 분기 Mac 판매를 제약할 수 있다는 분석도 나왔습니다.",
+  "m27": "거먼이 2027년 Mac 계획을 전했습니다. <mark>3월까지</mark> A19 Pro·12GB의 MacBook Neo와 M6 MacBook Air가 나오고, 14인치 기본형 맥북 프로는 <mark>M7</mark>과 함께 Dynamic Island를 얻을 수 있습니다. 애플은 <mark>M6 Pro·Max를 건너뜁니다.</mark>"
+ }
+}
