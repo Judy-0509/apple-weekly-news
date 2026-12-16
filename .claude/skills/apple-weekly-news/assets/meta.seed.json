@@ -1,0 +1,905 @@
+{
+ "asof": "",
+ "minTopic": 10,
+ "areas": [
+  [
+   "all",
+   "전체"
+  ],
+  [
+   "iphone",
+   "iPhone"
+  ],
+  [
+   "ipad",
+   "iPad"
+  ],
+  [
+   "mac",
+   "Mac"
+  ],
+  [
+   "ai",
+   "AI"
+  ]
+ ],
+ "weeks": {},
+ "forecasts": {
+  "iphone": {
+   "label": "iPhone",
+   "note": "거먼 전망 기준 6종 · 20 Pro 가격은 인상 추정치 · 번호는 아래 주석",
+   "items": [
+    {
+     "key": "n18",
+     "name": "iP18 basic",
+     "q": 0,
+     "price": 899,
+     "delta": 100,
+     "priceText": "Macworld 추정가는 $899입니다. 전작 iP17의 출시가 $799보다 $100 높습니다. 터너스 CEO가 메모리 가격 급등을 경고해 더 오를 여지도 있습니다.",
+     "timeText": "블룸버그 거먼이 12월 13일 “3월까지” 공개를 다시 확인했습니다. 다만 대만 경제일보는 양산 시작을 3월 말로 전해 시점이 조금 엇갈립니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 3월까지 iP18e·iP18 등 공개 계획 (거먼)",
+       "u": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "위키트리",
+       "t": "아이폰18, 2027년 3월까지 공개…업그레이드 폭은 크지 않아",
+       "u": "https://www.wikitree.co.kr/articles/1183220"
+      },
+      {
+       "d": "2026-12-16",
+       "src": "디지털포커스",
+       "t": "iP18·18e·에어 2, 3월 말 양산 시작 전망",
+       "u": "https://digitalfocus.news/news/articleView.html?idxno=26417"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-15",
+       "src": "IBTimes UK",
+       "t": "터너스 “전례 없는” 메모리 가격 경고…iP18 가격은 아직 미정",
+       "u": "https://www.ibtimes.co.uk/apple-memory-costs-iphone-18-prices-1838572"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Yahoo Finance",
+       "t": "터너스의 경고: iP18을 기다리는 사람이 알아야 할 것",
+       "u": "https://finance.yahoo.com/technology/articles/apples-john-ternus-warning-anyone-120300812.html"
+      }
+     ],
+     "sup": [
+      5
+     ]
+    },
+    {
+     "key": "n18e",
+     "name": "iP18e",
+     "q": 0,
+     "price": 699,
+     "delta": 100,
+     "priceText": "Macworld 추정가는 $699입니다. 전작 iP17e의 출시가 $599보다 $100 높습니다.",
+     "timeText": "iP18 basic과 같은 일정으로 묶여 보도됩니다. 생산은 페가트론이 맡는다는 보도가 있습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 3월까지 iP18e·iP18 등 공개 계획 (거먼)",
+       "u": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "위키트리",
+       "t": "아이폰18, 2027년 3월까지 공개…업그레이드 폭은 크지 않아",
+       "u": "https://www.wikitree.co.kr/articles/1183220"
+      },
+      {
+       "d": "2026-12-16",
+       "src": "디지털포커스",
+       "t": "iP18·18e·에어 2, 3월 말 양산 시작 전망",
+       "u": "https://digitalfocus.news/news/articleView.html?idxno=26417"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-15",
+       "src": "IBTimes UK",
+       "t": "터너스 “전례 없는” 메모리 가격 경고…iP18 가격은 아직 미정",
+       "u": "https://www.ibtimes.co.uk/apple-memory-costs-iphone-18-prices-1838572"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Yahoo Finance",
+       "t": "터너스의 경고: iP18을 기다리는 사람이 알아야 할 것",
+       "u": "https://finance.yahoo.com/technology/articles/apples-john-ternus-warning-anyone-120300812.html"
+      }
+     ],
+     "sup": [
+      5
+     ]
+    },
+    {
+     "key": "air2",
+     "name": "iP Air 2",
+     "q": 1,
+     "price": 1099,
+     "delta": 100,
+     "priceText": "Macworld 추정 범위 $999–$1,099의 상단입니다. 현행 iP Air가 이미 $1,099라 그대로 가면 전작 출시가 $999보다 $100 높습니다.",
+     "timeText": "거먼은 에어 2를 생산이 뒤처진 “2차 물량”으로 분류해, 18·18e보다 늦은 봄으로 봅니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-12",
+       "src": "MacRumors",
+       "t": "주간 톱 스토리: iOS 27.3, 2027년 초 출시 계획",
+       "u": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Beebom",
+       "t": "20주년 2027년, 역대 가장 많은 아이폰 출시 전망",
+       "u": "https://gadgets.beebom.com/news/apple-biggest-iphone-launch-year-2027"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-10",
+       "src": "Macworld",
+       "t": "iP Air 2 출시일·가격·사양 루머 정리: $999–$1,099 추정",
+       "u": "https://www.macworld.com/article/3197343/iphone-air-2-release-date-price-features-and-latest-rumors.html"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Yahoo Finance",
+       "t": "터너스의 경고: iP18을 기다리는 사람이 알아야 할 것",
+       "u": "https://finance.yahoo.com/technology/articles/apples-john-ternus-warning-anyone-120300812.html"
+      }
+     ],
+     "sup": [
+      3
+     ]
+    },
+    {
+     "key": "p20",
+     "name": "iP20 Pro",
+     "q": 2,
+     "price": 1299,
+     "delta": 100,
+     "priceText": "유출된 가격은 없습니다. 인상을 점치는 추정(The Optimist)의 $1,299를 넣었습니다. 4면 곡면 화면의 제조 비용과 메모리 가격 상승, 2026년 18 Pro의 $100 인상이 근거로 거론됩니다.",
+     "timeText": "거먼이 가을에 대대적 개편을 예고했고, ETNews는 2027년 하반기용 Pro 4종 개발을 보도했습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "내년 Pro·Pro Max ‘대대적 개편’ 전망 (거먼)",
+       "u": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/"
+      },
+      {
+       "d": "2026-12-10",
+       "src": "9to5Mac",
+       "t": "‘아이폰 20’ 4종 유출이 던지는 라인업 질문",
+       "u": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "디지털투데이",
+       "t": "20주년 ‘아이폰20 프로’ 4종설 부상",
+       "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-15",
+       "src": "9to5Mac",
+       "t": "iP20 Pro 루머를 이해하는 한 가지 방법",
+       "u": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "Tom’s Guide",
+       "t": "애플, iP20 Pro 두 버전 낼 듯…가격 인상 가능성",
+       "u": "https://www.tomsguide.com/phones/iphones/apple-will-reportedly-release-two-versions-of-the-iphone-20-pro-a-standard-one-and-one-with-bent-glass"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "Yahoo Tech",
+       "t": "iP20 Pro 두 가지 디자인설, 기념 모델은 더 비싸게",
+       "u": "https://tech.yahoo.com/phones/articles/iphone-20-pro-rumored-two-183944327.html"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "The Optimist",
+       "t": "2027 라인업 8종 정리: iP20 Pro $1,299, Pro Max $1,399–1,499 추정",
+       "u": "https://theoptimist.news/iphone-19-release-date/"
+      }
+     ],
+     "sup": [
+      1,
+      2
+     ]
+    },
+    {
+     "key": "pm20",
+     "name": "iP20 Pro Max",
+     "q": 2,
+     "price": 1399,
+     "delta": 100,
+     "priceText": "유출된 가격은 없습니다. 추정 범위 $1,399–1,499 가운데 하단인 $1,399를 넣었습니다. 근거는 20 Pro와 같습니다.",
+     "timeText": "iP20 Pro와 같은 가을 일정으로 함께 거론됩니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "내년 Pro·Pro Max ‘대대적 개편’ 전망 (거먼)",
+       "u": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/"
+      },
+      {
+       "d": "2026-12-10",
+       "src": "9to5Mac",
+       "t": "‘아이폰 20’ 4종 유출이 던지는 라인업 질문",
+       "u": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "디지털투데이",
+       "t": "20주년 ‘아이폰20 프로’ 4종설 부상",
+       "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-15",
+       "src": "9to5Mac",
+       "t": "iP20 Pro 루머를 이해하는 한 가지 방법",
+       "u": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "Tom’s Guide",
+       "t": "애플, iP20 Pro 두 버전 낼 듯…가격 인상 가능성",
+       "u": "https://www.tomsguide.com/phones/iphones/apple-will-reportedly-release-two-versions-of-the-iphone-20-pro-a-standard-one-and-one-with-bent-glass"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "The Optimist",
+       "t": "2027 라인업 8종 정리: iP20 Pro $1,299, Pro Max $1,399–1,499 추정",
+       "u": "https://theoptimist.news/iphone-19-release-date/"
+      }
+     ],
+     "sup": [
+      1,
+      2
+     ]
+    },
+    {
+     "key": "duo2",
+     "name": "iP Duo 2",
+     "q": 2,
+     "price": 1999,
+     "delta": 0,
+     "priceText": "유출된 가격은 없습니다. PhoneArena는 $2,000 선 유지 또는 소폭 인상을 예상하며, 더 싸지지는 않을 것으로 봅니다.",
+     "timeText": "거먼은 가을에 변화 폭이 작은 2세대 Duo가 나온다고 전했습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-14",
+       "src": "Macworld",
+       "t": "애플, 2027년 아이폰 최소 6종 준비",
+       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "머니투데이",
+       "t": "터너스 CEO “AI에 소극적 아냐”…내년 신제품 쏟아낸다",
+       "u": "https://www.mt.co.kr/tech/2026/12/14/2026121408542162962"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Beebom",
+       "t": "20주년 2027년, 역대 가장 많은 아이폰 출시 전망",
+       "u": "https://gadgets.beebom.com/news/apple-biggest-iphone-launch-year-2027"
+      }
+     ],
+     "priceLinks": [
+      {
+       "d": "2026-12-12",
+       "src": "PhoneArena",
+       "t": "iP Duo 2 출시일·가격 전망: $2,000 유지 또는 소폭 인상",
+       "u": "https://www.phonearena.com/apple-iphone-duo-2-release-date-price-features-news"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "PhoneArena",
+       "t": "iP Duo 2 예상 사양: 256GB $1,999",
+       "u": "https://www.phonearena.com/phones/Apple-iPhone-Duo-2_id13055"
+      }
+     ],
+     "sup": [
+      4
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "n": 1,
+     "title": "iP20 Pro·Pro Max 평면형 (존재 불확실)",
+     "text": "ETNews와 유출자들은 곡면형과 별도로 평면 화면 Pro 2종이 함께 나온다고 전합니다. 사실이면 가을 Pro는 4종, 2027년 아이폰은 최대 8종입니다. 곡면형보다 낮은 가격대가 될 것이라는 해석이 있지만 유출된 가격은 없어 차트에는 넣지 않았습니다.",
+     "links": [
+      {
+       "d": "2026-12-10",
+       "src": "9to5Mac",
+       "t": "‘아이폰 20’ 4종 유출이 던지는 라인업 질문",
+       "u": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "디지털투데이",
+       "t": "20주년 ‘아이폰20 프로’ 4종설 부상",
+       "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "Tom’s Guide",
+       "t": "애플, iP20 Pro 두 버전 낼 듯…가격 인상 가능성",
+       "u": "https://www.tomsguide.com/phones/iphones/apple-will-reportedly-release-two-versions-of-the-iphone-20-pro-a-standard-one-and-one-with-bent-glass"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "iP20 Pro·Pro Max 가격 (추정)",
+     "text": "확정 정보가 아니라 한 매체의 추정입니다. 차트에는 Pro $1,299, Pro Max $1,399(추정 범위 하단)를 넣었고, Pro Max는 $1,499까지 거론됩니다. 전작과 같은 $1,199·$1,299로 동결될 가능성도 남아 있습니다.",
+     "links": [
+      {
+       "d": "2026-12-15",
+       "src": "The Optimist",
+       "t": "2027 라인업 8종 정리: iP20 Pro $1,299, Pro Max $1,399–1,499 추정",
+       "u": "https://theoptimist.news/iphone-19-release-date/"
+      },
+      {
+       "d": "2026-12-11",
+       "src": "Yahoo Tech",
+       "t": "iP20 Pro 두 가지 디자인설, 기념 모델은 더 비싸게",
+       "u": "https://tech.yahoo.com/phones/articles/iphone-20-pro-rumored-two-183944327.html"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "iP Air 2 가격 (추정 범위)",
+     "text": "Macworld 추정 범위는 $999–1,099이며 차트는 상단값입니다.",
+     "links": [
+      {
+       "d": "2026-12-10",
+       "src": "Macworld",
+       "t": "iP Air 2 출시일·가격·사양 루머 정리: $999–$1,099 추정",
+       "u": "https://www.macworld.com/article/3197343/iphone-air-2-release-date-price-features-and-latest-rumors.html"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "iP Duo 2 가격 (추정)",
+     "text": "PhoneArena는 256GB $1,999, 즉 $2,000 선 유지 또는 소폭 인상을 예상합니다.",
+     "links": [
+      {
+       "d": "2026-12-12",
+       "src": "PhoneArena",
+       "t": "iP Duo 2 출시일·가격 전망: $2,000 유지 또는 소폭 인상",
+       "u": "https://www.phonearena.com/apple-iphone-duo-2-release-date-price-features-news"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "PhoneArena",
+       "t": "iP Duo 2 예상 사양: 256GB $1,999",
+       "u": "https://www.phonearena.com/phones/Apple-iPhone-Duo-2_id13055"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "iP18 basic·18e 가격 (추정)",
+     "text": "$899·$699는 Macworld 추정가입니다. 터너스 CEO의 메모리 가격 경고로 더 오를 여지가 있습니다.",
+     "links": [
+      {
+       "d": "2026-12-15",
+       "src": "IBTimes UK",
+       "t": "터너스 “전례 없는” 메모리 가격 경고…iP18 가격은 아직 미정",
+       "u": "https://www.ibtimes.co.uk/apple-memory-costs-iphone-18-prices-1838572"
+      },
+      {
+       "d": "2026-12-15",
+       "src": "Yahoo Finance",
+       "t": "터너스의 경고: iP18을 기다리는 사람이 알아야 할 것",
+       "u": "https://finance.yahoo.com/technology/articles/apples-john-ternus-warning-anyone-120300812.html"
+      }
+     ]
+    }
+   ],
+   "p0": 500,
+   "p1": 2200,
+   "ticks": [
+    700,
+    1000,
+    1300,
+    1600,
+    1900
+   ],
+   "past": [
+    {
+     "name": "iP17e",
+     "q": 0,
+     "price": 599,
+     "delta": 0,
+     "past": 1,
+     "timeText": "3월 2일 발표, 3월 11일 출시.",
+     "priceText": "256GB $599. 저장 공간을 두 배로 늘리고도 16e와 같은 값에 나왔습니다. 9월에 $699로 올랐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "iP18 Pro",
+     "q": 2,
+     "price": 1199,
+     "delta": 100,
+     "past": 1,
+     "timeText": "9월 9일 발표, 9월 18일 출시.",
+     "priceText": "256GB $1,199. 17 Pro($1,099)보다 $100 올랐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "iP18 Pro Max",
+     "q": 2,
+     "price": 1299,
+     "delta": 100,
+     "past": 1,
+     "timeText": "9월 9일 발표, 9월 18일 출시.",
+     "priceText": "256GB $1,299. 17 Pro Max($1,199)보다 $100 올랐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "iP Duo",
+     "q": 3,
+     "price": 1999,
+     "delta": 0,
+     "past": 1,
+     "timeText": "9월 9일 발표, 10월 출시. 애플의 첫 폴더블입니다.",
+     "priceText": "256GB $1,999. 첫 세대라 비교할 전작이 없습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    }
+   ],
+   "pastNote": "iPhone 18 기본형은 2026년 가을에 나오지 않고 2027년 봄으로 넘어갔습니다."
+  },
+  "ipad": {
+   "label": "iPad",
+   "note": "2027년 3종 · 가격은 현행가 유지 가정",
+   "p0": 250,
+   "p1": 1450,
+   "ticks": [
+    400,
+    600,
+    800,
+    1000,
+    1200
+   ],
+   "items": [
+    {
+     "key": "ipad12",
+     "name": "iPad 12",
+     "q": 0,
+     "price": 449,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 현행 11세대가 6월 인상 뒤 $449에서 시작해, 같은 값을 유지한다고 가정했습니다.",
+     "timeText": "거먼은 보급형 iPad가 iPhone 18·18e, MacBook Neo·Air와 함께 2~3월에 나온다고 전했습니다. A19 칩으로 Apple Intelligence를 지원하고 N1(Wi-Fi 7)·C1X 모뎀이 들어갑니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-09",
+       "src": "MacRumors",
+       "t": "새 iPad 3종, 2027년 상반기 출시 전망",
+       "u": "https://www.macrumors.com/2026/12/09/three-new-ipads-rumored-for-first-half-2027/"
+      },
+      {
+       "d": "2026-12-08",
+       "src": "9to5Mac",
+       "t": "새 iPad 3종 내년 초 출시: 무엇이 달라지나",
+       "u": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "MacDailyNews",
+       "t": "애플, 2027년 봄 맥북 에어·Neo·보급형 iPad 교체 예정",
+       "u": "https://macdailynews.com/2026/12/14/apple-sets-spring-2027-refresh-window-for-iphone-18-iphone-18e-macbook-air-macbook-neo-and-entry-level-ipad/"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      2
+     ]
+    },
+    {
+     "key": "ipadair",
+     "name": "Air (OLED)",
+     "q": 1,
+     "price": 749,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 현행 11인치 M4 모델의 시작가 $749를 그대로 뒀습니다.",
+     "timeText": "거먼은 OLED를 단 iPad Air가 2027년 상반기에 나온다고 전했습니다. MacRumors는 3~4월 공개 가능성과 M5 칩을 예상합니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-09",
+       "src": "MacRumors",
+       "t": "새 iPad 3종, 2027년 상반기 출시 전망",
+       "u": "https://www.macrumors.com/2026/12/09/three-new-ipads-rumored-for-first-half-2027/"
+      },
+      {
+       "d": "2026-12-08",
+       "src": "9to5Mac",
+       "t": "새 iPad 3종 내년 초 출시: 무엇이 달라지나",
+       "u": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      1,
+      3
+     ]
+    },
+    {
+     "key": "ipadpro",
+     "name": "Pro",
+     "q": 1,
+     "price": 1199,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 현행 11인치 M5 모델의 시작가 $1,199를 그대로 뒀습니다.",
+     "timeText": "거먼은 베이퍼 챔버 냉각을 넣은 iPad Pro가 2027년 상반기에 나온다고 전했습니다. 칩은 M6 또는 M7로 추정됩니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-09",
+       "src": "MacRumors",
+       "t": "새 iPad 3종, 2027년 상반기 출시 전망",
+       "u": "https://www.macrumors.com/2026/12/09/three-new-ipads-rumored-for-first-half-2027/"
+      },
+      {
+       "d": "2026-12-08",
+       "src": "9to5Mac",
+       "t": "새 iPad 3종 내년 초 출시: 무엇이 달라지나",
+       "u": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      1
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "n": 1,
+     "title": "iPad Air·Pro 시기 (불확실)",
+     "text": "보도는 \"상반기\"까지만 말합니다. 3~4월 공개 가능성도 거론돼 1분기 말로 당겨질 수 있고, 차트에서는 2분기에 뒀습니다.",
+     "links": [
+      {
+       "d": "2026-12-09",
+       "src": "MacRumors",
+       "t": "새 iPad 3종, 2027년 상반기 출시 전망",
+       "u": "https://www.macrumors.com/2026/12/09/three-new-ipads-rumored-for-first-half-2027/"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "iPad 12 가격 (가정)",
+     "text": "유출된 가격은 없습니다. 메모리 가격 상승이 이어지고 있어 $449보다 오를 여지가 있습니다.",
+     "links": []
+    },
+    {
+     "n": 3,
+     "title": "iPad Air 가격 (가정)",
+     "text": "OLED 전환으로 오를 수 있습니다. 10월에 OLED로 바뀐 iPad mini는 시작가가 $599에서 $699로 올랐습니다.",
+     "links": []
+    }
+   ],
+   "past": [
+    {
+     "name": "Air (M4)",
+     "q": 0,
+     "price": 599,
+     "delta": 0,
+     "past": 1,
+     "timeText": "3월 2일 발표, 3월 11일 출시.",
+     "priceText": "11인치 $599로 전작과 같았습니다. 6월 인상으로 $749가 됐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "mini (OLED)",
+     "q": 3,
+     "price": 699,
+     "delta": 200,
+     "past": 1,
+     "timeText": "10월 26일 발표, 11월 6일 출시.",
+     "priceText": "$699. 전작 출시가 $499보다 $200 높습니다(6월에 $599로 한 번 오른 뒤 신형에서 다시 인상).",
+     "timeLinks": [],
+     "priceLinks": []
+    }
+   ],
+   "pastNote": "iPad Pro(M5)는 2025년 10월 출시라 2026년 목록에 없습니다."
+  },
+  "mac": {
+   "label": "Mac",
+   "note": "MacBook은 Neo·Air·Pro로 줄여 적음 · 2027년 가격은 현행가 유지 가정",
+   "p0": 400,
+   "p1": 2500,
+   "ticks": [
+    700,
+    1000,
+    1300,
+    1600,
+    1900,
+    2200
+   ],
+   "items": [
+    {
+     "key": "neo",
+     "name": "Neo (A19 Pro)",
+     "q": 0,
+     "price": 699,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 6월에 $599에서 $699로 오른 현행 시작가를 그대로 뒀습니다.",
+     "timeText": "거먼은 A19 Pro와 12GB 메모리를 넣은 MacBook Neo가 2~3월에 나온다고 전했습니다. 새 색상이 추가될 수 있습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "9to5Mac",
+       "t": "새 맥북 2종 내년 초 출시: A19 Pro Neo와 M6 Air",
+       "u": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      2
+     ]
+    },
+    {
+     "key": "mba",
+     "name": "Air (M6)",
+     "q": 0,
+     "price": 1299,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 6월에 $1,099에서 $1,299로 오른 13인치 현행 시작가를 그대로 뒀습니다.",
+     "timeText": "거먼은 M6 MacBook Air가 MacBook Neo와 함께 2~3월에 나온다고 전했습니다. 디자인 변화는 알려지지 않았습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "9to5Mac",
+       "t": "새 맥북 2종 내년 초 출시: A19 Pro Neo와 M6 Air",
+       "u": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      2
+     ]
+    },
+    {
+     "key": "mbp14",
+     "name": "Pro 14 (M7)",
+     "q": 3,
+     "price": 1999,
+     "delta": 0,
+     "priceText": "가격 보도는 없습니다. 6월 인상 뒤 14인치 기본형 시작가 $1,999를 그대로 뒀습니다.",
+     "timeText": "거먼은 14인치 기본형 맥북 프로가 2027년에 M7을 달고 Dynamic Island와 빛나는 애플 로고를 얻을 수 있다고 전했습니다. 출시 시기는 보도되지 않았습니다.",
+     "timeLinks": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Tech Times",
+       "t": "애플, M7 맥북 앞두고 M6 Pro 칩 건너뛸 듯",
+       "u": "https://www.techtimes.com/articles/332551/20261214/apple-may-skip-m6-pro-chips-m7-macbook-models-approach.htm"
+      }
+     ],
+     "priceLinks": [],
+     "sup": [
+      1
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "n": 1,
+     "title": "M7 맥북 프로 시기 (가정)",
+     "text": "보도에 시기가 없습니다. 기본형 맥북 프로가 최근 가을에 나온 주기를 따라 4분기에 뒀습니다.",
+     "links": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Neo·Air 가격 (가정)",
+     "text": "유출된 가격은 없습니다. 메모리 가격 상승이 이어지고 있어 현행가보다 오를 여지가 있습니다.",
+     "links": []
+    },
+    {
+     "n": 3,
+     "title": "M7 Pro·Max 맥북 프로 (시기·가격 미공개)",
+     "text": "PROLED XDR 맥북 프로도 2027년에 M7 Pro·Max로 바뀐다는 보도입니다. 애플은 M6 Pro·Max를 건너뜁니다. 시기와 가격이 알려지지 않아 차트에는 넣지 않았습니다.",
+     "links": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      },
+      {
+       "d": "2026-12-14",
+       "src": "Tech Times",
+       "t": "애플, M7 맥북 앞두고 M6 Pro 칩 건너뛸 듯",
+       "u": "https://www.techtimes.com/articles/332551/20261214/apple-may-skip-m6-pro-chips-m7-macbook-models-approach.htm"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "iMac·Mac mini·Mac Studio (불확실)",
+     "text": "iMac과 Mac mini가 2027년에 M7을 받을지는 불분명합니다. Mac Studio는 M7 Ultra가 2028년으로 예상돼 2027년 신형이 없을 전망입니다.",
+     "links": [
+      {
+       "d": "2026-12-13",
+       "src": "MacRumors",
+       "t": "애플, 내년 출시 목표 새 Mac: Neo·Air·M7 맥북 프로",
+       "u": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      }
+     ]
+    }
+   ],
+   "past": [
+    {
+     "name": "Neo",
+     "q": 0,
+     "price": 599,
+     "delta": 0,
+     "past": 1,
+     "timeText": "3월 4일 발표, 3월 11일 출시. A18 Pro를 쓴 첫 보급형 맥북입니다.",
+     "priceText": "$599. 6월 인상으로 $699가 됐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "Air (M5)",
+     "q": 0,
+     "price": 1099,
+     "delta": 100,
+     "past": 1,
+     "timeText": "3월 3일 발표, 3월 11일 출시.",
+     "priceText": "13인치 $1,099. 256GB 모델이 없어지며 시작가가 $999에서 $100 올랐습니다. 6월 인상으로 $1,299가 됐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "Pro (M5 Pro)",
+     "q": 0,
+     "price": 2199,
+     "delta": 0,
+     "past": 1,
+     "timeText": "3월 3일 발표, 3월 11일 출시.",
+     "priceText": "14인치 M5 Pro $2,199. 6월 인상으로 $2,499가 됐습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "Mac mini (M6)",
+     "q": 2,
+     "price": 899,
+     "delta": 300,
+     "past": 1,
+     "timeText": "8월 25일 발표, 9월 22일 출시. M6가 처음 들어간 Mac입니다.",
+     "priceText": "$899. 전작 출시가 $599보다 $300 높습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "iMac (M6)",
+     "q": 3,
+     "price": 1499,
+     "delta": 200,
+     "past": 1,
+     "timeText": "10월 27일 발표, 11월 6일 출시.",
+     "priceText": "$1,499. 전작 출시가 $1,299보다 $200 높고, 6월 인상가와는 같습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    },
+    {
+     "name": "Pro 14 (M6)",
+     "q": 3,
+     "price": 1999,
+     "delta": 400,
+     "past": 1,
+     "timeText": "10월 27일 발표, 11월 6일 출시.",
+     "priceText": "$1,999. M5 모델 출시가 $1,599보다 $400 높고, 6월 인상가와는 같습니다.",
+     "timeLinks": [],
+     "priceLinks": []
+    }
+   ],
+   "pastNote": "PROLED XDR 맥북 프로(10월)와 Mac Studio(9월)는 출시가를 확인하지 못해 뺐습니다."
+  }
+ },
+ "upcoming": [
+  [
+   "12.21",
+   "Siri 집단소송 합의금 청구 마감(미국)"
+  ],
+  [
+   "2027.2–3",
+   "iP18 basic·iP18e 발표 예상, iOS 27.4 정식 배포 전망"
+  ],
+  [
+   "2027.3 말",
+   "iP18·18e·에어 2 양산 시작설"
+  ],
+  [
+   "2027 가을",
+   "iP20 Pro·Pro Max, iP Duo 2 예상"
+  ]
+ ],
+ "impactWeights": {
+  "3": 2,
+  "2": 1.3,
+  "1": 1
+ }
+}
