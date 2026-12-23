@@ -150,215 +150,76 @@
   {"d":"2026-12-16","k":"m","a":["iphone"],"g":{"tp20":0},"t":"애플, 20주년 아이폰 시제품용 세라믹 부품 시험 시작","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/16/apple-begins-testing-ceramic-components-for-twentieth-anniversary-iphone-prototype/"},
   {"d":"2026-12-16","k":"o","a":["iphone","ipad","mac","ai"],"g":{"t274":0},"t":"애플, Safari 이미지 검색 담은 27.4 첫 베타 배포","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/16/apple-seeds-first-27-4-operating-system-betas-with-safari-image-search/"},
   {"d":"2026-12-16","k":"r","a":["ai","iphone"],"g":{"tsl":-1},"t":"Siri AI, iOS 27.3에서 하루 20회 한도…iCloud+ 업그레이드 유도","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/"},
-  {"d":"2026-12-16","k":"r","a":["mac","iphone"],"g":{},"t":"마이크론·애플, 미국산 메모리 공급 협력 확대","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/16/micron-and-apple-expand-partnership-with-american-made-memory/"}
+  {"d":"2026-12-16","k":"r","a":["mac","iphone"],"g":{},"t":"마이크론·애플, 미국산 메모리 공급 협력 확대","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/16/micron-and-apple-expand-partnership-with-american-made-memory/"},
+  {"d":"2026-12-17","k":"q","a":["iphone"],"g":{},"t":"터너스 CEO \"아이폰의 끝은 보이지 않는다\"","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/17/apple-ceo-john-ternus-theres-no-end-in-sight-for-iphone/"},
+  {"d":"2026-12-17","k":"r","a":["ai","mac"],"g":{},"t":"Perplexity, 자사 엔지니어용 코딩 에이전트를 Mac 앱과 명령줄에 제공","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/17/perplexity-brings-its-engineering-coding-agent-to-the-mac-app-and-command-line/"},
+  {"d":"2026-12-17","k":"r","a":["ai","mac"],"g":{},"t":"Mac용 Google Gemini, 개인 계정에 컴퓨터 사용 기능 무료 제공","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/17/google-gemini-for-mac-makes-computer-use-free-for-personal-accounts/"},
+  {"d":"2026-12-17","k":"r","a":["ai"],"g":{},"t":"OpenAI, Dots를 지원하는 첫 Apple Watch용 ChatGPT 앱 출시","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"},
+  {"d":"2026-12-17","k":"r","a":["ipad"],"g":{},"t":"iFixit, 새 iPad mini 분해…수리 편의성 개선 확인","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/"},
+  {"d":"2026-12-17","k":"r","a":["iphone"],"g":{},"t":"iPhone Duo, MKBHD ‘올해의 폰’ 수상","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/"},
+  {"d":"2026-12-17","k":"o","a":["iphone"],"g":{},"t":"애플, iPhone XS Max를 단종 제품(obsolete)으로 분류","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/"},
+  {"d":"2026-12-17","k":"r","a":["iphone","ai"],"g":{"t273":1},"t":"iOS 27.3, iCloud+ 가입자에게 새 혜택 두 가지","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/"},
+  {"d":"2026-12-17","k":"r","a":["iphone","ai"],"g":{"t274":0},"t":"iOS 27.4: 새 기능과 출시 시기 정리","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/"},
+  {"d":"2026-12-17","k":"o","a":["mac","iphone","ai"],"g":{"t274":0},"t":"macOS 27.4 공개 베타 1 배포","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/"},
+  {"d":"2026-12-17","k":"o","a":["ipad","iphone","ai"],"g":{"t274":0},"t":"애플, iPadOS 27.4 공개 베타 배포","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/"},
+  {"d":"2026-12-17","k":"o","a":["iphone","ai"],"g":{"t274":1},"t":"iOS 27.4 공개 베타 1 배포: Safari 이미지 검색 등","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/"},
+  {"d":"2026-12-17","k":"r","a":["ai"],"g":{},"t":"Meta, Muse의 음성 기술을 다른 앱에 개방","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/"},
+  {"d":"2026-12-17","k":"r","a":["ai","mac"],"g":{},"t":"Claude, 거의 모든 Mac 앱에서 받아쓰기 다듬기 지원","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/"},
+  {"d":"2026-12-17","k":"r","a":["ai","mac"],"g":{},"t":"Perplexity Mac 앱에 자사 엔지니어용 AI 코딩 에이전트 추가","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"},
+  {"d":"2026-12-17","k":"m","a":["iphone","mac"],"g":{"t2731":0},"t":"iOS 27.3.1, 다음 아이폰 업데이트로 곧 나올 듯","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/"},
+  {"d":"2026-12-17","k":"r","a":["iphone","ai"],"g":{"t273":1},"t":"iOS 27.3에 숨은 새 개인정보 보호 기능과 켜는 법","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/"},
+  {"d":"2026-12-17","k":"r","a":["ai"],"g":{},"t":"OpenAI 하드웨어 제품의 출시 시기·소프트웨어 새 정보","src":"9to5Mac","u":"https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/"},
+  {"d":"2026-12-17","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18 더미, 카메라 돌출부 없는 뒷면","src":"MacRumors","u":"https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/"},
+  {"d":"2026-12-18","k":"r","a":["iphone"],"g":{},"t":"애플 카메라 소프트웨어 책임자 존 매코맥, 8년 만에 은퇴","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/18/apples-camera-software-chief-jon-mccormack-retires-after-eight-years-leading-iphone-photography/"},
+  {"d":"2026-12-18","k":"r","a":["mac","iphone"],"g":{},"t":"애플의 미국 생산 확대: 휴스턴 조립, 버지니아 메모리, 텍사스 교육","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/18/apples-american-manufacturing-push-connects-houston-assembly-virginia-memory-and-texas-training/"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"tp20":0},"t":"애플, 2027년 아이폰용 언더디스플레이 Face ID와 두 번째 카메라 센서 시험","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/18/apple-reportedly-testing-under-display-face-id-and-second-camera-sensor-for-2027-iphone-lineup/"},
+  {"d":"2026-12-18","k":"r","a":["mac"],"g":{},"t":"골드만삭스, 2027년 PC 시장 급랭 경고…Mac이 유리한 이유","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/18/goldman-sachs-warns-of-a-brutal-pc-market-in-2027-heres-why-apples-mac-has-the-edge/"},
+  {"d":"2026-12-18","k":"r","a":["ai"],"g":{},"t":"애플, Siri AI 일반 지식 답변 강화 위해 People Inc.와 제휴","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/18/apple-partners-with-people-incorporated-to-bolster-siri-ai-general-knowledge-answers/"},
+  {"d":"2026-12-18","k":"r","a":["iphone"],"g":{"thl":-1},"t":"iOS 27.3의 새 건강 앱, 최신 아이폰에서만 지원","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"},
+  {"d":"2026-12-18","k":"r","a":["iphone"],"g":{},"t":"Channels 앱, iPhone Duo 지원 추가","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/"},
+  {"d":"2026-12-18","k":"r","a":["iphone","ai"],"g":{"t274":1},"t":"iOS 27.4에서 드러난 iPhone Duo·Siri AI 새 기능","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"},
+  {"d":"2026-12-18","k":"r","a":["iphone","ai"],"g":{"t273":1},"t":"iOS 27.3, 아이폰 앱 여섯 개에 새 기능 추가","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/"},
+  {"d":"2026-12-18","k":"r","a":["ai","mac"],"g":{},"t":"Raycast 새 Mac 앱, 기존 Claude·ChatGPT 구독으로 사용 가능","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/"},
+  {"d":"2026-12-18","k":"r","a":["ai"],"g":{},"t":"CarPlay에 들어온 AI 챗봇 앱 10가지","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/"},
+  {"d":"2026-12-18","k":"r","a":["ai"],"g":{},"t":"Grok Bot, Apple Watch에 이어 CarPlay 지원","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"},
+  {"d":"2026-12-18","k":"r","a":["ai","iphone"],"g":{},"t":"ChatGPT Voice, 아이폰에서 빠져 있던 기능 두 가지 추가","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"},
+  {"d":"2026-12-18","k":"r","a":["ai"],"g":{},"t":"watchOS 27의 새 Siri AI는 개선이지만 이 설정 하나는 바꿨다","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18·Air 2 더미 유출: 카메라 돌출부가 달라진다","src":"9to5Mac","u":"https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"새 iPhone 18 더미, 꼭 필요했던 디자인 변화를 보여 주다","src":"PhoneArena","u":"https://www.phonearena.com/news/iphone-18-dummy-reveals-a-design-change_id185657"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"유출된 iPhone 18 더미, 카메라 알약 모양 없애…18e는 쌍둥이일 수도","src":"Digital Trends","u":"https://digitaltrends.com/phones/leaked-iphone-18-dummy-ditches-the-camera-pill-and-the-18e-may-be-its-twin"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18 더미로 추정되는 사진, 더 평평한 후면 카메라 디자인","src":"iClarified","u":"https://iclarified.com/104592/purported-iphone-18-dummy-shows-flatter-rear-camera-design"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18 더미, 카메라 돌출부 없는 평평한 뒷면","src":"iDevice","u":"https://idevice.com/an-iphone-18-dummy-shows-a-flat-back-with-no-camera-bump"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18, 카메라부 돌출 없는 깔끔한 디자인…17보다 얇아지나","src":"gori.me","u":"https://gori.me/iphone/iphone-news/173997"},
+  {"d":"2026-12-18","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18 유출, 평평한 뒷면…18e·Air 2 더미도 등장","src":"MyMobileIndia","u":"https://www.mymobileindia.com/iphone-18-leak-reveals-flat-rear-design-while-iphone-18e-and-air-2-dummy-models-surface/"},
+  {"d":"2026-12-19","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18, 더 평평한 뒷면으로 카메라 돌출부 없앨 수도","src":"TheWinCentral","u":"https://thewincentral.com/iphone-18-could-finally-ditch-the-camera-bump-with-a-flatter-rear-design/"},
+  {"d":"2026-12-20","k":"m","a":["iphone"],"g":{"ti18":0},"t":"iPhone 18 평평한 뒷면과 분리된 카메라 링 유출","src":"TheWinCentral","u":"https://thewincentral.com/iphone-18-flat-rear-design-separate-camera-rings-leak/"},
+  {"d":"2026-12-20","k":"r","a":["ai","iphone"],"g":{"tsett":0},"t":"Siri 합의금 2억 5천만 달러, 청구 마감은 오늘","src":"9to5Mac","u":"https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/"},
+  {"d":"2026-12-20","k":"r","a":["iphone"],"g":{"tjp":0},"t":"애플, 일본에서 아이폰 기능 세 가지를 서드파티 스마트워치에 개방 계획","src":"9to5Mac","u":"https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/"},
+  {"d":"2026-12-20","k":"r","a":["iphone"],"g":{},"t":"iPhone Duo: iOS 28에서 보고 싶은 iPad식 개선 세 가지","src":"9to5Mac","u":"https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/"}
  ],
  "topics": [
-  {
-   "imp": 2,
-   "key": "tp20",
-   "name": "iP20 Pro 4종·디자인 루머",
-   "toks": [
-    "tp20"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tpri",
-   "name": "iP20 Pro 가격 인상 전망",
-   "toks": [
-    "tpri"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tlin",
-   "name": "2027년 최대 출시·iOS 28 전망",
-   "toks": [
-    "tlin"
-   ],
-   "areas": [
-    "iphone",
-    "ipad",
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tspr",
-   "name": "iP18·18e 3월 공개설",
-   "toks": [
-    "tspr"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tduo3",
-   "name": "Duo 얼굴 인식 잠금 해제 추가",
-   "toks": [
-    "tduo3"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tduoP",
-   "name": "Duo 전용 앱 50만 개 돌파",
-   "toks": [
-    "tduoP"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tpay",
-   "name": "Apple Pay에 PayPal 할부",
-   "toks": [
-    "tpay"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "thl",
-   "name": "건강 앱 개편·건강 나이",
-   "toks": [
-    "thl"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tsec",
-   "name": "iOS 27.3 보안 취약점 137건 수정",
-   "toks": [
-    "tsec"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "t273",
-   "name": "iOS 27.3 배포",
-   "toks": [
-    "t273"
-   ],
-   "areas": [
-    "iphone",
-    "ai"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tsl",
-   "name": "Siri AI 일일 한도 도입",
-   "toks": [
-    "tsl"
-   ],
-   "areas": [
-    "ai",
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "t274",
-   "name": "iOS 27.4 첫 베타",
-   "toks": [
-    "t274"
-   ],
-   "areas": [
-    "iphone",
-    "ai"
-   ]
-  },
-  {
-   "imp": 2,
-   "key": "taic",
-   "name": "Apple Intelligence 중국 출시",
-   "toks": [
-    "taic"
-   ],
-   "areas": [
-    "ai",
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tter",
-   "name": "터너스 “AI에 수동적이지 않다”",
-   "toks": [
-    "tter"
-   ],
-   "areas": [
-    "ai"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "mos",
-   "name": "macOS 27.3 배포",
-   "toks": [
-    "mos"
-   ],
-   "areas": [
-    "mac",
-    "ai"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "msale",
-   "name": "미국 PC 출하 1위",
-   "toks": [
-    "msale"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "m27",
-   "name": "2027년 Mac 전망",
-   "toks": [
-    "m27"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "ipos",
-   "name": "iPadOS 27.3 배포",
-   "toks": [
-    "ipos"
-   ],
-   "areas": [
-    "ipad",
-    "ai"
-   ]
-  }
+  {"imp":2,"key":"tp20","name":"iP20 Pro 4종·디자인 루머","toks":["tp20"],"areas":["iphone"]},
+  {"imp":3,"key":"tpri","name":"iP20 Pro 가격 인상 전망","toks":["tpri"],"areas":["iphone"]},
+  {"imp":3,"key":"tlin","name":"2027년 최대 출시·iOS 28 전망","toks":["tlin"],"areas":["iphone","ipad","mac"]},
+  {"imp":3,"key":"tspr","name":"iP18·18e 3월 공개설","toks":["tspr"],"areas":["iphone"]},
+  {"imp":1,"key":"tduo3","name":"Duo 얼굴 인식 잠금 해제 추가","toks":["tduo3"],"areas":["iphone"]},
+  {"imp":1,"key":"tduoP","name":"Duo 전용 앱 50만 개 돌파","toks":["tduoP"],"areas":["iphone"]},
+  {"imp":1,"key":"tpay","name":"Apple Pay에 PayPal 할부","toks":["tpay"],"areas":["iphone"]},
+  {"imp":1,"key":"thl","name":"건강 앱 개편·건강 나이","toks":["thl"],"areas":["iphone"]},
+  {"imp":1,"key":"tsec","name":"iOS 27.3 보안 취약점 137건 수정","toks":["tsec"],"areas":["iphone"]},
+  {"imp":1,"key":"t273","name":"iOS 27.3 배포","toks":["t273"],"areas":["iphone","ai"]},
+  {"imp":1,"key":"tsl","name":"Siri AI 일일 한도 도입","toks":["tsl"],"areas":["ai","iphone"]},
+  {"imp":1,"key":"t274","name":"iOS 27.4 첫 베타","toks":["t274"],"areas":["iphone","ai"]},
+  {"imp":2,"key":"taic","name":"Apple Intelligence 중국 출시","toks":["taic"],"areas":["ai","iphone"]},
+  {"imp":1,"key":"tter","name":"터너스 “AI에 수동적이지 않다”","toks":["tter"],"areas":["ai"]},
+  {"imp":1,"key":"mos","name":"macOS 27.3 배포","toks":["mos"],"areas":["mac","ai"]},
+  {"imp":3,"key":"msale","name":"미국 PC 출하 1위","toks":["msale"],"areas":["mac"]},
+  {"imp":3,"key":"m27","name":"2027년 Mac 전망","toks":["m27"],"areas":["mac"]},
+  {"imp":1,"key":"ipos","name":"iPadOS 27.3 배포","toks":["ipos"],"areas":["ipad","ai"]},
+  {"imp":1,"key":"t2731","name":"iOS 27.3.1 긴급 보안 업데이트","toks":["t2731"],"areas":["iphone","mac"]},
+  {"imp":2,"key":"ti18","name":"iP18 더미 유출: 카메라 돌출부 없는 뒷면","toks":["ti18"],"areas":["iphone"]},
+  {"imp":2,"key":"tjp","name":"일본에서 아이폰 기능 서드파티 개방","toks":["tjp"],"areas":["iphone"]},
+  {"imp":1,"key":"tsett","name":"Siri 합의금 청구 마감","toks":["tsett"],"areas":["ai","iphone"]}
  ],
  "sum": {
   "tp20": "20주년 모델 루머가 이어졌습니다. 웨이보 유출자는 iP20 Pro 전 기종이 <mark>전 세계 eSIM 전용</mark>이 될 수 있다고 주장했고, 특별판의 <mark>티타늄 카메라 단</mark>과 <mark>세라믹 내부 부품</mark> 시험 조립 소식도 나왔습니다. 대부분 같은 유출자에게서 나온 루머입니다.",
@@ -377,6 +238,7 @@
   "tter": "터너스 CEO가 독일 OMR 팟캐스트에서 애플이 AI에 <mark>수동적이지 않다</mark>고 말했습니다. 본인은 Siri AI를 <mark>하루에도 여러 번</mark> 써서 사진과 메시지를 찾는다고 했고, 타사 AI도 써 본다고 밝혔습니다. 다만 Siri AI는 <mark>EU에서는 아직 쓸 수 없습니다.</mark>",
   "mos": "macOS Golden Gate 27.3이 12월 14일 배포됐습니다. <mark>Safari 세로 탭</mark>과 적응형 다크 모드, Mac 앱이 직접 띄우는 <mark>Live Activity</mark>, Siri AI의 앱 내 동작 확대가 핵심입니다. 다른 앱을 제어하는 AI 앱이 있으면 알려 주는 <mark>개인정보 표시</mark>도 생겼는데, 늘 떠 있는 표시가 과하다는 논란이 남았습니다.",
   "msale": "Omdia 집계에서 애플이 3분기 미국 PC 출하 <mark>1위(점유율 22.6%)</mark>에 올랐습니다. 시장 전체가 13.6% 줄었는데 애플은 <mark>8.9% 늘었고</mark>, 증가분은 전부 <mark>$700 미만 MacBook Neo</mark> 가격대에서 나왔습니다. 반면 메모리 공급 부족이 연말 분기 Mac 판매를 제약할 수 있다는 분석도 나왔습니다.",
-  "m27": "거먼이 2027년 Mac 계획을 전했습니다. <mark>3월까지</mark> A19 Pro·12GB의 MacBook Neo와 M6 MacBook Air가 나오고, 14인치 기본형 맥북 프로는 <mark>M7</mark>과 함께 Dynamic Island를 얻을 수 있습니다. 애플은 <mark>M6 Pro·Max를 건너뜁니다.</mark>"
+  "m27": "거먼이 2027년 Mac 계획을 전했습니다. <mark>3월까지</mark> A19 Pro·12GB의 MacBook Neo와 M6 MacBook Air가 나오고, 14인치 기본형 맥북 프로는 <mark>M7</mark>과 함께 Dynamic Island를 얻을 수 있습니다. 애플은 <mark>M6 Pro·Max를 건너뜁니다.</mark>",
+  "ti18": "Max Tech의 바딤 유리예프가 12월 17일 공개한 iPhone 18 더미는 <mark>알약 모양 카메라 돌출부가 사라지고</mark> 렌즈 두 개가 평평한 뒷유리에 따로 놓인 모습입니다. 18과 18e가 <mark>섀시·6.3인치 화면·배터리를 공유</mark>하고 차이는 두 번째 카메라와 마이크·플래시 위치뿐이라는 주장도 함께 나왔습니다. 다만 <mark>이전 유출과 모양이 달라</mark> 실제 디자인인지는 불확실합니다."
  }
 }

@@ -201,244 +201,27 @@
   {"d":"2026-12-13","k":"r","a":["mac"],"g":{"m27":0},"t":"애플, 2027년 거의 전 제품 교체…M7 Mac은 M6 Pro 건너뛰어","src":"Chip Dispatch","u":"https://chipdispatch.com/articles/apple-plans-near-total-product-refresh-iphone-20th-year"}
  ],
  "topics": [
-  {
-   "imp": 2,
-   "key": "tp20",
-   "name": "iP20 Pro 4종·디자인 루머",
-   "toks": [
-    "tp20"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tpri",
-   "name": "iP20 Pro 가격 인상 전망",
-   "toks": [
-    "tpri"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tlin",
-   "name": "2027년 최대 출시·iOS 28 전망",
-   "toks": [
-    "tlin"
-   ],
-   "areas": [
-    "iphone",
-    "ipad",
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tspr",
-   "name": "iP18·18e 3월 공개설",
-   "toks": [
-    "tspr"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tduoP",
-   "name": "Duo 전용 앱 50만 개 돌파",
-   "toks": [
-    "tduoP"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tduoN",
-   "name": "Duo 화면 균열·시장성 의문",
-   "toks": [
-    "tduoN"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tduoA",
-   "name": "Duo 광고 공개·품귀 해소",
-   "toks": [
-    "tduoA"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "tair3",
-   "name": "에어 3 제외설",
-   "toks": [
-    "tair3"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tgre",
-   "name": "그르노블 카메라 연구소 공개",
-   "toks": [
-    "tgre"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 2,
-   "key": "tmf",
-   "name": "할부 미납 시 아이폰 잠금",
-   "toks": [
-    "tmf"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tpay",
-   "name": "Apple Pay에 PayPal 할부",
-   "toks": [
-    "tpay"
-   ],
-   "areas": [
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "t273",
-   "name": "iOS 27.3 배포",
-   "toks": [
-    "t273"
-   ],
-   "areas": [
-    "iphone",
-    "ai"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "trc",
-   "name": "iOS 27.3 출시 후보(RC) 배포",
-   "toks": [
-    "trc"
-   ],
-   "areas": [
-    "iphone",
-    "ai"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tagent",
-   "name": "AI 에이전트 App Store 논의",
-   "toks": [
-    "tagent"
-   ],
-   "areas": [
-    "ai",
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "tsett",
-   "name": "Siri 합의금 청구 마감",
-   "toks": [
-    "tsett"
-   ],
-   "areas": [
-    "ai",
-    "iphone"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "mrc",
-   "name": "macOS 27.3 RC",
-   "toks": [
-    "mrc"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 1,
-   "key": "mrep",
-   "name": "셀프 수리 확대",
-   "toks": [
-    "mrep"
-   ],
-   "areas": [
-    "mac",
-    "ipad"
-   ]
-  },
-  {
-   "imp": 2,
-   "key": "mpwm",
-   "name": "PROLED 맥북 프로",
-   "toks": [
-    "mpwm"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "msale",
-   "name": "미국 PC 출하 1위",
-   "toks": [
-    "msale"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "m27",
-   "name": "2027년 Mac 전망",
-   "toks": [
-    "m27"
-   ],
-   "areas": [
-    "mac"
-   ]
-  },
-  {
-   "imp": 3,
-   "key": "ip27",
-   "name": "2027년 iPad 3종 전망",
-   "toks": [
-    "ip27"
-   ],
-   "areas": [
-    "ipad"
-   ]
-  }
+  {"imp":2,"key":"tp20","name":"iP20 Pro 4종·디자인 루머","toks":["tp20"],"areas":["iphone"]},
+  {"imp":3,"key":"tpri","name":"iP20 Pro 가격 인상 전망","toks":["tpri"],"areas":["iphone"]},
+  {"imp":3,"key":"tlin","name":"2027년 최대 출시·iOS 28 전망","toks":["tlin"],"areas":["iphone","ipad","mac"]},
+  {"imp":3,"key":"tspr","name":"iP18·18e 3월 공개설","toks":["tspr"],"areas":["iphone"]},
+  {"imp":1,"key":"tduoP","name":"Duo 전용 앱 50만 개 돌파","toks":["tduoP"],"areas":["iphone"]},
+  {"imp":3,"key":"tduoN","name":"Duo 화면 균열·시장성 의문","toks":["tduoN"],"areas":["iphone"]},
+  {"imp":3,"key":"tduoA","name":"Duo 광고 공개·품귀 해소","toks":["tduoA"],"areas":["iphone"]},
+  {"imp":3,"key":"tair3","name":"에어 3 제외설","toks":["tair3"],"areas":["iphone"]},
+  {"imp":1,"key":"tgre","name":"그르노블 카메라 연구소 공개","toks":["tgre"],"areas":["iphone"]},
+  {"imp":2,"key":"tmf","name":"할부 미납 시 아이폰 잠금","toks":["tmf"],"areas":["iphone"]},
+  {"imp":1,"key":"tpay","name":"Apple Pay에 PayPal 할부","toks":["tpay"],"areas":["iphone"]},
+  {"imp":1,"key":"t273","name":"iOS 27.3 배포","toks":["t273"],"areas":["iphone","ai"]},
+  {"imp":1,"key":"trc","name":"iOS 27.3 출시 후보(RC) 배포","toks":["trc"],"areas":["iphone","ai"]},
+  {"imp":1,"key":"tagent","name":"AI 에이전트 App Store 논의","toks":["tagent"],"areas":["ai","iphone"]},
+  {"imp":1,"key":"tsett","name":"Siri 합의금 청구 마감","toks":["tsett"],"areas":["ai","iphone"]},
+  {"imp":1,"key":"mrc","name":"macOS 27.3 RC","toks":["mrc"],"areas":["mac"]},
+  {"imp":1,"key":"mrep","name":"셀프 수리 확대","toks":["mrep"],"areas":["mac","ipad"]},
+  {"imp":2,"key":"mpwm","name":"PROLED 맥북 프로","toks":["mpwm"],"areas":["mac"]},
+  {"imp":3,"key":"msale","name":"미국 PC 출하 1위","toks":["msale"],"areas":["mac"]},
+  {"imp":3,"key":"m27","name":"2027년 Mac 전망","toks":["m27"],"areas":["mac"]},
+  {"imp":3,"key":"ip27","name":"2027년 iPad 3종 전망","toks":["ip27"],"areas":["ipad"]}
  ],
  "sum": {
   "tp20": "ETNews가 12월 10일 애플이 2027년 하반기용 <mark>Pro 4종</mark>을 개발 중이라고 보도했습니다. <mark>4면 곡면 화면</mark> 2종과 기존 평면 2종입니다. 앞서 웨이보 유출자는 3D 프린팅 티타늄으로 강성이 <mark>30% 이상</mark> 높아진다고 주장했고, 곡면 모델이 더 비쌀 것이라는 전망이 뒤따랐습니다.",
