@@ -14,3 +14,4 @@ name = f"apple-weekly-{first['from'][:4]}-{next(iter(m['weeks']))}.html"
 (ROOT / "dist").mkdir(exist_ok=True)
 for n in (name, "latest.html"): (ROOT / "dist" / n).write_text(html, encoding="utf-8")
 print("dist/" + name, {k: len(v["articles"]) for k, v in weeks.items()})
+import about  # dist/about.html (소스·기준 설명 페이지)도 함께 갱신

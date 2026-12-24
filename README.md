@@ -45,7 +45,7 @@ python3 .claude/skills/apple-weekly-news/scripts/build.py      # dist/ 에 HTML 
 | `…/scripts/` | `init.py`, `validate.py`, `build.py` |
 | `data/meta.json` | 주차 목록, 분야, 순위 설정, 출시 전망, 다가오는 일정 |
 | `data/<연도>-W<주>.json` | 그 주의 기사, 주제, 주제 요약 |
-| `dist/` | 전달용 HTML (`latest.html` 은 가장 최근 것)과 스킬 꾸러미 |
+| `dist/` | 전달용 HTML (`latest.html` 은 가장 최근 것), 소스·기준 설명 페이지(`about.html`), 스킬 꾸러미 |
 
 ## 알아 둘 점
 
