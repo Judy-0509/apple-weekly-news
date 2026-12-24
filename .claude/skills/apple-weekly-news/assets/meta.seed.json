@@ -909,5 +909,27 @@
   "AppleInsider",
   "MacDailyNews",
   "Macworld"
+ ],
+ "queries": [
+  [
+   "iPhone",
+   "iPhone news this week {Month D YYYY}"
+  ],
+  [
+   "iPad",
+   "iPad news this week {Month D YYYY}"
+  ],
+  [
+   "Mac",
+   "MacBook Mac news this week {Month D YYYY}"
+  ],
+  [
+   "AI",
+   "Apple Intelligence Siri news this week {Month D YYYY}"
+  ],
+  [
+   "시장",
+   "Apple supply chain shipments sales {Month YYYY}"
+  ]
  ]
 }

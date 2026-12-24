@@ -31,6 +31,7 @@
   {"d":"2026-12-21","k":"r","a":["ai"],"g":{},"t":"Anthropic의 새 Claude 모델, 3D 물체 설계 가능","src":"MacRumors","u":"https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"},
   {"d":"2026-12-21","k":"r","a":["iphone","mac","ipad"],"g":{},"t":"MacRumors 선정 2026년 애플 올해의 제품","src":"MacRumors","u":"https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year/"},
   {"d":"2026-12-21","k":"r","a":["mac","ai"],"g":{},"t":"애플 MLX와 RDMA 설명: Mac 여러 대로 대형 AI 모델 돌리기","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/21/apples-mlx-and-rdma-explained-cluster-macs-for-large-ai-models"},
+  {"d":"2026-12-21","k":"r","a":["ai","iphone"],"g":{"tsl":-1},"t":"서비스 성장 둔화 속 애플, 무료 Siri AI 사용량 제한해 iCloud+ 업그레이드 유도","src":"Yahoo Finance","u":"https://finance.yahoo.com/technology/ai/articles/services-growth-slowing-apple-capping-232002841.html","via":"search"},
   {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"iOS 27.3.1, ‘매우 정교한 공격’에 연관된 아이폰 결함 수정","src":"9to5Mac","u":"https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"},
   {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"인도 CERT-In, 애플 기기 심각 취약점에 고위험 경보","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/22/cert-in-issues-high-risk-warning-over-severe-apple-device-vulnerabilities/"},
   {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, iOS 26 보안 업데이트 종료한 듯…구형 기기는 iOS 27로","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/22/apple-appears-to-have-ended-ios-26-security-updates-forcing-older-devices-toward-ios-27/"},
@@ -66,6 +67,15 @@
   {"d":"2026-12-22","k":"r","a":["ai","iphone","mac"],"g":{},"t":"Claude가 웹사이트 비밀번호를 저장할 수 있어도 맡기지 말 것","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can"},
   {"d":"2026-12-22","k":"r","a":["iphone"],"g":{},"t":"iPhone Duo를 2000달러짜리 컴퓨터처럼 다루면 문제없다","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/22/treat-your-iphone-duo-like-a-2000-computer-and-youll-be-fine"},
   {"d":"2026-12-22","k":"r","a":["mac"],"g":{},"t":"애플이 끄지 못하게 한 Mac 메뉴 막대 아이콘 숨기는 법","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/22/how-to-hide-the-mac-menu-bar-icon-apple-wont-let-you-turn-off"},
+  {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"iOS 27.3.1: 애플, 연휴 직전 이례적 아이폰 업데이트로 핵심 수정 3건","src":"Forbes","u":"https://www.forbes.com/sites/davidphelan/2026/12/22/ios-2731-apple-pushes-unprecedented-pre-holiday-iphone-update-with-3-key-fixes/","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플의 크리스마스 기적: 모두를 위한 필수 보안 업데이트","src":"Computerworld","u":"https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, 표적 공격에 악용된 것으로 의심되는 아이폰 제로데이 취약점 수정","src":"The Hacker News","u":"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, 고도 표적 공격에 연관된 iOS 제로데이 해결","src":"SecurityWeek","u":"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, ‘매우 정교한’ 사이버 공격 대응 아이폰 보안 수정 배포","src":"Global News","u":"https://globalnews.ca/news/12202987/iphone-zero-day-cyberattack-patch-ios-27/","via":"search"},
+  {"d":"2026-12-22","k":"o","a":["mac","iphone"],"g":{"t2731":0},"t":"애플, Mac 보안 수정 담은 macOS Golden Gate 27.3.1 배포","src":"The Mac Observer","u":"https://www.macobserver.com/news/apple-releases-macos-golden-gate-27-3-1-with-security-fixes-for-mac/","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["ai"],"g":{"tsiriag":1},"t":"애플, 기기에서 돌아가는 Siri 주도 AI 에이전트 계획…채용 공고에서 드러나","src":"Business Standard","u":"https://www.business-standard.com/amp/technology/tech-news/apple-plans-siri-led-ai-agents-that-can-run-on-devices-hints-job-listing-126122200415_1.html","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["ai"],"g":{"tsiriag":1},"t":"애플, 기기에서 실행되는 더 똑똑한 Siri AI 에이전트 계획","src":"The Hans India","u":"https://www.thehansindia.com/tech/apple-plans-smarter-siri-ai-agents-that-can-run-on-devices-job-listing-reveals-1154434","via":"search"},
+  {"d":"2026-12-22","k":"r","a":["iphone"],"g":{"tsup":1},"t":"JP모건 공급 추적: iPhone 18 시리즈 수급 균형, Duo 배송 대기 3일로 단축","src":"TechFlow","u":"https://www.techflowpost.com/en-US/article/36320/jpmorgan-apple-overweight-holiday-fulfillment","via":"search"},
   {"d":"2026-12-23","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"미 CISA, 연방 기관에 성탄절까지 애플 기기 보안 조치 명령","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices/"},
   {"d":"2026-12-23","k":"r","a":["ai","iphone","ipad","mac"],"g":{},"t":"Things 3, AI 비서가 할 일 목록을 관리하도록 지원","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/23/things-3-now-lets-ai-assistants-manage-your-to-do-lists-on-iphone-ipad-and-mac/"},
   {"d":"2026-12-23","k":"r","a":["ai","mac"],"g":{},"t":"The Browser Company, Arc 브라우저 종료…AI 후속작 Dia에 집중","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/23/the-browser-company-shuts-down-arc-browser-for-mac-and-windows-to-focus-on-ai-successor-dia/"},
@@ -77,7 +87,10 @@
   {"d":"2026-12-23","k":"r","a":["mac"],"g":{"mtouch":1},"t":"OLED 맥북 프로 판매 부진 주장, 근거 부족","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/23/claims-of-poor-oled-macbook-pro-sales-arent-supported-by-evidence"},
   {"d":"2026-12-23","k":"m","a":["ipad"],"g":{"ip27":-1},"t":"애플, BOE의 iPad Air OLED 분할 생산 계획 거절","src":"MacRumors","u":"https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/"},
   {"d":"2026-12-23","k":"m","a":["ipad"],"g":{"ip27":0},"t":"BOE, OLED iPad Air 패널 공급 기회 아직 있다고 판단","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/23/boe-still-thinks-it-has-a-chance-to-make-oled-ipad-air-panels"},
-  {"d":"2026-12-23","k":"r","a":["ai","mac"],"g":{},"t":"인텔 Mac용 ChatGPT·Codex 지원 종료","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported"}
+  {"d":"2026-12-23","k":"r","a":["ai","mac"],"g":{},"t":"인텔 Mac용 ChatGPT·Codex 지원 종료","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported"},
+  {"d":"2026-12-23","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, 표적 공격에 악용됐을 수 있는 iOS 결함 수정","src":"Business Standard","u":"https://www.business-standard.com/amp/technology/tech-news/apple-iphone-ios-27-3-1-update-security-flaw-targeted-attacks-126122300230_1.html","via":"search"},
+  {"d":"2026-12-23","k":"r","a":["iphone","mac"],"g":{"t2731":-1},"t":"애플, 아이폰·iPad·Mac 긴급 보안 업데이트 배포","src":"Gulf Business","u":"https://gulfbusiness.com/en/2026/tech/apple-releases-urgent-security-updates-for-iphones-ipads-and-macs/","via":"search"},
+  {"d":"2026-12-24","k":"r","a":["mac"],"g":{},"t":"8.8인치 OLED 태블릿에서 macOS 구동…AirDrop까지 작동","src":"Notebookcheck","u":"https://notebookcheck.net/This-8-8-inch-OLED-tablet-can-now-run-macOS-with-fully-functional-AirDrop.1486933.0.html","via":"search"}
  ],
  "topics": [
   {"imp":3,"key":"ip27","name":"2027년 iPad 3종 전망","toks":["ip27"],"areas":["ipad"]},
@@ -90,7 +103,10 @@
   {"imp":1,"key":"tsett","name":"Siri 합의금 청구 마감","toks":["tsett"],"areas":["ai","iphone"]},
   {"imp":3,"key":"mtouch","name":"터치스크린 맥북 프로 판매 부진설","toks":["mtouch"],"areas":["mac"]},
   {"imp":1,"key":"thl","name":"건강 앱 개편·건강 나이","toks":["thl"],"areas":["iphone"]},
-  {"imp":1,"key":"tphoto","name":"사진 앱 정리 방식 개편 시험","toks":["tphoto"],"areas":["iphone"]}
+  {"imp":1,"key":"tphoto","name":"사진 앱 정리 방식 개편 시험","toks":["tphoto"],"areas":["iphone"]},
+  {"imp":2,"key":"tsiriag","name":"Siri 온디바이스 AI 에이전트 개발 정황","toks":["tsiriag"],"areas":["ai"]},
+  {"imp":1,"key":"tsl","name":"Siri AI 일일 한도 도입","toks":["tsl"],"areas":["ai","iphone"]},
+  {"imp":3,"key":"tsup","name":"iPhone 18·Duo 수급 균형","toks":["tsup"],"areas":["iphone"]}
  ],
  "sum": {
   "t2731": "애플이 12월 21일 iOS 27.3.1을 배포했습니다. 백업 처리(MobileBackup) 취약점이 <mark>특정 인물을 겨냥한 매우 정교한 공격에 악용됐을 수 있다</mark>고 밝혔고, OpenAI와 시티즌랩이 제보했습니다. iCloud 비공개 릴레이의 <mark>실제 IP 노출</mark> 문제도 함께 고쳤으며 macOS 27.3.1과 구형 기기용 업데이트가 같은 날 나왔습니다. 인도 CERT-In과 미국 CISA는 <mark>서둘러 업데이트하라고 권고</mark>했습니다.",

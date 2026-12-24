@@ -185,7 +185,7 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:16px 0 32px;font
     </aside>
   </div>
 
-  <footer>핵심 주제는 고정 매체 5곳(9to5Mac, MacRumors, AppleInsider, MacDailyNews, Macworld) 가운데 3곳 이상이 다룬 주제입니다. W51 이전 주는 예전 방식(자유 검색, 한 주제 10건 이상)으로 모은 자료입니다. 전체 탭은 각 분야 1위들, 2위들 순으로 뽑아 상위 5개만 보여 줍니다. 순위는 기사 수에 시장 영향 가중치(높음 2배, 중간 1.3배, 낮음 1배)를 곱해 매기며, 영향 등급은 편집자가 판단한 값입니다. 웹 검색으로 모은 12월 16일 시점 자료이며 자동으로 갱신되지 않습니다. 주차는 달력 주(월~일) 기준이며 W51은 12월 16일까지만 담았습니다. ‘HB 요약’ 표시가 붙은 기사는 원문 대신 Headlines Briefing의 요약 페이지로 연결됩니다. 게시 시각을 확인하지 못한 기사는 검색 결과의 경과일로 날짜를 잡아 하루 정도 어긋날 수 있습니다. 제목은 원문을 우리말로 줄여 옮긴 것입니다. 루머와 전망은 애플이 확인한 내용이 아닙니다.</footer>
+  <footer>핵심 주제는 고정 매체 5곳(9to5Mac, MacRumors, AppleInsider, MacDailyNews, Macworld) 가운데 3곳 이상이 다룬 주제입니다. 고정 검색어로 찾은 다른 매체 기사는 ‘검색’으로 표시해 함께 보여 주지만 핵심 주제 조건에는 넣지 않습니다. W51 이전 주는 예전 방식(자유 검색, 한 주제 10건 이상)으로 모은 자료입니다. 전체 탭은 각 분야 1위들, 2위들 순으로 뽑아 상위 5개만 보여 줍니다. 순위는 기사 수에 시장 영향 가중치(높음 2배, 중간 1.3배, 낮음 1배)를 곱해 매기며, 영향 등급은 편집자가 판단한 값입니다. 웹 검색으로 모은 12월 16일 시점 자료이며 자동으로 갱신되지 않습니다. 주차는 달력 주(월~일) 기준이며 W51은 12월 16일까지만 담았습니다. ‘HB 요약’ 표시가 붙은 기사는 원문 대신 Headlines Briefing의 요약 페이지로 연결됩니다. 게시 시각을 확인하지 못한 기사는 검색 결과의 경과일로 날짜를 잡아 하루 정도 어긋날 수 있습니다. 제목은 원문을 우리말로 줄여 옮긴 것입니다. 루머와 전망은 애플이 확인한 내용이 아닙니다.</footer>
 </div>
 
 <!--DATA-->
@@ -205,14 +205,14 @@ const WKS=()=>Object.keys(META.weeks),AR=()=>META.areas.map(a=>a[0]).filter(k=>k
 const wdata=w=>w!=='R'?WK[w]:{articles:WKS().flatMap(k=>WK[k].articles),topics:[...new Map(WKS().reverse().flatMap(k=>WK[k].topics).map(t=>[t.key,t])).values()],sum:Object.assign({},...WKS().reverse().map(k=>WK[k].sum))};
 function scope(a,w){const R=w==='R',base=wdata(w).articles,one=x=>{const l=base.filter(s=>s.a.includes(x));return R?l.sort((p,q)=>q.d.localeCompare(p.d)).slice(0,META.recent):l};
   return a!=='all'?one(a):R?[...new Set(AR().flatMap(one))]:base}
-const outlets=A=>new Set(A.map(s=>s.src)).size;
+const outlets=A=>new Set(A.filter(s=>!s.via).map(s=>s.src)).size,extra=A=>new Set(A.filter(s=>s.via).map(s=>s.src)).size;
 const qual=(A,w)=>(META.weeks[w]||{}).method==='fixed'?outlets(A)>=META.minOutlets:A.length>=META.minTopic;
 function ranking(a,w){
-  const T=wdata(w).topics,mk=(x,A)=>T.filter(t=>t.areas.includes(x)).map(t=>{const items=A.filter(s=>hit(t,s));return {...t,items,sc:items.length*IW[t.imp]}}).filter(t=>qual(t.items,w)).sort((p,q)=>q.sc-p.sc||q.items.length-p.items.length);
+  const T=wdata(w).topics,mk=(x,A)=>T.filter(t=>t.areas.includes(x)).map(t=>{const items=A.filter(s=>hit(t,s));return {...t,items,sc:items.filter(s=>!s.via).length*IW[t.imp]}}).filter(t=>qual(t.items,w)).sort((p,q)=>q.sc-p.sc||q.items.length-p.items.length);
   if(a!=='all')return mk(a,scope(a,w));
   const per=AR().map(x=>[x,mk(x,scope(x,w))]),A=scope('all',w),out=new Map();
   for(let r=0;r<MAXT;r++)per.map(([x,l])=>l[r]).filter(Boolean).sort((p,q)=>q.sc-p.sc).forEach(t=>{if(!out.has(t.key)){const items=A.filter(s=>hit(t,s));
-    out.set(t.key,{...t,items,sc:items.length*IW[t.imp],places:per.map(([x,l])=>[x,l.findIndex(u=>u.key===t.key)+1]).filter(p=>p[1])})}});
+    out.set(t.key,{...t,items,sc:items.filter(s=>!s.via).length*IW[t.imp],places:per.map(([x,l])=>[x,l.findIndex(u=>u.key===t.key)+1]).filter(p=>p[1])})}});
   return [...out.values()]}
 async function load(w){
   const ks=WKS();ks.forEach((k,i)=>PREV[k]=ks[i+1]);
@@ -241,12 +241,12 @@ function timeline(){
   if(!a0.length)return $('tl').innerHTML='<p class="hint">표시할 기사가 없습니다.</p>';
   $('vl').textContent=view==='day'?'날짜별':'주제별';
   $('vsw').textContent=view==='day'?'주제별로 보기 →':'날짜별로 보기 →';$('vsw').onclick=()=>{view=view==='day'?'topic':'day';timeline()};
-  if(view==='topic'){const tl=s=>`<li><time>${md(s.d)}</time><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src} ↗</small></li>`;
+  if(view==='topic'){const tl=s=>`<li><time>${md(s.d)}</time><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src}${s.via?' · 검색':''} ↗</small></li>`;
     return $('tl').innerHTML=groups.filter(([k])=>!(curA==='all'&&k==='etc')).map(([k,name])=>{const n=NOW.find(n=>n.key===k);return {k,name,n,a:all.filter(s=>mem(k,s)).sort((x,y)=>HOT.test(y.t)-HOT.test(x.t)||y.d.localeCompare(x.d)||KO[x.k]-KO[y.k])}}).filter(g=>g.a.length).map((g,i)=>{
       const ds=g.a.map(s=>s.d).sort(),tv=g.n?g.a.map(s=>g.n.tone.get(s)):[],p=tv.filter(v=>v>0).length,m=tv.filter(v=>v<0).length;
-      return `<section class="tp"><h3><i>${i+1}.</i><span>${g.name}${g.n?tr(g.n,i+1):''}</span></h3><p class="tm">${g.n&&g.n.places?`<b class="pl">${g.n.places.map(p=>aname(p[0])+' '+p[1]+'위').join(' · ')}</b> · `:''}${g.n?`<b class="imp i${g.n.imp}">시장 영향 ${IN[g.n.imp]}</b> · `:''}기사 ${g.a.length}건 · 매체 ${outlets(g.a)}곳 · ${md(ds[0])}${ds.at(-1)>ds[0]?`–${md(ds.at(-1))}`:''}${g.n?` · <b class="pos">긍정 ${p}</b> · 중립 ${g.a.length-p-m} · <b class="neg">부정 ${m}</b>`:''}</p>${g.n&&SUM[g.k]?`<p class="sum">${SUM[g.k]}</p>`:''}<details><summary>기사 ${g.a.length}건 보기</summary><ul>${g.a.map(tl).join('')}</ul></details></section>`}).join('')}
+      return `<section class="tp"><h3><i>${i+1}.</i><span>${g.name}${g.n?tr(g.n,i+1):''}</span></h3><p class="tm">${g.n&&g.n.places?`<b class="pl">${g.n.places.map(p=>aname(p[0])+' '+p[1]+'위').join(' · ')}</b> · `:''}${g.n?`<b class="imp i${g.n.imp}">시장 영향 ${IN[g.n.imp]}</b> · `:''}기사 ${g.a.length}건 · ${extra(g.a)?`고정 매체 ${outlets(g.a)}곳 · 검색 ${extra(g.a)}곳`:`매체 ${outlets(g.a)}곳`} · ${md(ds[0])}${ds.at(-1)>ds[0]?`–${md(ds.at(-1))}`:''}${g.n?` · <b class="pos">긍정 ${p}</b> · 중립 ${g.a.length-p-m} · <b class="neg">부정 ${m}</b>`:''}</p>${g.n&&SUM[g.k]?`<p class="sum">${SUM[g.k]}</p>`:''}<details><summary>기사 ${g.a.length}건 보기</summary><ul>${g.a.map(tl).join('')}</ul></details></section>`}).join('')}
   const a=a0,days=[...new Set(a.map(s=>s.d))].sort((x,y)=>y.localeCompare(x));
-  const li=s=>`<li><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src} ↗</small></li>`;
+  const li=s=>`<li><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src}${s.via?' · 검색':''} ↗</small></li>`;
   $('tl').innerHTML=days.map(d=>{const it=a.filter(s=>s.d===d);
     const gk=s=>cur==='전체'?core.get(s):cur;
     const gs=groups.map(([k,name])=>({k,name,a:it.filter(s=>gk(s)===k).sort((x,y)=>KO[x.k]-KO[y.k])})).filter(g=>g.a.length);

@@ -10,6 +10,29 @@
 | `MacDailyNews` | `https://macdailynews.com/YYYY/MM/DD/` | 주소의 날짜 | 주말은 글이 없을 수 있음 |
 | `Macworld` | `https://www.macworld.com/news` | 상대 시간만 표시 | 날짜가 불확실하면 기사를 열어 확인하고, 확인 못 하면 넣지 않음 |
 
+## 고정 검색어 (보충)
+
+고정 매체 목록을 다 가져온 뒤, 아래 다섯 개를 **매주 똑같이 한 번씩만** 검색합니다. 날짜 자리에는 기간의 가운데 날을 넣고, 고정 매체 다섯 곳의 도메인은 검색에서 제외합니다. 주제를 따라가며 추가로 검색하지 않습니다.
+
+| 분야 | 검색어 |
+|---|---|
+| iPhone | `iPhone news this week {Month D YYYY}` |
+| iPad | `iPad news this week {Month D YYYY}` |
+| Mac | `MacBook Mac news this week {Month D YYYY}` |
+| AI | `Apple Intelligence Siri news this week {Month D YYYY}` |
+| 시장 | `Apple supply chain shipments sales {Month YYYY}` |
+
+검색 결과에서 넣는 조건 (모두 충족)
+
+- 게시일이 기간 안으로 **본문이나 결과에 명시**되어 있음
+- 고정 매체 기사를 옮겨 쓴 것이 아닌 자체 보도 (본문이 "MacRumors에 따르면…" 식이면 제외)
+- 주가·투자의견이 중심이 아님 (공급·판매 자료가 내용이면 포함)
+- 헤드라인 모음, 할인, 뉴스 집계 페이지가 아님
+
+넣을 때는 기사에 `"via":"search"` 를 붙입니다. 화면에 "검색"으로 표시되고, **핵심 주제 조건(고정 매체 3곳 이상)에는 세지 않습니다.**
+
+한국어 검색어는 시험 결과 몇 년 전 기사만 나와서 넣지 않았습니다.
+
 ## 시험했지만 뺀 곳 (2026-12-24)
 
 - The Verge: 접근 차단

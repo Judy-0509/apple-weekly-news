@@ -17,6 +17,8 @@ def rows(k):
             f"<td>{'매체 %d곳 이상' % m['minOutlets'] if fixed else '기사 %d건 이상' % m['minTopic']}</td><td class=n>{core}</td></tr>")
 latest = next(iter(m["weeks"])); lw = weeks[latest]
 bysrc = collections.Counter(a["src"] for a in lw["articles"])
+nsearch = sum(1 for a in lw["articles"] if a.get("via"))
+nsrc = len({a["src"] for a in lw["articles"] if a.get("via")})
 srcn = lambda s: bysrc.get(s, 0)
 HTML = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -53,14 +55,14 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 </style></head><body><main>
 <header><div class="eye">만드는 방법 · {m['asof']} 기준</div>
 <h1>애플 주간 뉴스는 어떤 소스에서, 어떤 기준으로 만들어지나</h1>
-<p>매주 월요일, 정해진 매체 다섯 곳의 기사를 모아 분야별 핵심 주제 순위와 출시 전망을 HTML 한 장으로 만듭니다. 이 문서는 그 과정에서 무엇을 보고 무엇을 판단하는지 설명합니다.</p></header>
+<p>매주 월요일, 정해진 매체 다섯 곳과 정해진 검색어 다섯 개로 기사를 모아 분야별 핵심 주제 순위와 출시 전망을 HTML 한 장으로 만듭니다. 이 문서는 그 과정에서 무엇을 보고 무엇을 판단하는지 설명합니다.</p></header>
 
 <h2><i>1.</i>전체 흐름</h2><p>수집부터 HTML까지 여섯 단계입니다. 3단계와 5단계에는 사람이 아니라 AI의 판단이 들어갑니다.</p>
 <div class="b"><div class="flow">
-<div><s>STEP 1</s><b>수집</b>고정 매체 5곳의 날짜별 목록</div><div><s>STEP 2</s><b>선별</b>기간·주제·중복 조건</div><div><s>STEP 3</s><b>분류</b>종류·분야·주제·논조</div>
+<div><s>STEP 1</s><b>수집</b>고정 매체 5곳 목록 + 고정 검색어 5개</div><div><s>STEP 2</s><b>선별</b>기간·주제·중복 조건</div><div><s>STEP 3</s><b>분류</b>종류·분야·주제·논조</div>
 <div><s>STEP 4</s><b>핵심 주제</b>매체 {m['minOutlets']}곳 이상</div><div><s>STEP 5</s><b>순위</b>기사 수 × 시장 영향</div><div><s>STEP 6</s><b>묶기</b>검사 후 HTML 한 개</div></div></div>
 
-<h2><i>2.</i>소스: 고정 매체 5곳</h2><p>기간의 모든 날짜에 대해 아래 목록 페이지를 가져와, 조건에 맞는 기사를 빠짐없이 넣습니다. 이 다섯 곳 밖의 기사는 넣지 않습니다.</p>
+<h2><i>2.</i>소스: 고정 매체 5곳 + 고정 검색어 5개</h2><p>기간의 모든 날짜에 대해 아래 목록 페이지를 가져와, 조건에 맞는 기사를 빠짐없이 넣습니다. 그다음 정해진 검색어로 다른 매체의 보도를 보충합니다.</p>
 <div class="b"><div class="tw"><table><thead><tr><th>매체</th><th>목록 주소</th><th>날짜 확인</th><th class=n>{latest} 기사</th></tr></thead><tbody>
 <tr><td><b>9to5Mac</b></td><td><code>9to5mac.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>{srcn('9to5Mac')}</td></tr>
 <tr><td><b>MacRumors</b></td><td><code>macrumors.com/archive/YYYY/MM/</code></td><td>목록에 표시된 날짜</td><td class=n>{srcn('MacRumors')}</td></tr>
@@ -68,6 +70,12 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 <tr><td><b>MacDailyNews</b></td><td><code>macdailynews.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>{srcn('MacDailyNews')}</td></tr>
 <tr><td><b>Macworld</b></td><td><code>macworld.com/news</code></td><td>상대 시간만 표시. 날짜를 확인한 기사만 넣음</td><td class=n>{srcn('Macworld')}</td></tr>
 </tbody></table></div>
+<p><b>고정 검색어로 보충합니다.</b> 목록을 다 가져온 뒤 아래 다섯 개를 매주 똑같이 한 번씩만 검색합니다. 고정 매체 다섯 곳은 검색에서 제외하고, 주제를 따라가며 추가로 검색하지 않습니다. {latest}에는 이 방법으로 다른 매체 {nsrc}곳의 기사 {nsearch}건이 들어왔습니다.</p>
+<div class="tw"><table><thead><tr><th>분야</th><th>검색어 (날짜는 그 주의 가운데 날)</th></tr></thead><tbody>
+{''.join(f'<tr><td><b>{q[0]}</b></td><td><code>{q[1]}</code></td></tr>' for q in m['queries'])}</tbody></table></div>
+<ul><li>넣는 조건: 게시일이 기간 안으로 명시돼 있고, 고정 매체 기사를 옮겨 쓴 것이 아닌 자체 보도이며, 주가·투자의견이나 할인·헤드라인 모음이 아닐 것.</li>
+<li>화면에서는 매체 이름 옆에 "검색"으로 표시합니다. <mark>핵심 주제 조건에는 세지 않습니다.</mark> 검색 결과가 순위를 흔들지 않게 하기 위해서입니다.</li>
+<li>한국어 검색어는 시험해 보니 몇 년 전 기사만 나와서 넣지 않았습니다.</li></ul>
 <p><b>원출처는 어떻게 반영되나.</b> 블룸버그의 마크 거먼, ETNews, 공급망 유출자처럼 소식이 처음 나온 곳은 유료이거나 목록을 가져올 수 없습니다. 고정 매체가 그 소식을 인용해 쓴 기사로 반영됩니다.</p>
 <p><b>시험했지만 뺀 곳.</b></p>
 <div class="tw"><table><thead><tr><th>매체</th><th>뺀 이유</th></tr></thead><tbody>
@@ -93,7 +101,7 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 <tr><td><b>논조</b></td><td>긍정 · 중립 · 부정. 애플의 제품과 사업에 좋은 소식인지 나쁜 소식인지를 봅니다.</td></tr></tbody></table></div></div>
 
 <h2><i>6.</i>핵심 주제와 순위</h2><p>주제가 화면 위쪽에 오르는 조건과 순서입니다.</p>
-<div class="b"><p><b>핵심 주제가 되는 조건.</b> 고정 매체 5곳 가운데 <mark>{m['minOutlets']}곳 이상</mark>이 다룬 주제입니다. 한 매체가 여러 건을 써도 1곳으로 셉니다. 조건을 맞추려고 주제를 합치지 않으며, 못 미친 주제는 "그 밖의 기사"로 들어갑니다.</p>
+<div class="b"><p><b>핵심 주제가 되는 조건.</b> 고정 매체 5곳 가운데 <mark>{m['minOutlets']}곳 이상</mark>이 다룬 주제입니다. 한 매체가 여러 건을 써도 1곳으로 세고, 검색으로 들어온 매체는 세지 않습니다. 조건을 맞추려고 주제를 합치지 않으며, 못 미친 주제는 "그 밖의 기사"로 들어갑니다.</p>
 <div class="formula">점수 = 기사 수 × 시장 영향 가중치<small>높음 {IW['3']}배 · 중간 {IW['2']}배 · 낮음 {IW['1']}배</small></div>
 <div class="tw"><table><thead><tr><th>시장 영향</th><th>해당하는 소식</th></tr></thead><tbody>
 <tr><td><b>높음</b></td><td>출시 일정, 가격, 단종·라인업 변경, 품질 문제, 생산·공급, 출하·판매 통계</td></tr>
@@ -118,7 +126,8 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 
 <h2><i>9.</i>알아 둘 한계</h2><p>숫자를 읽을 때 감안해야 할 점입니다.</p>
 <div class="b"><div class="note"><b>판단이 들어간 값입니다.</b> 종류, 논조, 시장 영향 등급, 주제 요약은 AI가 제목과 요약을 보고 정했습니다. 순위는 이 등급에 따라 달라집니다.</div>
-<ul><li>고정 매체가 모두 영어권 애플 전문 매체입니다. 국내 매체와 종합지의 시각은 빠집니다.</li>
+<ul><li>고정 매체가 모두 영어권 애플 전문 매체입니다. 종합지와 보안·경제 매체는 검색어로 일부 보충되지만 국내 매체는 여전히 빠집니다.</li>
+<li>검색은 그 시점에 검색 엔진이 보여 준 결과에 달려 있어, 같은 검색어라도 날마다 결과가 조금씩 다를 수 있습니다.</li>
 <li>다섯 매체가 같은 원출처를 받아쓰는 경우가 많습니다. "3곳 이상"은 독립적으로 확인됐다는 뜻이 아니라 여러 곳이 다룰 만큼 화제였다는 뜻입니다.</li>
 <li>목록을 가져오지 못한 날이 있으면 그날 기사가 빠집니다. 빠진 매체와 날짜는 매주 보고에 적습니다.</li>
 <li>출시 전망의 가격 일부는 유출 정보가 아닌 추정과 가정입니다. 차트 주석에서 구분합니다.</li>

@@ -27,11 +27,11 @@ for f in files:
             if t in toks: cnt["#" + t] += 1
     n_of = lambda tp: sum(cnt["#" + t] for t in tp["toks"])
     fixed = bool(w) and w.get("method") == "fixed"
-    srcs = lambda tp: {a["src"] for a in data["articles"] if any(t in a["g"] for t in tp["toks"])}
+    srcs = lambda tp: {a["src"] for a in data["articles"] if not a.get("via") and any(t in a["g"] for t in tp["toks"])}
     core = lambda tp: len(srcs(tp)) >= m.get("minOutlets", 3) if fixed else n_of(tp) >= m["minTopic"]
     if fixed:
         for a in data["articles"]:
-            if a["src"] not in m.get("sources", []): err.append(f"{f.name}: 고정 매체가 아님 ({a['src']}) {a['u'][:60]}")
+            if a["src"] not in m.get("sources", []) and a.get("via") != "search": err.append(f"{f.name}: 고정 매체가 아님 ({a['src']}) {a['u'][:60]}")
     for tp in data["topics"]:
         if tp.get("imp") not in (1, 2, 3): err.append(f"{f.name} 주제 {tp['key']}: imp는 1~3")
         if not tp["areas"] or set(tp["areas"]) - areas: err.append(f"{f.name} 주제 {tp['key']}: 분야 오류")
