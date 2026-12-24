@@ -30,7 +30,8 @@
    "to": "2026-12-24",
    "range": "12.21 – 12.24",
    "state": "진행 중",
-   "file": "data/2026-W52.json"
+   "file": "data/2026-W52.json",
+   "method": "fixed"
   },
   "W51": {
    "label": "W51",
@@ -926,5 +927,13 @@
   "3": 2,
   "2": 1.3,
   "1": 1
- }
+ },
+ "sources": [
+  "9to5Mac",
+  "MacRumors",
+  "AppleInsider",
+  "MacDailyNews",
+  "Macworld"
+ ],
+ "minOutlets": 3
 }
