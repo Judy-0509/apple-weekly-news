@@ -1,5 +1,5 @@
 {
- "asof": "12월 24일(목)",
+ "asof": "12월 30일(수)",
  "minTopic": 10,
  "areas": [
   [
@@ -24,12 +24,21 @@
   ]
  ],
  "weeks": {
+  "W53": {
+   "label": "W53",
+   "from": "2026-12-28",
+   "to": "2026-12-30",
+   "range": "12.28 – 12.30",
+   "state": "진행 중",
+   "file": "data/2026-W53.json",
+   "method": "fixed"
+  },
   "W52": {
    "label": "W52",
    "from": "2026-12-21",
-   "to": "2026-12-24",
-   "range": "12.21 – 12.24",
-   "state": "진행 중",
+   "to": "2026-12-27",
+   "range": "12.21 – 12.27",
+   "state": "마감",
    "file": "data/2026-W52.json",
    "method": "fixed"
   },
@@ -62,8 +71,14 @@
      "price": 899,
      "delta": 100,
      "priceText": "Macworld 추정가는 $899입니다. 전작 iP17의 출시가 $799보다 $100 높습니다. 터너스 CEO가 메모리 가격 급등을 경고해 더 오를 여지도 있습니다.",
-     "timeText": "블룸버그 거먼이 12월 13일 “3월까지” 공개를 다시 확인했습니다. 다만 대만 경제일보는 양산 시작을 3월 말로 전해 시점이 조금 엇갈립니다.",
+     "timeText": "블룸버그 거먼이 12월 13일 “3월까지” 공개를 다시 확인했습니다. 다만 대만 경제일보는 양산 시작을 3월 말로 전해 시점이 조금 엇갈립니다. 12월 29일에는 UBI 리서치를 인용해 iPhone 18 양산이 12월 말 시작될 수 있다는 보도가 나왔습니다.",
      "timeLinks": [
+      {
+       "d": "2026-12-29",
+       "src": "MacRumors",
+       "t": "iPhone Air 2 패널 공급사들, 생산 확대 임박 보도(iPhone 18 양산 12월 말 시작 가능성 언급)",
+       "u": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"
+      },
       {
        "d": "2026-12-13",
        "src": "MacRumors",
@@ -81,12 +96,6 @@
        "src": "위키트리",
        "t": "아이폰18, 2027년 3월까지 공개…업그레이드 폭은 크지 않아",
        "u": "https://www.wikitree.co.kr/articles/1183220"
-      },
-      {
-       "d": "2026-12-16",
-       "src": "디지털포커스",
-       "t": "iP18·18e·에어 2, 3월 말 양산 시작 전망",
-       "u": "https://digitalfocus.news/news/articleView.html?idxno=26417"
       }
      ],
      "priceLinks": [
@@ -114,8 +123,14 @@
      "price": 699,
      "delta": 100,
      "priceText": "Macworld 추정가는 $699입니다. 전작 iP17e의 출시가 $599보다 $100 높습니다.",
-     "timeText": "iP18 basic과 같은 일정으로 묶여 보도됩니다. 생산은 페가트론이 맡는다는 보도가 있습니다.",
+     "timeText": "iP18 basic과 같은 일정으로 묶여 보도됩니다. 생산은 페가트론이 맡는다는 보도가 있습니다. 12월 29일에는 18e에 카메라 컨트롤이 들어간다는 루머가 나왔습니다.",
      "timeLinks": [
+      {
+       "d": "2026-12-29",
+       "src": "MacRumors",
+       "t": "iPhone 18e, 카메라 컨트롤 탑재 루머",
+       "u": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"
+      },
       {
        "d": "2026-12-13",
        "src": "MacRumors",
@@ -133,12 +148,6 @@
        "src": "위키트리",
        "t": "아이폰18, 2027년 3월까지 공개…업그레이드 폭은 크지 않아",
        "u": "https://www.wikitree.co.kr/articles/1183220"
-      },
-      {
-       "d": "2026-12-16",
-       "src": "디지털포커스",
-       "t": "iP18·18e·에어 2, 3월 말 양산 시작 전망",
-       "u": "https://digitalfocus.news/news/articleView.html?idxno=26417"
       }
      ],
      "priceLinks": [
@@ -166,8 +175,14 @@
      "price": 1099,
      "delta": 100,
      "priceText": "Macworld 추정 범위 $999–$1,099의 상단입니다. 현행 iP Air가 이미 $1,099라 그대로 가면 전작 출시가 $999보다 $100 높습니다.",
-     "timeText": "거먼은 에어 2를 생산이 뒤처진 “2차 물량”으로 분류해, 18·18e보다 늦은 봄으로 봅니다.",
+     "timeText": "거먼은 에어 2를 생산이 뒤처진 “2차 물량”으로 분류해, 18·18e보다 늦은 봄으로 봅니다. UBI 리서치는 삼성디스플레이에 더해 LG디스플레이가 1월부터 패널을 공급한다고 전망했습니다(연 300만 대 수준).",
      "timeLinks": [
+      {
+       "d": "2026-12-29",
+       "src": "MacRumors",
+       "t": "iPhone Air 2 패널 공급사들, 생산 확대 임박 보도",
+       "u": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"
+      },
       {
        "d": "2026-12-12",
        "src": "MacRumors",
@@ -215,6 +230,12 @@
      "timeText": "거먼이 가을에 대대적 개편을 예고했고, ETNews는 2027년 하반기용 Pro 4종 개발을 보도했습니다.",
      "timeLinks": [
       {
+       "d": "2026-12-27",
+       "src": "MacRumors",
+       "t": "iPhone 20 Pro, 더 넓어지고 배터리 커진다는 루머(Pro는 2027년 9월 공개 예상)",
+       "u": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+      },
+      {
        "d": "2026-12-13",
        "src": "MacRumors",
        "t": "내년 Pro·Pro Max ‘대대적 개편’ 전망 (거먼)",
@@ -231,12 +252,6 @@
        "src": "디지털투데이",
        "t": "20주년 ‘아이폰20 프로’ 4종설 부상",
        "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131"
-      },
-      {
-       "d": "2026-12-14",
-       "src": "Macworld",
-       "t": "애플, 2027년 아이폰 최소 6종 준비",
-       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
       }
      ],
      "priceLinks": [
@@ -280,6 +295,12 @@
      "timeText": "iP20 Pro와 같은 가을 일정으로 함께 거론됩니다.",
      "timeLinks": [
       {
+       "d": "2026-12-27",
+       "src": "MacRumors",
+       "t": "iPhone 20 Pro, 더 넓어지고 배터리 커진다는 루머(Pro는 2027년 9월 공개 예상)",
+       "u": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+      },
+      {
        "d": "2026-12-13",
        "src": "MacRumors",
        "t": "내년 Pro·Pro Max ‘대대적 개편’ 전망 (거먼)",
@@ -296,12 +317,6 @@
        "src": "디지털투데이",
        "t": "20주년 ‘아이폰20 프로’ 4종설 부상",
        "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722131"
-      },
-      {
-       "d": "2026-12-14",
-       "src": "Macworld",
-       "t": "애플, 2027년 아이폰 최소 6종 준비",
-       "u": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html"
       }
      ],
      "priceLinks": [
@@ -338,6 +353,12 @@
      "priceText": "유출된 가격은 없습니다. PhoneArena는 $2,000 선 유지 또는 소폭 인상을 예상하며, 더 싸지지는 않을 것으로 봅니다.",
      "timeText": "거먼은 가을에 변화 폭이 작은 2세대 Duo가 나온다고 전했습니다.",
      "timeLinks": [
+      {
+       "d": "2026-12-26",
+       "src": "MacRumors",
+       "t": "애플, iPhone Duo를 네 가지 면에서 개선할 계획",
+       "u": "https://www.macrumors.com/2026/12/26/apple-plans-four-iphone-duo-upgrades/"
+      },
       {
        "d": "2026-12-14",
        "src": "Macworld",
@@ -583,8 +604,14 @@
      "price": 749,
      "delta": 0,
      "priceText": "가격 보도는 없습니다. 현행 11인치 M4 모델의 시작가 $749를 그대로 뒀습니다.",
-     "timeText": "거먼은 OLED를 단 iPad Air가 2027년 상반기에 나온다고 전했습니다. MacRumors는 3~4월 공개 가능성과 M5 칩을 예상합니다.",
+     "timeText": "거먼은 OLED를 단 iPad Air가 2027년 상반기에 나온다고 전했습니다. MacRumors는 3~4월 공개 가능성과 M5 칩을 예상합니다. 12월 24일에는 BOE가 11인치용 OLED 패널 양산을 시작했다는 보도가 나왔습니다.",
      "timeLinks": [
+      {
+       "d": "2026-12-24",
+       "src": "MacRumors",
+       "t": "11인치 iPad Air용 OLED 패널 양산 시작 보도",
+       "u": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"
+      },
       {
        "d": "2026-12-09",
        "src": "MacRumors",
@@ -906,6 +933,14 @@
   }
  },
  "upcoming": [
+  [
+   "2027.1",
+   "iP Air 2용 LGD 패널 공급 시작 전망(UBI 리서치)"
+  ],
+  [
+   "2027.1.15",
+   "OpenAI, Intel Mac용 ChatGPT·Codex 지원 종료"
+  ],
   [
    "2027.2",
    "Siri AI 집단소송 합의 법원 승인 절차(미국)"

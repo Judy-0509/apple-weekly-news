@@ -31,7 +31,7 @@ mark{background:var(--warn);padding:0 2px}
 footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 @media(max-width:720px){h1{font-size:29px}.flow{grid-template-columns:repeat(2,1fr)}.flow div{border-left:0;border-top:1px solid var(--ink)}.flow div:nth-child(-n+2){border-top:0}.flow div:nth-child(even){border-left:1px solid var(--ink)}h2{grid-template-columns:34px 1fr}h2+p,.lead,.b{margin-left:0}}
 </style></head><body><main>
-<header><div class="eye">만드는 방법 · 12월 24일(목) 기준</div>
+<header><div class="eye">만드는 방법 · 12월 30일(수) 기준</div>
 <h1>애플 주간 뉴스는 어떤 소스에서, 어떤 기준으로 만들어지나</h1>
 <p>매주 월요일, 정해진 매체 다섯 곳과 정해진 검색어 다섯 개로 기사를 모아 분야별 핵심 주제 순위와 출시 전망을 HTML 한 장으로 만듭니다. 이 문서는 그 과정에서 무엇을 보고 무엇을 판단하는지 설명합니다.</p></header>
 
@@ -41,14 +41,14 @@ footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-si
 <div><s>STEP 4</s><b>핵심 주제</b>매체 3곳 이상</div><div><s>STEP 5</s><b>순위</b>기사 수 × 시장 영향</div><div><s>STEP 6</s><b>묶기</b>검사 후 HTML 한 개</div></div></div>
 
 <h2><i>2.</i>소스: 고정 매체 5곳 + 고정 검색어 5개</h2><p>기간의 모든 날짜에 대해 아래 목록 페이지를 가져와, 조건에 맞는 기사를 빠짐없이 넣습니다. 그다음 정해진 검색어로 다른 매체의 보도를 보충합니다.</p>
-<div class="b"><div class="tw"><table><thead><tr><th>매체</th><th>목록 주소</th><th>날짜 확인</th><th class=n>W52 기사</th></tr></thead><tbody>
-<tr><td><b>9to5Mac</b></td><td><code>9to5mac.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>26</td></tr>
-<tr><td><b>MacRumors</b></td><td><code>macrumors.com/archive/YYYY/MM/</code></td><td>목록에 표시된 날짜</td><td class=n>19</td></tr>
-<tr><td><b>AppleInsider</b></td><td><code>appleinsider.com/articles/page/N</code></td><td>기사 주소의 날짜</td><td class=n>16</td></tr>
-<tr><td><b>MacDailyNews</b></td><td><code>macdailynews.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>15</td></tr>
-<tr><td><b>Macworld</b></td><td><code>macworld.com/news</code></td><td>상대 시간만 표시. 날짜를 확인한 기사만 넣음</td><td class=n>1</td></tr>
+<div class="b"><div class="tw"><table><thead><tr><th>매체</th><th>목록 주소</th><th>날짜 확인</th><th class=n>W53 기사</th></tr></thead><tbody>
+<tr><td><b>9to5Mac</b></td><td><code>9to5mac.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>6</td></tr>
+<tr><td><b>MacRumors</b></td><td><code>macrumors.com/archive/YYYY/MM/</code></td><td>목록에 표시된 날짜</td><td class=n>8</td></tr>
+<tr><td><b>AppleInsider</b></td><td><code>appleinsider.com/articles/page/N</code></td><td>기사 주소의 날짜</td><td class=n>4</td></tr>
+<tr><td><b>MacDailyNews</b></td><td><code>macdailynews.com/YYYY/MM/DD/</code></td><td>주소의 날짜</td><td class=n>8</td></tr>
+<tr><td><b>Macworld</b></td><td><code>macworld.com/news</code></td><td>상대 시간만 표시. 날짜를 확인한 기사만 넣음</td><td class=n>0</td></tr>
 </tbody></table></div>
-<p><b>고정 검색어로 보충합니다.</b> 목록을 다 가져온 뒤 아래 다섯 개를 매주 똑같이 한 번씩만 검색합니다. 고정 매체 다섯 곳은 검색에서 제외하고, 주제를 따라가며 추가로 검색하지 않습니다. W52에는 이 방법으로 다른 매체 12곳의 기사 13건이 들어왔습니다.</p>
+<p><b>고정 검색어로 보충합니다.</b> 목록을 다 가져온 뒤 아래 다섯 개를 매주 똑같이 한 번씩만 검색합니다. 고정 매체 다섯 곳은 검색에서 제외하고, 주제를 따라가며 추가로 검색하지 않습니다. W53에는 이 방법으로 다른 매체 7곳의 기사 7건이 들어왔습니다.</p>
 <div class="tw"><table><thead><tr><th>분야</th><th>검색어 (날짜는 그 주의 가운데 날)</th></tr></thead><tbody>
 <tr><td><b>iPhone</b></td><td><code>iPhone news this week {Month D YYYY}</code></td></tr><tr><td><b>iPad</b></td><td><code>iPad news this week {Month D YYYY}</code></td></tr><tr><td><b>Mac</b></td><td><code>MacBook Mac news this week {Month D YYYY}</code></td></tr><tr><td><b>AI</b></td><td><code>Apple Intelligence Siri news this week {Month D YYYY}</code></td></tr><tr><td><b>시장</b></td><td><code>Apple supply chain shipments sales {Month YYYY}</code></td></tr></tbody></table></div>
 <ul><li>넣는 조건: 게시일이 기간 안으로 명시돼 있고, 고정 매체 기사를 옮겨 쓴 것이 아닌 자체 보도이며, 주가·투자의견이나 할인·헤드라인 모음이 아닐 것.</li>
@@ -99,7 +99,7 @@ footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-si
 
 <h2><i>8.</i>주차별 현황</h2><p>방식이 중간에 바뀌어서, 주차마다 수집 방식과 핵심 주제 기준이 다릅니다.</p>
 <div class="b"><div class="tw"><table><thead><tr><th>주차</th><th>기간</th><th>수집 방식</th><th class=n>기사</th><th class=n>iPhone</th><th class=n>iPad</th><th class=n>Mac</th><th class=n>AI</th><th>핵심 주제 기준</th><th class=n>핵심 주제</th></tr></thead><tbody>
-<tr><td><b>W52</b></td><td>12.21 – 12.24</td><td>고정 매체 5곳</td><td class=n>90</td><td class=n>61</td><td class=n>11</td><td class=n>49</td><td class=n>32</td><td>매체 3곳 이상</td><td class=n>4</td></tr><tr><td><b>W51</b></td><td>12.14 – 12.20</td><td>자유 검색 (예전 방식)</td><td class=n>195</td><td class=n>144</td><td class=n>18</td><td class=n>45</td><td class=n>97</td><td>기사 10건 이상</td><td class=n>7</td></tr><tr><td><b>W50</b></td><td>12.7 – 12.13</td><td>자유 검색 (예전 방식)</td><td class=n>198</td><td class=n>142</td><td class=n>19</td><td class=n>53</td><td class=n>43</td><td>기사 10건 이상</td><td class=n>7</td></tr></tbody></table></div>
+<tr><td><b>W53</b></td><td>12.28 – 12.30</td><td>고정 매체 5곳</td><td class=n>33</td><td class=n>25</td><td class=n>3</td><td class=n>11</td><td class=n>8</td><td>매체 3곳 이상</td><td class=n>2</td></tr><tr><td><b>W52</b></td><td>12.21 – 12.27</td><td>고정 매체 5곳</td><td class=n>128</td><td class=n>90</td><td class=n>12</td><td class=n>58</td><td class=n>38</td><td>매체 3곳 이상</td><td class=n>5</td></tr><tr><td><b>W51</b></td><td>12.14 – 12.20</td><td>자유 검색 (예전 방식)</td><td class=n>195</td><td class=n>144</td><td class=n>18</td><td class=n>45</td><td class=n>97</td><td>기사 10건 이상</td><td class=n>7</td></tr><tr><td><b>W50</b></td><td>12.7 – 12.13</td><td>자유 검색 (예전 방식)</td><td class=n>198</td><td class=n>142</td><td class=n>19</td><td class=n>53</td><td class=n>43</td><td>기사 10건 이상</td><td class=n>7</td></tr></tbody></table></div>
 <p>분야별 숫자는 한 기사가 여러 분야에 걸칠 수 있어 합계가 전체보다 큽니다. 자유 검색으로 모은 주는 기사 수가 검색을 얼마나 했는지에 좌우되므로, 고정 매체 방식의 주와 직접 비교하기 어렵습니다.</p></div>
 
 <h2><i>9.</i>알아 둘 한계</h2><p>숫자를 읽을 때 감안해야 할 점입니다.</p>

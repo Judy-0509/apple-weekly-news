@@ -1,0 +1,53 @@
+{
+ "week": "W53",
+ "articles": [
+  {"d":"2026-12-28","k":"r","a":["ai"],"g":{},"t":"애플, OpenAI 상대 문서 제출 명령 얻어내…검색 범위는 좁혀야","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/"},
+  {"d":"2026-12-28","k":"r","a":["iphone","mac"],"g":{"tmem":1},"t":"미 국방부, 애플 메모리 공급 후보 업체를 군사 블랙리스트에서 제외","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"},
+  {"d":"2026-12-28","k":"r","a":["ai","mac"],"g":{},"t":"Mac으로 가족사를 조사하기","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/ai-for-family-research-mac/"},
+  {"d":"2026-12-28","k":"r","a":["ai","iphone"],"g":{},"t":"ChatGPT, 아이폰에서 바로 아이폰 앱 시제품 제작 지원","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"},
+  {"d":"2026-12-28","k":"r","a":["iphone"],"g":{},"t":"WhatsApp, 아이폰 사용자에게 양자 내성 보호 제공","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/"},
+  {"d":"2026-12-28","k":"m","a":["iphone"],"g":{"tp20":1},"t":"iPhone 20 Pro, iPhone 18 Pro와 달라질 두 가지 루머","src":"9to5Mac","u":"https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/"},
+  {"d":"2026-12-28","k":"r","a":["iphone"],"g":{},"t":"AirPods Pro 3가 아이폰 저장 공간을 잡아먹고 있을 수 있다","src":"MacRumors","u":"https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"},
+  {"d":"2026-12-28","k":"m","a":["iphone"],"g":{"thome":0},"t":"끝내 나오지 않은 iOS 27 홈 화면 개선 기능들","src":"MacRumors","u":"https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/"},
+  {"d":"2026-12-28","k":"r","a":["iphone"],"g":{},"t":"아이폰 캘린더가 벌써 2027년 1주차를 표시하는 이유","src":"MacRumors","u":"https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/"},
+  {"d":"2026-12-28","k":"m","a":["iphone"],"g":{"tp20":0},"t":"20주년 iPhone 20에 관한 모든 루머","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/28/everything-rumored-about-the-20th-anniversary-iphone-20"},
+  {"d":"2026-12-28","k":"r","a":["iphone","mac"],"g":{"tmem":1},"t":"애플의 중국 RAM 공급 후보, 미국 금지 명단에서 제외","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list"},
+  {"d":"2026-12-28","k":"m","a":["iphone"],"g":{"thome":0},"t":"iOS 27에서 아이폰 홈 화면 편집이 개편될 수도","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/28/iphone-home-screen-editing-could-get-a-revamp-in-ios-27"},
+  {"d":"2026-12-28","k":"m","a":["iphone"],"g":{"tduo2":1},"t":"유출자 “iPhone Duo 2의 iPhone 18 Pro 카메라 탑재 더 확실”","src":"AppleInsider","u":"https://appleinsider.com/articles/26/12/28/iphone-duo-2-using-iphone-18-pro-cameras-more-certain-claims-leaker"},
+  {"d":"2026-12-28","k":"r","a":["ipad","mac"],"g":{},"t":"iPad와 Mac으로 언어를 잇는 체로키 몰입 학교","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/28/inside-the-cherokee-immersion-school-using-ipad-and-mac-to-carry-a-language-forward/"},
+  {"d":"2026-12-28","k":"r","a":["mac"],"g":{},"t":"MacBook Neo: 갑작스러운 가격 인상에도 2026년 가장 파괴적인 노트북","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/28/apples-macbook-neo-2026s-most-disruptive-laptop-even-after-a-sudden-price-hike/"},
+  {"d":"2026-12-28","k":"r","a":["ai","iphone"],"g":{},"t":"애플 기준 이미지, iPhone 18 Pro를 AI 가짜에 맞서는 암호학적 증인으로","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/28/apple-reference-image-turns-the-iphone-18-pro-into-a-cryptographic-witness-against-ai-fakes/"},
+  {"d":"2026-12-28","k":"r","a":["iphone"],"g":{},"t":"애플은 어떻게 선명도를 잃지 않고 Face ID를 iPhone 18 Pro 화면 아래에 숨겼나","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/28/how-apple-hid-face-id-beneath-the-iphone-18-pro-display-without-sacrificing-clarity/"},
+  {"d":"2026-12-28","k":"r","a":["iphone","mac"],"g":{},"t":"2026년의 애플: 잘한 것, 못한 것, 그리고 50주년","src":"Stuff","u":"https://www.stuff.tv/features/apple-in-2026-the-good-the-bad-and-the-fifty-what-apple-got-right-and-wrong-as-it-hit-its-half-century/","via":"search"},
+  {"d":"2026-12-29","k":"r","a":["ai","mac"],"g":{},"t":"Anthropic, 사용자 기기를 훑던 Claude ‘스파이웨어’ 삭제","src":"MacRumors","u":"https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{},"t":"애플, 아이폰용 더 나은 언더디스플레이 카메라 개발 중","src":"MacRumors","u":"https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{"tp20":1},"t":"차세대 iPhone 20 화면, 더 풍부하고 순수한 색을 낼 수도","src":"MacRumors","u":"https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{"tair2":1},"t":"iPhone Air 2 패널 공급사들, 생산 확대 임박 보도","src":"MacRumors","u":"https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{"t18ecc":1},"t":"iPhone 18e, 카메라 컨트롤 탑재 루머","src":"MacRumors","u":"https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"},
+  {"d":"2026-12-29","k":"r","a":["ai"],"g":{},"t":"애플의 절제된 AI 전략은 어떻게 2026년 가장 영리한 홍보 승리가 됐나","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/29/how-apples-restrained-ai-strategy-became-its-smartest-pr-victory-of-2026/"},
+  {"d":"2026-12-29","k":"r","a":["iphone"],"g":{},"t":"조용히 진행된 iOS 27 개편: Liquid Glass, Ask to Browse, 일상 속도 개선","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/29/apples-quiet-overhaul-of-ios-27-liquid-glass-ask-to-browse-and-everyday-speed-gains/"},
+  {"d":"2026-12-29","k":"r","a":["mac"],"g":{},"t":"M6 대 M5 Pro Mac mini: 2나노 도약이 바꾼 애플의 소형 데스크톱","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/29/m6-vs-m5-pro-mac-mini-how-a-2-nanometer-leap-reshaped-apples-compact-desktop/"},
+  {"d":"2026-12-29","k":"r","a":["iphone"],"g":{},"t":"iPhone Duo의 설계 속으로: 경쟁작보다 오래 버티는 폴더블을 만든 방법","src":"MacDailyNews","u":"https://macdailynews.com/2026/12/29/inside-the-engineering-of-iphone-duo-how-apple-built-a-foldable-built-to-outlast-its-rivals/"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{"ti18":0,"tspr":0},"t":"iPhone 18 출시일: 새 디자인 보도가 비춘 2027년 3월 출시","src":"Forbes","u":"https://www.forbes.com/sites/davidphelan/2026/12/29/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/","via":"search"},
+  {"d":"2026-12-29","k":"r","a":["iphone","ipad","mac"],"g":{"t2731":-1},"t":"인도 CERT-In, 애플 보안 결함 경고…즉시 업데이트 권고","src":"Gulf News","u":"https://gulfnews.com/technology/iphone-ipad-users-beware-india-flags-apple-security-flaws-urges-immediate-update-1.500799587","via":"search"},
+  {"d":"2026-12-29","k":"r","a":["iphone","ipad","mac"],"g":{"t2731":-1},"t":"인도 정부, 아이폰·iPad·Apple Watch에 고위험 보안 경고 발령","src":"Bombay Samachar","u":"https://english.bombaysamachar.com/technology/apple-new-update/","via":"search"},
+  {"d":"2026-12-29","k":"r","a":["ai","mac"],"g":{},"t":"MacOverseas: Siri를 Claude·GPT·DeepSeek에 연결하는 GitHub 도구와 그 위험","src":"ExplainX","u":"https://explainx.ai/blog/macoverseas-github-unlock-apple-intelligence-siri-any-llm-china-mac-qwen-bridge-risks-december-2026","via":"search"},
+  {"d":"2026-12-29","k":"r","a":["ai","iphone"],"g":{"tsl":-1},"t":"말로는 더 좋게 들렸던 2026년 애플 기능 5가지","src":"iThinkDifferent","u":"https://www.ithinkdiff.com/apple-features-better-on-paper-2026/","via":"search"},
+  {"d":"2026-12-29","k":"m","a":["iphone"],"g":{"thome":0},"t":"유출: iOS 27에서 공개되지 않은 아이폰 홈 화면 도구","src":"Azat TV","u":"https://azat.tv/en/leaked-ios-27-code-reveals-potential-iphone-home-screen-overhaul/","via":"search"}
+ ],
+ "topics": [
+  {"imp":2,"key":"t18ecc","name":"iP18e 카메라 컨트롤 탑재설","toks":["t18ecc"],"areas":["iphone"]},
+  {"imp":1,"key":"t2731","name":"iOS 27.3.1 긴급 보안 업데이트","toks":["t2731"],"areas":["iphone","mac"]},
+  {"imp":3,"key":"tair2","name":"iP Air 2 패널 생산 확대·LGD 합류 보도","toks":["tair2"],"areas":["iphone"]},
+  {"imp":2,"key":"tduo2","name":"iP Duo 2: Pro급 카메라 등 네 가지 개선설","toks":["tduo2"],"areas":["iphone"]},
+  {"imp":1,"key":"thome","name":"iOS 27 미공개 홈 화면 편집 기능 유출","toks":["thome"],"areas":["iphone"]},
+  {"imp":2,"key":"ti18","name":"iP18 더미 유출: 카메라 돌출부 없는 뒷면","toks":["ti18"],"areas":["iphone"]},
+  {"imp":3,"key":"tmem","name":"애플 메모리 공급 후보 중국 업체, 미 제재 명단 제외","toks":["tmem"],"areas":["iphone","mac"]},
+  {"imp":2,"key":"tp20","name":"iP20 Pro 디자인 루머: 더 넓은 본체·큰 배터리","toks":["tp20"],"areas":["iphone"]},
+  {"imp":1,"key":"tsl","name":"Siri AI 일일 한도 도입","toks":["tsl"],"areas":["ai","iphone"]},
+  {"imp":3,"key":"tspr","name":"iP18·18e 3월 공개설","toks":["tspr"],"areas":["iphone"]}
+ ],
+ "sum": {
+  "tp20": "iPhone 20 Pro가 iPhone 18 Pro보다 <mark>조금 더 넓어지고 배터리가 커진다</mark>는 중국 유출자의 주장을 여러 매체가 이어 다뤘습니다. MacRumors는 <mark>색이 더 풍부한 차세대 화면</mark> 가능성을 전했고, AppleInsider는 지금까지의 20주년 모델 루머를 정리했습니다. 모두 미확인 정보이며 Pro 모델 공개는 <mark>2027년 9월</mark>로 예상됩니다."
+ }
+}
