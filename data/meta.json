@@ -992,5 +992,7 @@
    "시장",
    "Apple supply chain shipments sales {Month YYYY}"
   ]
- ]
+ ],
+ "window": 2,
+ "recentWeight": 2
 }

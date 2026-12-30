@@ -45,6 +45,7 @@ h1,h2,h3,p{margin:0}
 .tr{font-style:normal;font-size:14px;font-weight:800;margin-left:10px;white-space:nowrap;vertical-align:3px;letter-spacing:0}.tr small{font-size:12px;font-weight:500;color:var(--mute);margin-left:5px}.tr.tu{color:var(--neg)}.tr.td{color:var(--accent)}.tr.eq{color:var(--mute)}.tr.new{color:var(--bg);background:var(--accent);font-size:11px;padding:2px 6px}
 .pl{color:var(--accent);font-weight:700}
 .imp{font-weight:700;color:var(--ink)}.imp.i3{color:var(--neg)}.imp.i1{color:var(--mute);font-weight:500}
+.tp.past h3 span,.tp.past .sum{opacity:.55}.pastb{font-weight:600;color:var(--mute);border:1px solid var(--line);padding:0 5px}.tp li time.pw{opacity:.5}
 .tp .tm{font-size:12.5px;color:var(--mute);margin:4px 0 8px 44px;font-variant-numeric:tabular-nums}
 .tp ul{list-style:none;margin:0 0 0 44px;padding:0;border-left:2px solid var(--line)}.tp li{padding:4px 0 4px 12px;font-size:14px;line-height:1.45}.tp li time{color:var(--mute);font-variant-numeric:tabular-nums;margin-right:8px;font-size:12.5px}.tp li a{text-decoration:none;font-weight:500}.tp li a:hover{text-decoration:underline}.tp li small{font-size:12.5px;color:var(--mute)}
 .tp .sum{margin:0 0 8px 44px;font-size:14.5px;line-height:1.65;max-width:62ch}
@@ -205,35 +206,41 @@ const WKS=()=>Object.keys(META.weeks),AR=()=>META.areas.map(a=>a[0]).filter(k=>k
 const wdata=w=>w!=='R'?WK[w]:{articles:WKS().flatMap(k=>WK[k].articles),topics:[...new Map(WKS().reverse().flatMap(k=>WK[k].topics).map(t=>[t.key,t])).values()],sum:Object.assign({},...WKS().reverse().map(k=>WK[k].sum))};
 function scope(a,w){const R=w==='R',base=wdata(w).articles,one=x=>{const l=base.filter(s=>s.a.includes(x));return R?l.sort((p,q)=>q.d.localeCompare(p.d)).slice(0,META.recent):l};
   return a!=='all'?one(a):R?[...new Set(AR().flatMap(one))]:base}
+const fixedW=w=>(META.weeks[w]||{}).method==='fixed',pwOf=w=>(META.window||1)>1&&PREV[w]&&WK[PREV[w]]?PREV[w]:null,inW=(s,w)=>s.d>=META.weeks[w].from;
+const counted=(s,w)=>!s.via&&(!fixedW(w)||META.sources.includes(s.src));
 const outlets=A=>new Set(A.filter(s=>!s.via).map(s=>s.src)).size,extra=A=>new Set(A.filter(s=>s.via).map(s=>s.src)).size;
-const qual=(A,w)=>(META.weeks[w]||{}).method==='fixed'?outlets(A)>=META.minOutlets:A.length>=META.minTopic;
+const qual=(A,w)=>fixedW(w)?new Set(A.filter(x=>counted(x,w)).map(x=>x.src)).size>=META.minOutlets:A.length>=META.minTopic;
+const score=(t,items,w)=>{const c=items.filter(x=>counted(x,w)),n=c.filter(x=>inW(x,w)).length;return ((META.recentWeight||1)*n+(c.length-n))*IW[t.imp]};
+const wscope=(a,w)=>{const pw=pwOf(w);return pw?scope(a,w).concat(scope(a,pw)):scope(a,w)};
+const wtopics=w=>{const pw=pwOf(w);return [...new Map([...(pw?WK[pw].topics:[]),...WK[w].topics].map(t=>[t.key,t])).values()]};
 function ranking(a,w){
-  const T=wdata(w).topics,mk=(x,A)=>T.filter(t=>t.areas.includes(x)).map(t=>{const items=A.filter(s=>hit(t,s));return {...t,items,sc:items.filter(s=>!s.via).length*IW[t.imp]}}).filter(t=>qual(t.items,w)).sort((p,q)=>q.sc-p.sc||q.items.length-p.items.length);
-  if(a!=='all')return mk(a,scope(a,w));
-  const per=AR().map(x=>[x,mk(x,scope(x,w))]),A=scope('all',w),out=new Map();
+  const T=wtopics(w),mk=(x,A)=>T.filter(t=>t.areas.includes(x)).map(t=>{const items=A.filter(s=>hit(t,s));return {...t,items,sc:score(t,items,w)}}).filter(t=>qual(t.items,w)).sort((p,q)=>q.sc-p.sc||q.items.length-p.items.length);
+  if(a!=='all')return mk(a,wscope(a,w));
+  const per=AR().map(x=>[x,mk(x,wscope(x,w))]),A=wscope('all',w),out=new Map();
   for(let r=0;r<MAXT;r++)per.map(([x,l])=>l[r]).filter(Boolean).sort((p,q)=>q.sc-p.sc).forEach(t=>{if(!out.has(t.key)){const items=A.filter(s=>hit(t,s));
-    out.set(t.key,{...t,items,sc:items.filter(s=>!s.via).length*IW[t.imp],places:per.map(([x,l])=>[x,l.findIndex(u=>u.key===t.key)+1]).filter(p=>p[1])})}});
+    out.set(t.key,{...t,items,sc:score(t,items,w),places:per.map(([x,l])=>[x,l.findIndex(u=>u.key===t.key)+1]).filter(p=>p[1])})}});
   return [...out.values()]}
 async function load(w){
   const ks=WKS();ks.forEach((k,i)=>PREV[k]=ks[i+1]);
-  for(const k of w==='R'?ks:[w,PREV[w]])if(k&&!WK[k])WK[k]=window.__DATA__?window.__DATA__.weeks[k]:await fetch(META.weeks[k].file).then(r=>r.json());
+  for(const k of w==='R'?ks:[w,PREV[w],PREV[PREV[w]],PREV[PREV[PREV[w]]]])if(k&&!WK[k])WK[k]=window.__DATA__?window.__DATA__.weeks[k]:await fetch(META.weeks[k].file).then(r=>r.json());
   curW=w;
 }
 function build(){
-  V=scope(curA,curW);SUM=wdata(curW).sum;
-  const pw=PREV[curW],P=pw&&WK[pw]?ranking(curA,pw):null,PA=P?scope(curA,pw):[];
+  V=scope(curA,curW);SUM={...(pwOf(curW)?WK[pwOf(curW)].sum:{}),...WK[curW].sum};
+  const pw=PREV[curW],P=pw&&WK[pw]?ranking(curA,pw):null;
   NOW=ranking(curA,curW).slice(0,curA==='all'?5:MAXT).map(t=>{const items=t.items;
     const tone=new Map(items.map(s=>[s,Math.sign(t.toks.reduce((a,k)=>a+(s.g[k]||0),0))]));
     const pos=items.filter(s=>tone.get(s)>0).length,neg=items.filter(s=>tone.get(s)<0).length;
-    return {...t,prev:P?{rank:P.findIndex(n=>n.key===t.key)+1,count:PA.filter(s=>hit(t,s)).length}:null,tone,pos,neg,neu:items.length-pos-neg}});
+    return {...t,nowN:items.filter(s=>inW(s,curW)).length,prev:P?{rank:P.findIndex(n=>n.key===t.key)+1}:null,tone,pos,neg,neu:items.length-pos-neg}});
 }
 function tr(n,r){const p=n.prev;if(!p)return '';
-  if(p.rank){const d=p.rank-r;return `<em class="tr ${d>0?'tu':d<0?'td':'eq'}">${d>0?'▲'+d:d<0?'▼'+(-d):'–'}<small>지난주 ${p.rank}위 · ${p.count}건</small></em>`}
-  return p.count?`<em class="tr tu">▲<small>지난주 ${p.count}건 · 순위 밖</small></em>`:`<em class="tr new">NEW</em>`}
+  if(p.rank){const d=p.rank-r;return `<em class="tr ${d>0?'tu':d<0?'td':'eq'}">${d>0?'▲'+d:d<0?'▼'+(-d):'–'}<small>지난주 ${p.rank}위</small></em>`}
+  return `<em class="tr new">NEW</em>`}
 function timeline(){
   const nm=n=>n.name.replace(/\n/g,' · '),all=V.filter(s=>!(noRumor&&s.k==='m')),core=new Map(all.map(s=>[s,(NOW.find(n=>n.items.includes(s))||{key:'etc'}).key]));
   const groups=[...NOW.map(n=>[n.key,nm(n)]),['etc','그 밖의 기사']];
   const mem=(k,s)=>k==='etc'?core.get(s)==='etc':NOW.find(n=>n.key===k).items.includes(s);
+  const two=!!pwOf(curW),grp=k=>k==='etc'?all.filter(s=>core.get(s)==='etc'):NOW.find(n=>n.key===k).items.filter(s=>!(noRumor&&s.k==='m'));
   if(cur!=='전체'&&cur!=='etc'&&!NOW.some(n=>n.key===cur))cur='전체';
   const a0=all.filter(s=>cur==='전체'||mem(cur,s));
   const cnt=k=>k==='전체'?all.length:all.filter(s=>mem(k,s)).length;
@@ -241,10 +248,11 @@ function timeline(){
   if(!a0.length)return $('tl').innerHTML='<p class="hint">표시할 기사가 없습니다.</p>';
   $('vl').textContent=view==='day'?'날짜별':'주제별';
   $('vsw').textContent=view==='day'?'주제별로 보기 →':'날짜별로 보기 →';$('vsw').onclick=()=>{view=view==='day'?'topic':'day';timeline()};
-  if(view==='topic'){const tl=s=>`<li><time>${md(s.d)}</time><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src}${s.via?' · 검색':''} ↗</small></li>`;
-    return $('tl').innerHTML=groups.filter(([k])=>!(curA==='all'&&k==='etc')).map(([k,name])=>{const n=NOW.find(n=>n.key===k);return {k,name,n,a:all.filter(s=>mem(k,s)).sort((x,y)=>HOT.test(y.t)-HOT.test(x.t)||y.d.localeCompare(x.d)||KO[x.k]-KO[y.k])}}).filter(g=>g.a.length).map((g,i)=>{
+  if(view==='topic'){const tl=s=>`<li><time${two&&!inW(s,curW)?' class="pw"':''}>${md(s.d)}</time><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src}${s.via?' · 검색':''} ↗</small></li>`;
+    return $('tl').innerHTML=groups.filter(([k])=>!(curA==='all'&&k==='etc')).map(([k,name])=>{const n=NOW.find(n=>n.key===k);return {k,name,n,a:grp(k).sort((x,y)=>HOT.test(y.t)-HOT.test(x.t)||y.d.localeCompare(x.d)||KO[x.k]-KO[y.k])}}).filter(g=>g.a.length).map((g,i)=>{
       const ds=g.a.map(s=>s.d).sort(),tv=g.n?g.a.map(s=>g.n.tone.get(s)):[],p=tv.filter(v=>v>0).length,m=tv.filter(v=>v<0).length;
-      return `<section class="tp"><h3><i>${i+1}.</i><span>${g.name}${g.n?tr(g.n,i+1):''}</span></h3><p class="tm">${g.n&&g.n.places?`<b class="pl">${g.n.places.map(p=>aname(p[0])+' '+p[1]+'위').join(' · ')}</b> · `:''}${g.n?`<b class="imp i${g.n.imp}">시장 영향 ${IN[g.n.imp]}</b> · `:''}기사 ${g.a.length}건 · ${extra(g.a)?`고정 매체 ${outlets(g.a)}곳 · 검색 ${extra(g.a)}곳`:`매체 ${outlets(g.a)}곳`} · ${md(ds[0])}${ds.at(-1)>ds[0]?`–${md(ds.at(-1))}`:''}${g.n?` · <b class="pos">긍정 ${p}</b> · 중립 ${g.a.length-p-m} · <b class="neg">부정 ${m}</b>`:''}</p>${g.n&&SUM[g.k]?`<p class="sum">${SUM[g.k]}</p>`:''}<details><summary>기사 ${g.a.length}건 보기</summary><ul>${g.a.map(tl).join('')}</ul></details></section>`}).join('')}
+      const nw=g.a.filter(s=>inW(s,curW)).length,old=two&&g.n&&!nw;
+      return `<section class="tp${old?' past':''}"><h3><i>${i+1}.</i><span>${g.name}${g.n?tr(g.n,i+1):''}</span></h3><p class="tm">${g.n&&g.n.places?`<b class="pl">${g.n.places.map(p=>aname(p[0])+' '+p[1]+'위').join(' · ')}</b> · `:''}${g.n?`<b class="imp i${g.n.imp}">시장 영향 ${IN[g.n.imp]}</b> · `:''}${two&&g.n?`<b>이번 주 ${nw}건</b> · 지난주 ${g.a.length-nw}건`:`기사 ${g.a.length}건`}${old?' · <b class="pastb">지난주 이슈</b>':''} · ${extra(g.a)?`고정 매체 ${outlets(g.a)}곳 · 검색 ${extra(g.a)}곳`:`매체 ${outlets(g.a)}곳`} · ${md(ds[0])}${ds.at(-1)>ds[0]?`–${md(ds.at(-1))}`:''}${g.n?` · <b class="pos">긍정 ${p}</b> · 중립 ${g.a.length-p-m} · <b class="neg">부정 ${m}</b>`:''}</p>${g.n&&SUM[g.k]?`<p class="sum">${SUM[g.k]}</p>`:''}<details><summary>기사 ${g.a.length}건 보기</summary><ul>${g.a.map(tl).join('')}</ul></details></section>`}).join('')}
   const a=a0,days=[...new Set(a.map(s=>s.d))].sort((x,y)=>y.localeCompare(x));
   const li=s=>`<li><span class="kind mini ${s.k}">${K[s.k]}</span><a href="${s.u}" target="_blank" rel="noopener">${s.t}</a> <small>${s.src}${s.via?' · 검색':''} ↗</small></li>`;
   $('tl').innerHTML=days.map(d=>{const it=a.filter(s=>s.d===d);
@@ -254,7 +262,7 @@ function timeline(){
       `<article class="it grp ${g.k==='etc'?'ge':'gc'}"><div><b class="gt">${g.name}</b> <small>기사 ${g.a.length}건</small><ul class="gl">${g.a.slice(0,5).map(li).join('')}</ul>${g.a.length>5?`<details><summary>나머지 ${g.a.length-5}건 더 보기</summary><ul class="gl">${g.a.slice(5).map(li).join('')}</ul></details>`:''}</div></article>`).join('')}</div></div>`}).join('');
 }
 function head(){const R=curW==='R',w=R?{range:META.recentRange,state:`분야별 최근 ${META.recent}건`}:META.weeks[curW];
-  $('sub').textContent=`${(w.from||'').slice(0,4)}년 ${R?'':curW+' · '}${w.range} · ${w.state} · ${aname(curA)} 기사 ${V.length}건 · ${META.asof} 기준`;
+  $('sub').textContent=`${(w.from||'').slice(0,4)}년 ${R?'':curW+' · '}${w.range} · ${w.state} · ${aname(curA)} 기사 ${V.length}건 · ${META.asof} 기준${pwOf(curW)?' · 순위는 지난주 포함 2주 합산(이번 주 기사 '+(META.recentWeight||1)+'배)':''}`;
   $('wk').innerHTML=WKS().map(k=>[k,k,META.weeks[k].range]).map(([k,n,r])=>`<button data-w="${k}" aria-pressed="${k===curW}">${n}<small>${r}</small></button>`).join('');
   $('wk').querySelectorAll('button').forEach(b=>b.onclick=async()=>{if(curW!==b.dataset.w){await load(b.dataset.w);render()}});
   $('ar').hidden=META.areas.length<2;

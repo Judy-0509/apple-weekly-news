@@ -8,10 +8,12 @@ AREA = dict(m["areas"]); IW = m["impactWeights"]; SRC = m["sources"]
 def rows(k):
     w, d = m["weeks"][k], weeks[k]; fixed = w.get("method") == "fixed"
     c = collections.Counter(x for a in d["articles"] for x in a["a"])
-    core = 0
-    for t in d["topics"]:
-        its = [a for a in d["articles"] if any(x in a["g"] for x in t["toks"])]
-        core += (len({a["src"] for a in its}) >= m["minOutlets"]) if fixed else (len(its) >= m["minTopic"])
+    core = 0; ks = list(m["weeks"]); i = ks.index(k)
+    pv = weeks[ks[i + 1]] if m.get("window", 1) > 1 and i + 1 < len(ks) else None
+    pool = d["articles"] + (pv["articles"] if pv else [])
+    for t in {t["key"]: t for t in (pv["topics"] if pv else []) + d["topics"]}.values():
+        its = [a for a in pool if any(x in a["g"] for x in t["toks"])]
+        core += (len({a["src"] for a in its if not a.get("via") and a["src"] in SRC}) >= m["minOutlets"]) if fixed else (len(its) >= m["minTopic"])
     return (f"<tr><td><b>{k}</b></td><td>{w['range']}</td><td>{'고정 매체 5곳' if fixed else '자유 검색 (예전 방식)'}</td>"
             f"<td class=n>{len(d['articles'])}</td>" + "".join(f"<td class=n>{c[a]}</td>" for a in ("iphone", "ipad", "mac", "ai")) +
             f"<td>{'매체 %d곳 이상' % m['minOutlets'] if fixed else '기사 %d건 이상' % m['minTopic']}</td><td class=n>{core}</td></tr>")
@@ -60,7 +62,7 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 <h2><i>1.</i>전체 흐름</h2><p>수집부터 HTML까지 여섯 단계입니다. 3단계와 5단계에는 사람이 아니라 AI의 판단이 들어갑니다.</p>
 <div class="b"><div class="flow">
 <div><s>STEP 1</s><b>수집</b>고정 매체 5곳 목록 + 고정 검색어 5개</div><div><s>STEP 2</s><b>선별</b>기간·주제·중복 조건</div><div><s>STEP 3</s><b>분류</b>종류·분야·주제·논조</div>
-<div><s>STEP 4</s><b>핵심 주제</b>매체 {m['minOutlets']}곳 이상</div><div><s>STEP 5</s><b>순위</b>기사 수 × 시장 영향</div><div><s>STEP 6</s><b>묶기</b>검사 후 HTML 한 개</div></div></div>
+<div><s>STEP 4</s><b>핵심 주제</b>매체 {m['minOutlets']}곳 이상</div><div><s>STEP 5</s><b>순위</b>2주 합산 × 시장 영향</div><div><s>STEP 6</s><b>묶기</b>검사 후 HTML 한 개</div></div></div>
 
 <h2><i>2.</i>소스: 고정 매체 5곳 + 고정 검색어 5개</h2><p>기간의 모든 날짜에 대해 아래 목록 페이지를 가져와, 조건에 맞는 기사를 빠짐없이 넣습니다. 그다음 정해진 검색어로 다른 매체의 보도를 보충합니다.</p>
 <div class="b"><div class="tw"><table><thead><tr><th>매체</th><th>목록 주소</th><th>날짜 확인</th><th class=n>{latest} 기사</th></tr></thead><tbody>
@@ -101,14 +103,15 @@ footer{{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);font-s
 <tr><td><b>논조</b></td><td>긍정 · 중립 · 부정. 애플의 제품과 사업에 좋은 소식인지 나쁜 소식인지를 봅니다.</td></tr></tbody></table></div></div>
 
 <h2><i>6.</i>핵심 주제와 순위</h2><p>주제가 화면 위쪽에 오르는 조건과 순서입니다.</p>
-<div class="b"><p><b>핵심 주제가 되는 조건.</b> 고정 매체 5곳 가운데 <mark>{m['minOutlets']}곳 이상</mark>이 다룬 주제입니다. 한 매체가 여러 건을 써도 1곳으로 세고, 검색으로 들어온 매체는 세지 않습니다. 조건을 맞추려고 주제를 합치지 않으며, 못 미친 주제는 "그 밖의 기사"로 들어갑니다.</p>
-<div class="formula">점수 = 기사 수 × 시장 영향 가중치<small>높음 {IW['3']}배 · 중간 {IW['2']}배 · 낮음 {IW['1']}배</small></div>
+<div class="b"><p><b>핵심 주제가 되는 조건.</b> <mark>이번 주와 지난주, 2주를 합쳐</mark> 고정 매체 5곳 가운데 <mark>{m['minOutlets']}곳 이상</mark>이 다룬 주제입니다. 주 초반에는 기사가 며칠 치뿐이라 한 주만 보면 조건을 넘는 주제가 거의 없기 때문입니다. 한 매체가 여러 건을 써도 1곳으로 세고, 검색으로 들어온 매체는 세지 않습니다. 조건을 맞추려고 주제를 합치지 않으며, 못 미친 주제는 "그 밖의 기사"로 들어갑니다.</p>
+<div class="formula">점수 = (이번 주 기사 수 × {m.get('recentWeight',1)} + 지난주 기사 수) × 시장 영향 가중치<small>고정 매체 기사만 셉니다 · 높음 {IW['3']}배 · 중간 {IW['2']}배 · 낮음 {IW['1']}배</small></div>
 <div class="tw"><table><thead><tr><th>시장 영향</th><th>해당하는 소식</th></tr></thead><tbody>
 <tr><td><b>높음</b></td><td>출시 일정, 가격, 단종·라인업 변경, 품질 문제, 생산·공급, 출하·판매 통계</td></tr>
 <tr><td><b>중간</b></td><td>디자인·사양 루머, 지역 출시, 판매 정책</td></tr>
 <tr><td><b>낮음</b></td><td>소프트웨어 업데이트, 임원 발언, 연구·홍보성 소식</td></tr></tbody></table></div>
 <ul><li><b>분야 탭</b>: 그 분야의 핵심 주제를 점수순으로 보여 줍니다. 여러 분야에 걸친 주제는 각 분야에 모두 나옵니다.</li>
 <li><b>전체 탭</b>: 각 분야의 1위들을 먼저, 다음에 2위들을 뽑는 식으로 모아 상위 5개만 보여 줍니다.</li>
+<li><b>이번 주 기사가 없는 주제</b>: 지난주 기사만으로 순위에 든 주제는 "지난주 이슈"로 표시하고 흐리게 보여 줍니다. 주제마다 이번 주와 지난주 기사 수를 나눠 적습니다.</li>
 <li><b>지난주 대비 화살표</b>: 같은 주제가 지난주에도 있었으면 순위 변동을 ▲▼로, 없었으면 NEW로 표시합니다.</li>
 <li><b>주제 안의 기사 순서</b>: 제목에 생산·출하·판매·공급·가격·출시 등이 들어간 기사가 먼저, 그 안에서는 최신순입니다.</li>
 <li><b>요약</b>: 핵심 주제마다 2~3문장으로 쓰고 핵심 구절을 <mark>노란색</mark>으로 표시합니다.</li></ul></div>
